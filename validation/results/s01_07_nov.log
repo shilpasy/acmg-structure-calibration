@@ -1,0 +1,30 @@
+2000 permutations per gene, radius 10.0 A, pLDDT >= 70, shell >= 10, seed 20261109
+ACTC1      24 path   97% ord  stat   5.58  null95  7.38  p 0.2344  not significant  
+ATM      skipped: no_model
+BRCA1     219 path   17% ord  stat  40.01  null95  7.63  p 0.0005  CLUSTERED        23-29;31;33;35-37;41-45;48;51;62;6
+BRCA2    skipped: no_model
+CAPN3     110 path   76% ord  stat  15.83  null95  8.42  p 0.0005  CLUSTERED        126;128;131;209;213;216-220;445;49
+CDH1       14 path   75% ord  stat   6.36  null95  7.33  p 0.1194  not significant  
+CEP290      8 path   34% ord  stat   6.58  null95  7.16  p 0.0595  not significant  
+DCLRE1C    17 path   55% ord  stat  20.31  null95  7.30  p 0.0005  CLUSTERED        2;16-18;30-39;62;64-65;68;85;87;10
+DNM2       28 path   75% ord  stat  39.71  null95  7.86  p 0.0005  CLUSTERED        360;364-365;367-375;519-524;526;54
+GAMT       38 path   98% ord  stat  16.72  null95  7.24  p 0.0005  CLUSTERED        41-42;50;53-54;65-68;74;132-136;16
+GATM        9 path   85% ord  stat   7.34  null95  6.87  p 0.0370  CLUSTERED        63
+MLH1      183 path   74% ord  stat  40.81  null95  8.06  p 0.0005  CLUSTERED        24-25;31;33-47;61-69;76-77;81-85;1
+MSH2      149 path   89% ord  stat  53.68  null95  8.29  p 0.0005  CLUSTERED        148-151;161-165;176;194;200-201;26
+MSH6       69 path   73% ord  stat  18.70  null95  8.45  p 0.0005  CLUSTERED        366-367;373;402;410;413;417;421;42
+MTM1       62 path   89% ord  stat  20.82  null95  7.98  p 0.0005  CLUSTERED        173;186;198;202-204;222-229;239-24
+MYL2       10 path   85% ord  stat   3.85  null95  6.02  p 0.3738  not significant  
+MYL3     skipped: only_3_pathogenic_in_core
+PALB2    skipped: only_4_pathogenic_in_core
+PMS2       25 path   63% ord  stat  13.71  null95  7.74  p 0.0015  CLUSTERED        50;157;699-707;808-809;811-813;815
+PPP1CB     14 path   90% ord  stat   7.03  null95  7.03  p 0.0510  not significant  53
+PTEN      266 path   78% ord  stat  98.88  null95  7.77  p 0.0005  CLUSTERED        3;5-7;9;11-17;22-28;32-39;43;46-49
+SCN1B       8 path   88% ord  stat   5.46  null95  6.32  p 0.1164  not significant  
+SHOC2    skipped: only_3_pathogenic_in_core
+SLC6A8     35 path   83% ord  stat   7.04  null95  7.72  p 0.0969  not significant  
+SLC9A6   skipped: numbering_mismatch_0%
+TPM1       52 path   94% ord  stat   7.27  null95  6.79  p 0.0390  CLUSTERED        91-92
+
+tested 20/26 genes; 11 clustered at BH q<=0.05: BRCA1, CAPN3, DCLRE1C, DNM2, GAMT, MLH1, MSH2, MSH6, MTM1, PMS2, PTEN
+wrote results/gene_level_clustering.tsv

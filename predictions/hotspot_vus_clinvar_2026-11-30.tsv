@@ -1,0 +1,953 @@
+gene	variant	variation_id	clinvar_url	review_status_2026_11_30	residue	residue_stat	gene_threshold	residue_percentile
+BRCA1	p.Glu23Ala	826690	https://www.ncbi.nlm.nih.gov/clinvar/variation/826690/	criteria provided, multiple submitters, no conflicts	23	15.46	7.63	0.926
+BRCA1	p.Glu23Asp	232427	https://www.ncbi.nlm.nih.gov/clinvar/variation/232427/	criteria provided, multiple submitters, no conflicts	23	15.46	7.63	0.926
+BRCA1	p.Glu23Asp	868756	https://www.ncbi.nlm.nih.gov/clinvar/variation/868756/	criteria provided, single submitter	23	15.46	7.63	0.926
+BRCA1	p.Glu23Lys	867739	https://www.ncbi.nlm.nih.gov/clinvar/variation/867739/	criteria provided, single submitter	23	15.46	7.63	0.926
+BRCA1	p.Pro25Thr	55684	https://www.ncbi.nlm.nih.gov/clinvar/variation/55684/	criteria provided, multiple submitters, no conflicts	25	22.97	7.63	0.969
+BRCA1	p.Ile26Phe	827206	https://www.ncbi.nlm.nih.gov/clinvar/variation/827206/	criteria provided, multiple submitters, no conflicts	26	10.04	7.63	0.83
+BRCA1	p.Leu28Met	867464	https://www.ncbi.nlm.nih.gov/clinvar/variation/867464/	criteria provided, single submitter	28	13.13	7.63	0.895
+BRCA1	p.Leu28Pro	55732	https://www.ncbi.nlm.nih.gov/clinvar/variation/55732/	reviewed by expert panel	28	13.13	7.63	0.895
+BRCA1	p.Leu28Val	827565	https://www.ncbi.nlm.nih.gov/clinvar/variation/827565/	criteria provided, single submitter	28	13.13	7.63	0.895
+BRCA1	p.Glu29Lys	868122	https://www.ncbi.nlm.nih.gov/clinvar/variation/868122/	criteria provided, single submitter	29	10.5	7.63	0.839
+BRCA1	p.Ile31Asn	867476	https://www.ncbi.nlm.nih.gov/clinvar/variation/867476/	criteria provided, single submitter	31	7.75	7.63	0.774
+BRCA1	p.Ile31Thr	867477	https://www.ncbi.nlm.nih.gov/clinvar/variation/867477/	criteria provided, multiple submitters, no conflicts	31	7.75	7.63	0.774
+BRCA1	p.Val35Ile	867489	https://www.ncbi.nlm.nih.gov/clinvar/variation/867489/	criteria provided, single submitter	35	9.01	7.63	0.799
+BRCA1	p.Val35Phe	252386	https://www.ncbi.nlm.nih.gov/clinvar/variation/252386/	criteria provided, multiple submitters, no conflicts	35	9.01	7.63	0.799
+BRCA1	p.Ser36Cys	2838674	https://www.ncbi.nlm.nih.gov/clinvar/variation/2838674/	criteria provided, single submitter	36	8.28	7.63	0.783
+BRCA1	p.Ser36Phe	3634712	https://www.ncbi.nlm.nih.gov/clinvar/variation/3634712/	criteria provided, single submitter	36	8.28	7.63	0.783
+BRCA1	p.Thr37Pro	868145	https://www.ncbi.nlm.nih.gov/clinvar/variation/868145/	criteria provided, multiple submitters, no conflicts	37	13.55	7.63	0.898
+BRCA1	p.Ile42Thr	867506	https://www.ncbi.nlm.nih.gov/clinvar/variation/867506/	criteria provided, multiple submitters, no conflicts	42	15.25	7.63	0.923
+BRCA1	p.Phe43Leu	441319	https://www.ncbi.nlm.nih.gov/clinvar/variation/441319/	criteria provided, multiple submitters, no conflicts	43	11.61	7.63	0.861
+BRCA1	p.Phe43Leu	867833	https://www.ncbi.nlm.nih.gov/clinvar/variation/867833/	criteria provided, single submitter	43	11.61	7.63	0.861
+BRCA1	p.Phe43Ser	441341	https://www.ncbi.nlm.nih.gov/clinvar/variation/441341/	criteria provided, multiple submitters, no conflicts	43	11.61	7.63	0.861
+BRCA1	p.Phe43Tyr	867829	https://www.ncbi.nlm.nih.gov/clinvar/variation/867829/	criteria provided, multiple submitters, no conflicts	43	11.61	7.63	0.861
+BRCA1	p.Phe43Val	867828	https://www.ncbi.nlm.nih.gov/clinvar/variation/867828/	criteria provided, single submitter	43	11.61	7.63	0.861
+BRCA1	p.Lys45Asn	54219	https://www.ncbi.nlm.nih.gov/clinvar/variation/54219/	criteria provided, multiple submitters, no conflicts	45	9.54	7.63	0.82
+BRCA1	p.Lys45Glu	865150	https://www.ncbi.nlm.nih.gov/clinvar/variation/865150/	criteria provided, single submitter	45	9.54	7.63	0.82
+BRCA1	p.Lys45Ile	865153	https://www.ncbi.nlm.nih.gov/clinvar/variation/865153/	criteria provided, single submitter	45	9.54	7.63	0.82
+BRCA1	p.Met48Thr	867269	https://www.ncbi.nlm.nih.gov/clinvar/variation/867269/	no assertion criteria provided	48	14.33	7.63	0.91
+BRCA1	p.Leu51Phe	865203	https://www.ncbi.nlm.nih.gov/clinvar/variation/865203/	criteria provided, single submitter	51	9.42	7.63	0.817
+BRCA1	p.Leu51Pro	433685	https://www.ncbi.nlm.nih.gov/clinvar/variation/433685/	criteria provided, multiple submitters, no conflicts	51	9.42	7.63	0.817
+BRCA1	p.Pro62Arg	185578	https://www.ncbi.nlm.nih.gov/clinvar/variation/185578/	criteria provided, multiple submitters, no conflicts	62	19.32	7.63	0.947
+BRCA1	p.Pro62Leu	865233	https://www.ncbi.nlm.nih.gov/clinvar/variation/865233/	criteria provided, multiple submitters, no conflicts	62	19.32	7.63	0.947
+BRCA1	p.Pro62Ser	868256	https://www.ncbi.nlm.nih.gov/clinvar/variation/868256/	criteria provided, single submitter	62	19.32	7.63	0.947
+BRCA1	p.Ile68Lys	54444	https://www.ncbi.nlm.nih.gov/clinvar/variation/54444/	criteria provided, multiple submitters, no conflicts	68	9.1	7.63	0.802
+BRCA1	p.Ile68Met	868278	https://www.ncbi.nlm.nih.gov/clinvar/variation/868278/	criteria provided, single submitter	68	9.1	7.63	0.802
+BRCA1	p.Val1687Leu	868574	https://www.ncbi.nlm.nih.gov/clinvar/variation/868574/	criteria provided, single submitter	1687	13.97	7.63	0.901
+BRCA1	p.Met1689Ile	867591	https://www.ncbi.nlm.nih.gov/clinvar/variation/867591/	criteria provided, multiple submitters, no conflicts	1689	24.31	7.63	0.978
+BRCA1	p.Met1689Leu	496390	https://www.ncbi.nlm.nih.gov/clinvar/variation/496390/	criteria provided, multiple submitters, no conflicts	1689	24.31	7.63	0.978
+BRCA1	p.Met1689Leu	864898	https://www.ncbi.nlm.nih.gov/clinvar/variation/864898/	criteria provided, single submitter	1689	24.31	7.63	0.978
+BRCA1	p.Met1689Val	481444	https://www.ncbi.nlm.nih.gov/clinvar/variation/481444/	criteria provided, multiple submitters, no conflicts	1689	24.31	7.63	0.978
+BRCA1	p.Lys1690Glu	867593	https://www.ncbi.nlm.nih.gov/clinvar/variation/867593/	criteria provided, single submitter	1690	19.62	7.63	0.95
+BRCA1	p.Ala1693Val	631209	https://www.ncbi.nlm.nih.gov/clinvar/variation/631209/	criteria provided, multiple submitters, no conflicts	1693	9.28	7.63	0.808
+BRCA1	p.Glu1694Gly	567879	https://www.ncbi.nlm.nih.gov/clinvar/variation/567879/	criteria provided, single submitter	1694	14.39	7.63	0.913
+BRCA1	p.Glu1694Lys	566134	https://www.ncbi.nlm.nih.gov/clinvar/variation/566134/	criteria provided, multiple submitters, no conflicts	1694	14.39	7.63	0.913
+BRCA1	p.Val1696Leu	55390	https://www.ncbi.nlm.nih.gov/clinvar/variation/55390/	criteria provided, multiple submitters, no conflicts	1696	24.89	7.63	0.981
+BRCA1	p.Val1696Leu	240813	https://www.ncbi.nlm.nih.gov/clinvar/variation/240813/	criteria provided, single submitter	1696	24.89	7.63	0.981
+BRCA1	p.Val1696Met	409346	https://www.ncbi.nlm.nih.gov/clinvar/variation/409346/	criteria provided, single submitter	1696	24.89	7.63	0.981
+BRCA1	p.Cys1697Ser	141077	https://www.ncbi.nlm.nih.gov/clinvar/variation/141077/	criteria provided, multiple submitters, no conflicts	1697	26.87	7.63	0.991
+BRCA1	p.Glu1698Gly	868634	https://www.ncbi.nlm.nih.gov/clinvar/variation/868634/	criteria provided, single submitter	1698	24.31	7.63	0.975
+BRCA1	p.Arg1699Pro	55397	https://www.ncbi.nlm.nih.gov/clinvar/variation/55397/	reviewed by expert panel	1699	16.07	7.63	0.932
+BRCA1	p.Thr1700Pro	531317	https://www.ncbi.nlm.nih.gov/clinvar/variation/531317/	criteria provided, multiple submitters, no conflicts	1700	14.39	7.63	0.916
+BRCA1	p.Phe1704Leu	440479	https://www.ncbi.nlm.nih.gov/clinvar/variation/440479/	criteria provided, multiple submitters, no conflicts	1704	23.34	7.63	0.972
+BRCA1	p.Phe1704Leu	867662	https://www.ncbi.nlm.nih.gov/clinvar/variation/867662/	criteria provided, multiple submitters, no conflicts	1704	23.34	7.63	0.972
+BRCA1	p.Leu1705Arg	240816	https://www.ncbi.nlm.nih.gov/clinvar/variation/240816/	criteria provided, single submitter	1705	11.95	7.63	0.876
+BRCA1	p.Ile1707Leu	825461	https://www.ncbi.nlm.nih.gov/clinvar/variation/825461/	criteria provided, single submitter	1707	22.44	7.63	0.963
+BRCA1	p.Ile1707Ser	422989	https://www.ncbi.nlm.nih.gov/clinvar/variation/422989/	criteria provided, multiple submitters, no conflicts	1707	22.44	7.63	0.963
+BRCA1	p.Ile1707Thr	481464	https://www.ncbi.nlm.nih.gov/clinvar/variation/481464/	criteria provided, multiple submitters, no conflicts	1707	22.44	7.63	0.963
+BRCA1	p.Gly1709Ala	868687	https://www.ncbi.nlm.nih.gov/clinvar/variation/868687/	criteria provided, single submitter	1709	9.98	7.63	0.827
+BRCA1	p.Gly1709Glu	188417	https://www.ncbi.nlm.nih.gov/clinvar/variation/188417/	criteria provided, single submitter	1709	9.98	7.63	0.827
+BRCA1	p.Gly1710Arg	868692	https://www.ncbi.nlm.nih.gov/clinvar/variation/868692/	criteria provided, single submitter	1710	11.06	7.63	0.854
+BRCA1	p.Trp1712Arg	867685	https://www.ncbi.nlm.nih.gov/clinvar/variation/867685/	criteria provided, multiple submitters, no conflicts	1712	13.11	7.63	0.892
+BRCA1	p.Val1713Glu	868701	https://www.ncbi.nlm.nih.gov/clinvar/variation/868701/	no assertion criteria provided	1713	29.39	7.63	0.994
+BRCA1	p.Val1714Ala	629871	https://www.ncbi.nlm.nih.gov/clinvar/variation/629871/	reviewed by expert panel	1714	18.25	7.63	0.938
+BRCA1	p.Val1714Ile	865010	https://www.ncbi.nlm.nih.gov/clinvar/variation/865010/	criteria provided, multiple submitters, no conflicts	1714	18.25	7.63	0.938
+BRCA1	p.Val1714Leu	865011	https://www.ncbi.nlm.nih.gov/clinvar/variation/865011/	criteria provided, single submitter	1714	18.25	7.63	0.938
+BRCA1	p.Ser1715Gly	867402	https://www.ncbi.nlm.nih.gov/clinvar/variation/867402/	criteria provided, single submitter	1715	12.95	7.63	0.889
+BRCA1	p.Ser1715Ile	422674	https://www.ncbi.nlm.nih.gov/clinvar/variation/422674/	criteria provided, single submitter	1715	12.95	7.63	0.889
+BRCA1	p.Asn1730His	865094	https://www.ncbi.nlm.nih.gov/clinvar/variation/865094/	criteria provided, single submitter	1730	9.88	7.63	0.824
+BRCA1	p.Asn1730Ile	485403	https://www.ncbi.nlm.nih.gov/clinvar/variation/485403/	criteria provided, single submitter	1730	9.88	7.63	0.824
+BRCA1	p.Asn1730Thr	865097	https://www.ncbi.nlm.nih.gov/clinvar/variation/865097/	criteria provided, single submitter	1730	9.88	7.63	0.824
+BRCA1	p.His1732Asn	867500	https://www.ncbi.nlm.nih.gov/clinvar/variation/867500/	criteria provided, single submitter	1732	12.66	7.63	0.879
+BRCA1	p.His1732Gln	825529	https://www.ncbi.nlm.nih.gov/clinvar/variation/825529/	criteria provided, single submitter	1732	12.66	7.63	0.879
+BRCA1	p.Asp1733Asn	91643	https://www.ncbi.nlm.nih.gov/clinvar/variation/91643/	criteria provided, multiple submitters, no conflicts	1733	10.99	7.63	0.851
+BRCA1	p.Asp1733His	628107	https://www.ncbi.nlm.nih.gov/clinvar/variation/628107/	criteria provided, single submitter	1733	10.99	7.63	0.851
+BRCA1	p.Phe1734Leu	125806	https://www.ncbi.nlm.nih.gov/clinvar/variation/125806/	criteria provided, single submitter	1734	15.53	7.63	0.929
+BRCA1	p.Glu1735Gln	865156	https://www.ncbi.nlm.nih.gov/clinvar/variation/865156/	criteria provided, multiple submitters, no conflicts	1735	30.96	7.63	0.997
+BRCA1	p.Arg1737Ile	868187	https://www.ncbi.nlm.nih.gov/clinvar/variation/868187/	criteria provided, single submitter	1737	21.97	7.63	0.96
+BRCA1	p.Arg1737Lys	868185	https://www.ncbi.nlm.nih.gov/clinvar/variation/868185/	criteria provided, single submitter	1737	21.97	7.63	0.96
+BRCA1	p.Val1740Ala	491102	https://www.ncbi.nlm.nih.gov/clinvar/variation/491102/	criteria provided, single submitter	1740	10.13	7.63	0.833
+BRCA1	p.Val1740Gly	867858	https://www.ncbi.nlm.nih.gov/clinvar/variation/867858/	criteria provided, single submitter	1740	10.13	7.63	0.833
+BRCA1	p.Val1740Leu	867857	https://www.ncbi.nlm.nih.gov/clinvar/variation/867857/	criteria provided, single submitter	1740	10.13	7.63	0.833
+BRCA1	p.Val1741Ala	868195	https://www.ncbi.nlm.nih.gov/clinvar/variation/868195/	criteria provided, single submitter	1741	8.92	7.63	0.796
+BRCA1	p.Val1741Gly	55468	https://www.ncbi.nlm.nih.gov/clinvar/variation/55468/	no assertion criteria provided	1741	8.92	7.63	0.796
+BRCA1	p.Asn1742Asp	825568	https://www.ncbi.nlm.nih.gov/clinvar/variation/825568/	criteria provided, multiple submitters, no conflicts	1742	11.13	7.63	0.858
+BRCA1	p.Asn1742His	868199	https://www.ncbi.nlm.nih.gov/clinvar/variation/868199/	criteria provided, single submitter	1742	11.13	7.63	0.858
+BRCA1	p.Gly1743Ala	496391	https://www.ncbi.nlm.nih.gov/clinvar/variation/496391/	criteria provided, multiple submitters, no conflicts	1743	10.62	7.63	0.842
+BRCA1	p.Arg1744Lys	571901	https://www.ncbi.nlm.nih.gov/clinvar/variation/571901/	criteria provided, single submitter	1744	10.65	7.63	0.848
+BRCA1	p.Asn1745Ser	560856	https://www.ncbi.nlm.nih.gov/clinvar/variation/560856/	criteria provided, multiple submitters, no conflicts	1745	9.4	7.63	0.814
+BRCA1	p.His1746Asn	55472	https://www.ncbi.nlm.nih.gov/clinvar/variation/55472/	criteria provided, multiple submitters, no conflicts	1746	8.46	7.63	0.793
+BRCA1	p.His1746Gln	185702	https://www.ncbi.nlm.nih.gov/clinvar/variation/185702/	criteria provided, multiple submitters, no conflicts	1746	8.46	7.63	0.793
+BRCA1	p.Gln1747Arg	867267	https://www.ncbi.nlm.nih.gov/clinvar/variation/867267/	criteria provided, single submitter	1747	11.8	7.63	0.873
+BRCA1	p.Gly1748Val	496392	https://www.ncbi.nlm.nih.gov/clinvar/variation/496392/	criteria provided, multiple submitters, no conflicts	1748	11.78	7.63	0.87
+BRCA1	p.Pro1749Leu	531311	https://www.ncbi.nlm.nih.gov/clinvar/variation/531311/	criteria provided, single submitter	1749	22.63	7.63	0.966
+BRCA1	p.Leu1839Trp	4056205	https://www.ncbi.nlm.nih.gov/clinvar/variation/4056205/	criteria provided, single submitter	1839	7.71	7.63	0.768
+BRCA1	p.Asp1840Ala	861117	https://www.ncbi.nlm.nih.gov/clinvar/variation/861117/	criteria provided, single submitter	1840	9.19	7.63	0.805
+BRCA1	p.Asp1840Glu	868615	https://www.ncbi.nlm.nih.gov/clinvar/variation/868615/	criteria provided, single submitter	1840	9.19	7.63	0.805
+BRCA1	p.Asp1840Tyr	648216	https://www.ncbi.nlm.nih.gov/clinvar/variation/648216/	criteria provided, multiple submitters, no conflicts	1840	9.19	7.63	0.805
+BRCA1	p.Ser1841Cys	868617	https://www.ncbi.nlm.nih.gov/clinvar/variation/868617/	criteria provided, single submitter	1841	8.2	7.63	0.777
+BRCA1	p.Ser1841Thr	423044	https://www.ncbi.nlm.nih.gov/clinvar/variation/423044/	reviewed by expert panel	1841	8.2	7.63	0.777
+BRCA1	p.Val1842Ala	864970	https://www.ncbi.nlm.nih.gov/clinvar/variation/864970/	criteria provided, single submitter	1842	25.21	7.63	0.985
+BRCA1	p.Leu1844Phe	868626	https://www.ncbi.nlm.nih.gov/clinvar/variation/868626/	criteria provided, single submitter	1844	11.66	7.63	0.864
+CAPN3	p.Asp128Tyr	3768861	https://www.ncbi.nlm.nih.gov/clinvar/variation/3768861/	criteria provided, single submitter	128	10.78	8.42	0.992
+CAPN3	p.Asp128Val	4868155	https://www.ncbi.nlm.nih.gov/clinvar/variation/4868155/	criteria provided, single submitter	128	10.78	8.42	0.992
+CAPN3	p.Tyr209Asn	4074360	https://www.ncbi.nlm.nih.gov/clinvar/variation/4074360/	criteria provided, single submitter	209	9.98	8.42	0.987
+CAPN3	p.His213Tyr	1055183	https://www.ncbi.nlm.nih.gov/clinvar/variation/1055183/	criteria provided, single submitter	213	8.53	8.42	0.979
+CAPN3	p.Tyr216His	1450477	https://www.ncbi.nlm.nih.gov/clinvar/variation/1450477/	criteria provided, single submitter	216	10.07	8.42	0.989
+CAPN3	p.Ala218Pro	446983	https://www.ncbi.nlm.nih.gov/clinvar/variation/446983/	criteria provided, multiple submitters, no conflicts	218	15.65	8.42	0.998
+CAPN3	p.Gly445Glu	468642	https://www.ncbi.nlm.nih.gov/clinvar/variation/468642/	criteria provided, single submitter	445	11.39	8.42	0.994
+CAPN3	p.Arg493Gln	968561	https://www.ncbi.nlm.nih.gov/clinvar/variation/968561/	criteria provided, multiple submitters, no conflicts	493	9.95	8.42	0.986
+CAPN3	p.Arg493Leu	4924369	https://www.ncbi.nlm.nih.gov/clinvar/variation/4924369/	criteria provided, single submitter	493	9.95	8.42	0.986
+CAPN3	p.Asp764Asn	2501622	https://www.ncbi.nlm.nih.gov/clinvar/variation/2501622/	criteria provided, multiple submitters, no conflicts	764	9.15	8.42	0.984
+DCLRE1C	p.Ile16Met	3730178	https://www.ncbi.nlm.nih.gov/clinvar/variation/3730178/	criteria provided, single submitter	16	8.71	7.3	0.924
+DCLRE1C	p.Asp17Gly	1015912	https://www.ncbi.nlm.nih.gov/clinvar/variation/1015912/	reviewed by expert panel	17	15.37	7.3	0.974
+DCLRE1C	p.Arg18His	841042	https://www.ncbi.nlm.nih.gov/clinvar/variation/841042/	reviewed by expert panel	18	8.01	7.3	0.913
+DCLRE1C	p.Phe30Leu	3500110	https://www.ncbi.nlm.nih.gov/clinvar/variation/3500110/	criteria provided, single submitter	30	8.28	7.3	0.919
+DCLRE1C	p.His33Gln	3233381	https://www.ncbi.nlm.nih.gov/clinvar/variation/3233381/	criteria provided, multiple submitters, no conflicts	33	20.31	7.3	1.0
+DCLRE1C	p.His33Tyr	1041357	https://www.ncbi.nlm.nih.gov/clinvar/variation/1041357/	reviewed by expert panel	33	20.31	7.3	1.0
+DCLRE1C	p.Lys36Glu	2150998	https://www.ncbi.nlm.nih.gov/clinvar/variation/2150998/	reviewed by expert panel	36	7.65	7.3	0.903
+DCLRE1C	p.Leu111Ile	2139106	https://www.ncbi.nlm.nih.gov/clinvar/variation/2139106/	criteria provided, multiple submitters, no conflicts	111	14.63	7.3	0.966
+DCLRE1C	p.Gly114Ser	842503	https://www.ncbi.nlm.nih.gov/clinvar/variation/842503/	criteria provided, multiple submitters, no conflicts	114	14.36	7.3	0.963
+DCLRE1C	p.Pro117Gln	3068164	https://www.ncbi.nlm.nih.gov/clinvar/variation/3068164/	criteria provided, single submitter	117	10.76	7.3	0.945
+DCLRE1C	p.Pro117Leu	522770	https://www.ncbi.nlm.nih.gov/clinvar/variation/522770/	reviewed by expert panel	117	10.76	7.3	0.945
+DCLRE1C	p.Pro117Thr	4238129	https://www.ncbi.nlm.nih.gov/clinvar/variation/4238129/	criteria provided, single submitter	117	10.76	7.3	0.945
+DCLRE1C	p.Gly118Glu	4906622	https://www.ncbi.nlm.nih.gov/clinvar/variation/4906622/	criteria provided, single submitter	118	17.17	7.3	0.992
+DCLRE1C	p.Met121Ile	1027120	https://www.ncbi.nlm.nih.gov/clinvar/variation/1027120/	criteria provided, single submitter	121	16.0	7.3	0.982
+DCLRE1C	p.Met121Leu	951881	https://www.ncbi.nlm.nih.gov/clinvar/variation/951881/	criteria provided, single submitter	121	16.0	7.3	0.982
+DCLRE1C	p.Thr134Lys	3339775	https://www.ncbi.nlm.nih.gov/clinvar/variation/3339775/	criteria provided, single submitter	134	14.25	7.3	0.961
+DNM2	p.Ala360Thr	2881837	https://www.ncbi.nlm.nih.gov/clinvar/variation/2881837/	criteria provided, single submitter	360	8.13	7.86	0.931
+DNM2	p.Arg364Cys	560989	https://www.ncbi.nlm.nih.gov/clinvar/variation/560989/	criteria provided, multiple submitters, no conflicts	364	27.77	7.86	0.983
+DNM2	p.Arg364Gly	949537	https://www.ncbi.nlm.nih.gov/clinvar/variation/949537/	criteria provided, single submitter	364	27.77	7.86	0.983
+DNM2	p.Arg364His	1043275	https://www.ncbi.nlm.nih.gov/clinvar/variation/1043275/	criteria provided, multiple submitters, no conflicts	364	27.77	7.86	0.983
+DNM2	p.Ile365Val	3023872	https://www.ncbi.nlm.nih.gov/clinvar/variation/3023872/	criteria provided, single submitter	365	9.63	7.86	0.942
+DNM2	p.Glu368Gln	2664454	https://www.ncbi.nlm.nih.gov/clinvar/variation/2664454/	no assertion criteria provided	368	31.62	7.86	0.992
+DNM2	p.Phe372Leu	2440958	https://www.ncbi.nlm.nih.gov/clinvar/variation/2440958/	criteria provided, multiple submitters, no conflicts	372	31.44	7.86	0.991
+DNM2	p.Val375Ala	1363462	https://www.ncbi.nlm.nih.gov/clinvar/variation/1363462/	criteria provided, single submitter	375	28.63	7.86	0.985
+DNM2	p.Val375Gly	2664452	https://www.ncbi.nlm.nih.gov/clinvar/variation/2664452/	no assertion criteria provided	375	28.63	7.86	0.985
+DNM2	p.Val520Leu	994174	https://www.ncbi.nlm.nih.gov/clinvar/variation/994174/	criteria provided, multiple submitters, no conflicts	520	8.83	7.86	0.937
+DNM2	p.Gly524Arg	2974709	https://www.ncbi.nlm.nih.gov/clinvar/variation/2974709/	criteria provided, single submitter	524	7.95	7.86	0.927
+DNM2	p.Leu545Val	4709766	https://www.ncbi.nlm.nih.gov/clinvar/variation/4709766/	criteria provided, single submitter	545	15.23	7.86	0.96
+DNM2	p.Glu548Lys	3345200	https://www.ncbi.nlm.nih.gov/clinvar/variation/3345200/	no assertion criteria provided	548	8.13	7.86	0.931
+DNM2	p.Asp574Ala	859377	https://www.ncbi.nlm.nih.gov/clinvar/variation/859377/	criteria provided, multiple submitters, no conflicts	574	13.42	7.86	0.953
+DNM2	p.Phe586Cys	3642427	https://www.ncbi.nlm.nih.gov/clinvar/variation/3642427/	criteria provided, single submitter	586	16.94	7.86	0.963
+DNM2	p.Ala618Ser	657486	https://www.ncbi.nlm.nih.gov/clinvar/variation/657486/	criteria provided, multiple submitters, no conflicts	618	35.54	7.86	0.997
+DNM2	p.Phe620Leu	644940	https://www.ncbi.nlm.nih.gov/clinvar/variation/644940/	criteria provided, single submitter	620	25.79	7.86	0.976
+DNM2	p.Gly624Val	2091810	https://www.ncbi.nlm.nih.gov/clinvar/variation/2091810/	criteria provided, single submitter	624	13.88	7.86	0.954
+DNM2	p.Pro627His	2664456	https://www.ncbi.nlm.nih.gov/clinvar/variation/2664456/	no assertion criteria provided	627	19.58	7.86	0.966
+DNM2	p.Pro627Ser	3638197	https://www.ncbi.nlm.nih.gov/clinvar/variation/3638197/	criteria provided, single submitter	627	19.58	7.86	0.966
+DNM2	p.Arg672Cys	2236783	https://www.ncbi.nlm.nih.gov/clinvar/variation/2236783/	criteria provided, multiple submitters, no conflicts	672	8.79	7.86	0.936
+GAMT	p.Val41Ala	589883	https://www.ncbi.nlm.nih.gov/clinvar/variation/589883/	criteria provided, multiple submitters, no conflicts	41	7.28	7.24	0.93
+GAMT	p.Met42Val	205601	https://www.ncbi.nlm.nih.gov/clinvar/variation/205601/	criteria provided, multiple submitters, no conflicts	42	8.32	7.24	0.952
+GAMT	p.Met50Ile	566179	https://www.ncbi.nlm.nih.gov/clinvar/variation/566179/	criteria provided, multiple submitters, no conflicts	50	8.21	7.24	0.943
+GAMT	p.Leu53Arg	2189402	https://www.ncbi.nlm.nih.gov/clinvar/variation/2189402/	criteria provided, single submitter	53	11.24	7.24	0.987
+GAMT	p.Val67Glu	1395348	https://www.ncbi.nlm.nih.gov/clinvar/variation/1395348/	criteria provided, single submitter	67	9.96	7.24	0.965
+GAMT	p.Val67Met	2153880	https://www.ncbi.nlm.nih.gov/clinvar/variation/2153880/	criteria provided, multiple submitters, no conflicts	67	9.96	7.24	0.965
+GAMT	p.Gly68Asp	4028191	https://www.ncbi.nlm.nih.gov/clinvar/variation/4028191/	criteria provided, single submitter	68	10.65	7.24	0.983
+GAMT	p.Ala74Thr	651193	https://www.ncbi.nlm.nih.gov/clinvar/variation/651193/	criteria provided, multiple submitters, no conflicts	74	8.67	7.24	0.961
+GAMT	p.Ala74Val	2159399	https://www.ncbi.nlm.nih.gov/clinvar/variation/2159399/	criteria provided, single submitter	74	8.67	7.24	0.961
+GAMT	p.Thr167Ile	4526044	https://www.ncbi.nlm.nih.gov/clinvar/variation/4526044/	criteria provided, single submitter	167	13.17	7.24	0.996
+GATM	p.Asp63Asn	4620664	https://www.ncbi.nlm.nih.gov/clinvar/variation/4620664/	criteria provided, single submitter	63	7.34	6.87	1.0
+MLH1	p.Val24Ala	1350120	https://www.ncbi.nlm.nih.gov/clinvar/variation/1350120/	criteria provided, multiple submitters, no conflicts	24	15.31	8.06	0.944
+MLH1	p.Val24Gly	1329377	https://www.ncbi.nlm.nih.gov/clinvar/variation/1329377/	criteria provided, multiple submitters, no conflicts	24	15.31	8.06	0.944
+MLH1	p.Val24Ile	997649	https://www.ncbi.nlm.nih.gov/clinvar/variation/997649/	criteria provided, multiple submitters, no conflicts	24	15.31	8.06	0.944
+MLH1	p.Val24Leu	3705286	https://www.ncbi.nlm.nih.gov/clinvar/variation/3705286/	criteria provided, multiple submitters, no conflicts	24	15.31	8.06	0.944
+MLH1	p.Val24Phe	1470656	https://www.ncbi.nlm.nih.gov/clinvar/variation/1470656/	criteria provided, multiple submitters, no conflicts	24	15.31	8.06	0.944
+MLH1	p.Ile25Ser	2838429	https://www.ncbi.nlm.nih.gov/clinvar/variation/2838429/	criteria provided, single submitter	25	13.0	8.06	0.925
+MLH1	p.Ile25Thr	1365650	https://www.ncbi.nlm.nih.gov/clinvar/variation/1365650/	criteria provided, multiple submitters, no conflicts	25	13.0	8.06	0.925
+MLH1	p.Ile25Val	422984	https://www.ncbi.nlm.nih.gov/clinvar/variation/422984/	criteria provided, multiple submitters, no conflicts	25	13.0	8.06	0.925
+MLH1	p.Ala31Asp	1703518	https://www.ncbi.nlm.nih.gov/clinvar/variation/1703518/	criteria provided, single submitter	31	11.66	8.06	0.92
+MLH1	p.Ala31Thr	420921	https://www.ncbi.nlm.nih.gov/clinvar/variation/420921/	criteria provided, multiple submitters, no conflicts	31	11.66	8.06	0.92
+MLH1	p.Lys33Asn	823596	https://www.ncbi.nlm.nih.gov/clinvar/variation/823596/	criteria provided, multiple submitters, no conflicts	33	10.97	8.06	0.918
+MLH1	p.Lys33Glu	237353	https://www.ncbi.nlm.nih.gov/clinvar/variation/237353/	criteria provided, multiple submitters, no conflicts	33	10.97	8.06	0.918
+MLH1	p.Glu34Asp	855922	https://www.ncbi.nlm.nih.gov/clinvar/variation/855922/	criteria provided, multiple submitters, no conflicts	34	30.49	8.06	0.993
+MLH1	p.Glu34Asp	2176749	https://www.ncbi.nlm.nih.gov/clinvar/variation/2176749/	criteria provided, single submitter	34	30.49	8.06	0.993
+MLH1	p.Glu34Val	1057610	https://www.ncbi.nlm.nih.gov/clinvar/variation/1057610/	criteria provided, multiple submitters, no conflicts	34	30.49	8.06	0.993
+MLH1	p.Met35Ile	525781	https://www.ncbi.nlm.nih.gov/clinvar/variation/525781/	criteria provided, single submitter	35	18.56	8.06	0.954
+MLH1	p.Met35Ile	3774393	https://www.ncbi.nlm.nih.gov/clinvar/variation/3774393/	criteria provided, single submitter	35	18.56	8.06	0.954
+MLH1	p.Met35Leu	2708441	https://www.ncbi.nlm.nih.gov/clinvar/variation/2708441/	criteria provided, single submitter	35	18.56	8.06	0.954
+MLH1	p.Met35Thr	4108545	https://www.ncbi.nlm.nih.gov/clinvar/variation/4108545/	criteria provided, multiple submitters, no conflicts	35	18.56	8.06	0.954
+MLH1	p.Ile36Asn	1786123	https://www.ncbi.nlm.nih.gov/clinvar/variation/1786123/	criteria provided, single submitter	36	21.69	8.06	0.967
+MLH1	p.Ile36Met	182535	https://www.ncbi.nlm.nih.gov/clinvar/variation/182535/	criteria provided, multiple submitters, no conflicts	36	21.69	8.06	0.967
+MLH1	p.Ile36Phe	455372	https://www.ncbi.nlm.nih.gov/clinvar/variation/455372/	criteria provided, multiple submitters, no conflicts	36	21.69	8.06	0.967
+MLH1	p.Ile36Thr	577034	https://www.ncbi.nlm.nih.gov/clinvar/variation/577034/	criteria provided, multiple submitters, no conflicts	36	21.69	8.06	0.967
+MLH1	p.Ile36Val	2586627	https://www.ncbi.nlm.nih.gov/clinvar/variation/2586627/	criteria provided, single submitter	36	21.69	8.06	0.967
+MLH1	p.Glu37Asp	220346	https://www.ncbi.nlm.nih.gov/clinvar/variation/220346/	criteria provided, single submitter	37	15.26	8.06	0.942
+MLH1	p.Glu37Asp	455373	https://www.ncbi.nlm.nih.gov/clinvar/variation/455373/	criteria provided, single submitter	37	15.26	8.06	0.942
+MLH1	p.Cys39Phe	89663	https://www.ncbi.nlm.nih.gov/clinvar/variation/89663/	reviewed by expert panel	39	22.52	8.06	0.974
+MLH1	p.Cys39Ser	3873409	https://www.ncbi.nlm.nih.gov/clinvar/variation/3873409/	criteria provided, single submitter	39	22.52	8.06	0.974
+MLH1	p.Cys39Tyr	89662	https://www.ncbi.nlm.nih.gov/clinvar/variation/89662/	reviewed by expert panel	39	22.52	8.06	0.974
+MLH1	p.Leu40Phe	818578	https://www.ncbi.nlm.nih.gov/clinvar/variation/818578/	criteria provided, multiple submitters, no conflicts	40	17.91	8.06	0.951
+MLH1	p.Leu40Ser	2747509	https://www.ncbi.nlm.nih.gov/clinvar/variation/2747509/	criteria provided, single submitter	40	17.91	8.06	0.951
+MLH1	p.Asp41Glu	4854371	https://www.ncbi.nlm.nih.gov/clinvar/variation/4854371/	criteria provided, single submitter	41	40.81	8.06	1.0
+MLH1	p.Ala42Gly	818732	https://www.ncbi.nlm.nih.gov/clinvar/variation/818732/	criteria provided, multiple submitters, no conflicts	42	28.02	8.06	0.985
+MLH1	p.Ala42Thr	1010053	https://www.ncbi.nlm.nih.gov/clinvar/variation/1010053/	criteria provided, single submitter	42	28.02	8.06	0.985
+MLH1	p.Lys43Arg	3230745	https://www.ncbi.nlm.nih.gov/clinvar/variation/3230745/	criteria provided, single submitter	43	26.75	8.06	0.982
+MLH1	p.Ser44Cys	639639	https://www.ncbi.nlm.nih.gov/clinvar/variation/639639/	criteria provided, multiple submitters, no conflicts	44	21.56	8.06	0.964
+MLH1	p.Ser44Pro	3074546	https://www.ncbi.nlm.nih.gov/clinvar/variation/3074546/	criteria provided, single submitter	44	21.56	8.06	0.964
+MLH1	p.Thr45Ala	405429	https://www.ncbi.nlm.nih.gov/clinvar/variation/405429/	criteria provided, multiple submitters, no conflicts	45	10.62	8.06	0.916
+MLH1	p.Thr45Arg	1022025	https://www.ncbi.nlm.nih.gov/clinvar/variation/1022025/	criteria provided, multiple submitters, no conflicts	45	10.62	8.06	0.916
+MLH1	p.Thr45Pro	1770312	https://www.ncbi.nlm.nih.gov/clinvar/variation/1770312/	criteria provided, single submitter	45	10.62	8.06	0.916
+MLH1	p.Thr45Ser	230155	https://www.ncbi.nlm.nih.gov/clinvar/variation/230155/	criteria provided, single submitter	45	10.62	8.06	0.916
+MLH1	p.Ser46Asn	819045	https://www.ncbi.nlm.nih.gov/clinvar/variation/819045/	criteria provided, multiple submitters, no conflicts	46	9.42	8.06	0.898
+MLH1	p.Ser46Gly	840987	https://www.ncbi.nlm.nih.gov/clinvar/variation/840987/	criteria provided, multiple submitters, no conflicts	46	9.42	8.06	0.898
+MLH1	p.Ser46Leu	3779863	https://www.ncbi.nlm.nih.gov/clinvar/variation/3779863/	criteria provided, single submitter	46	9.42	8.06	0.898
+MLH1	p.Ser46Thr	1771259	https://www.ncbi.nlm.nih.gov/clinvar/variation/1771259/	criteria provided, single submitter	46	9.42	8.06	0.898
+MLH1	p.Ile47Ser	1772004	https://www.ncbi.nlm.nih.gov/clinvar/variation/1772004/	criteria provided, single submitter	47	12.04	8.06	0.922
+MLH1	p.Ile47Val	619505	https://www.ncbi.nlm.nih.gov/clinvar/variation/619505/	criteria provided, multiple submitters, no conflicts	47	12.04	8.06	0.922
+MLH1	p.Ile61Asn	1780925	https://www.ncbi.nlm.nih.gov/clinvar/variation/1780925/	criteria provided, single submitter	61	14.07	8.06	0.934
+MLH1	p.Ile61Met	1781113	https://www.ncbi.nlm.nih.gov/clinvar/variation/1781113/	criteria provided, single submitter	61	14.07	8.06	0.934
+MLH1	p.Ile61Phe	1331818	https://www.ncbi.nlm.nih.gov/clinvar/variation/1331818/	criteria provided, single submitter	61	14.07	8.06	0.934
+MLH1	p.Ile61Ser	455407	https://www.ncbi.nlm.nih.gov/clinvar/variation/455407/	criteria provided, multiple submitters, no conflicts	61	14.07	8.06	0.934
+MLH1	p.Ile61Thr	1780927	https://www.ncbi.nlm.nih.gov/clinvar/variation/1780927/	criteria provided, single submitter	61	14.07	8.06	0.934
+MLH1	p.Ile61Val	405393	https://www.ncbi.nlm.nih.gov/clinvar/variation/405393/	criteria provided, multiple submitters, no conflicts	61	14.07	8.06	0.934
+MLH1	p.Gln62Arg	1036341	https://www.ncbi.nlm.nih.gov/clinvar/variation/1036341/	criteria provided, multiple submitters, no conflicts	62	12.35	8.06	0.923
+MLH1	p.Asn64His	4801619	https://www.ncbi.nlm.nih.gov/clinvar/variation/4801619/	criteria provided, single submitter	64	22.46	8.06	0.973
+MLH1	p.Asn64Tyr	479674	https://www.ncbi.nlm.nih.gov/clinvar/variation/479674/	criteria provided, multiple submitters, no conflicts	64	22.46	8.06	0.973
+MLH1	p.Gly65Val	218021	https://www.ncbi.nlm.nih.gov/clinvar/variation/218021/	criteria provided, single submitter	65	18.92	8.06	0.956
+MLH1	p.Thr66Ala	234208	https://www.ncbi.nlm.nih.gov/clinvar/variation/234208/	criteria provided, multiple submitters, no conflicts	66	21.57	8.06	0.965
+MLH1	p.Thr66Ser	1952595	https://www.ncbi.nlm.nih.gov/clinvar/variation/1952595/	criteria provided, multiple submitters, no conflicts	66	21.57	8.06	0.965
+MLH1	p.Ile68Val	820555	https://www.ncbi.nlm.nih.gov/clinvar/variation/820555/	criteria provided, single submitter	68	29.76	8.06	0.989
+MLH1	p.Arg69Gly	4882194	https://www.ncbi.nlm.nih.gov/clinvar/variation/4882194/	criteria provided, single submitter	69	9.22	8.06	0.896
+MLH1	p.Arg69Met	1785358	https://www.ncbi.nlm.nih.gov/clinvar/variation/1785358/	criteria provided, single submitter	69	9.22	8.06	0.896
+MLH1	p.Arg69Thr	525612	https://www.ncbi.nlm.nih.gov/clinvar/variation/525612/	criteria provided, multiple submitters, no conflicts	69	9.22	8.06	0.896
+MLH1	p.Val76Ala	1788924	https://www.ncbi.nlm.nih.gov/clinvar/variation/1788924/	criteria provided, single submitter	76	18.43	8.06	0.953
+MLH1	p.Val76Leu	863387	https://www.ncbi.nlm.nih.gov/clinvar/variation/863387/	criteria provided, multiple submitters, no conflicts	76	18.43	8.06	0.953
+MLH1	p.Val76Leu	1788767	https://www.ncbi.nlm.nih.gov/clinvar/variation/1788767/	criteria provided, single submitter	76	18.43	8.06	0.953
+MLH1	p.Cys77Gly	642117	https://www.ncbi.nlm.nih.gov/clinvar/variation/642117/	criteria provided, multiple submitters, no conflicts	77	16.68	8.06	0.947
+MLH1	p.Thr81Ala	187452	https://www.ncbi.nlm.nih.gov/clinvar/variation/187452/	criteria provided, multiple submitters, no conflicts	81	17.82	8.06	0.949
+MLH1	p.Thr81Pro	3396558	https://www.ncbi.nlm.nih.gov/clinvar/variation/3396558/	criteria provided, single submitter	81	17.82	8.06	0.949
+MLH1	p.Thr81Ser	233361	https://www.ncbi.nlm.nih.gov/clinvar/variation/233361/	criteria provided, multiple submitters, no conflicts	81	17.82	8.06	0.949
+MLH1	p.Thr81Ser	934812	https://www.ncbi.nlm.nih.gov/clinvar/variation/934812/	criteria provided, multiple submitters, no conflicts	81	17.82	8.06	0.949
+MLH1	p.Thr82Ser	853733	https://www.ncbi.nlm.nih.gov/clinvar/variation/853733/	criteria provided, multiple submitters, no conflicts	82	22.22	8.06	0.971
+MLH1	p.Ser83Asn	662299	https://www.ncbi.nlm.nih.gov/clinvar/variation/662299/	criteria provided, single submitter	83	25.15	8.06	0.98
+MLH1	p.Ser83Gly	937376	https://www.ncbi.nlm.nih.gov/clinvar/variation/937376/	criteria provided, single submitter	83	25.15	8.06	0.98
+MLH1	p.Ser83Ile	3774392	https://www.ncbi.nlm.nih.gov/clinvar/variation/3774392/	criteria provided, single submitter	83	25.15	8.06	0.98
+MLH1	p.Leu85Arg	1792941	https://www.ncbi.nlm.nih.gov/clinvar/variation/1792941/	criteria provided, multiple submitters, no conflicts	85	24.04	8.06	0.978
+MLH1	p.Leu85Gln	4055398	https://www.ncbi.nlm.nih.gov/clinvar/variation/4055398/	criteria provided, single submitter	85	24.04	8.06	0.978
+MLH1	p.Leu85Val	928798	https://www.ncbi.nlm.nih.gov/clinvar/variation/928798/	criteria provided, multiple submitters, no conflicts	85	24.04	8.06	0.978
+MLH1	p.Glu102Gly	3640105	https://www.ncbi.nlm.nih.gov/clinvar/variation/3640105/	criteria provided, single submitter	102	20.04	8.06	0.958
+MLH1	p.Ala103Pro	90163	https://www.ncbi.nlm.nih.gov/clinvar/variation/90163/	criteria provided, multiple submitters, no conflicts	103	27.28	8.06	0.984
+MLH1	p.Ala103Ser	4824787	https://www.ncbi.nlm.nih.gov/clinvar/variation/4824787/	criteria provided, single submitter	103	27.28	8.06	0.984
+MLH1	p.Ala103Thr	835024	https://www.ncbi.nlm.nih.gov/clinvar/variation/835024/	criteria provided, multiple submitters, no conflicts	103	27.28	8.06	0.984
+MLH1	p.Ala103Val	1401987	https://www.ncbi.nlm.nih.gov/clinvar/variation/1401987/	criteria provided, single submitter	103	27.28	8.06	0.984
+MLH1	p.Leu104Ser	455425	https://www.ncbi.nlm.nih.gov/clinvar/variation/455425/	criteria provided, single submitter	104	31.2	8.06	0.995
+MLH1	p.Ala105Asp	1516492	https://www.ncbi.nlm.nih.gov/clinvar/variation/1516492/	criteria provided, single submitter	105	13.58	8.06	0.929
+MLH1	p.Ala105Ser	2716766	https://www.ncbi.nlm.nih.gov/clinvar/variation/2716766/	criteria provided, multiple submitters, no conflicts	105	13.58	8.06	0.929
+MLH1	p.Ala105Thr	1715434	https://www.ncbi.nlm.nih.gov/clinvar/variation/1715434/	criteria provided, single submitter	105	13.58	8.06	0.929
+MLH1	p.Ala105Val	834621	https://www.ncbi.nlm.nih.gov/clinvar/variation/834621/	criteria provided, multiple submitters, no conflicts	105	13.58	8.06	0.929
+MLH1	p.Ser106Arg	1503388	https://www.ncbi.nlm.nih.gov/clinvar/variation/1503388/	criteria provided, single submitter	106	14.07	8.06	0.934
+MLH1	p.Ser106Ile	1013907	https://www.ncbi.nlm.nih.gov/clinvar/variation/1013907/	criteria provided, single submitter	106	14.07	8.06	0.934
+MLH1	p.Ser106Thr	1728528	https://www.ncbi.nlm.nih.gov/clinvar/variation/1728528/	criteria provided, single submitter	106	14.07	8.06	0.934
+MLH1	p.Ile107Leu	483571	https://www.ncbi.nlm.nih.gov/clinvar/variation/483571/	criteria provided, multiple submitters, no conflicts	107	13.26	8.06	0.927
+MLH1	p.Ile115Met	823799	https://www.ncbi.nlm.nih.gov/clinvar/variation/823799/	criteria provided, multiple submitters, no conflicts	115	10.53	8.06	0.913
+MLH1	p.Ile115Thr	943572	https://www.ncbi.nlm.nih.gov/clinvar/variation/943572/	criteria provided, single submitter	115	10.53	8.06	0.913
+MLH1	p.Thr116Ile	576398	https://www.ncbi.nlm.nih.gov/clinvar/variation/576398/	criteria provided, multiple submitters, no conflicts	116	10.03	8.06	0.907
+MLH1	p.Thr117Ala	422124	https://www.ncbi.nlm.nih.gov/clinvar/variation/422124/	criteria provided, multiple submitters, no conflicts	117	8.92	8.06	0.887
+MLH1	p.Lys118Asn	3635634	https://www.ncbi.nlm.nih.gov/clinvar/variation/3635634/	criteria provided, single submitter	118	9.03	8.06	0.891
+MLH1	p.Lys118Gln	1732336	https://www.ncbi.nlm.nih.gov/clinvar/variation/1732336/	criteria provided, multiple submitters, no conflicts	118	9.03	8.06	0.891
+MLH1	p.Lys118Glu	479692	https://www.ncbi.nlm.nih.gov/clinvar/variation/479692/	criteria provided, single submitter	118	9.03	8.06	0.891
+MLH1	p.Asn145Asp	1739838	https://www.ncbi.nlm.nih.gov/clinvar/variation/1739838/	criteria provided, multiple submitters, no conflicts	145	9.56	8.06	0.9
+MLH1	p.Asn145Ile	4758115	https://www.ncbi.nlm.nih.gov/clinvar/variation/4758115/	criteria provided, single submitter	145	9.56	8.06	0.9
+MLH1	p.Asn145Lys	4801622	https://www.ncbi.nlm.nih.gov/clinvar/variation/4801622/	criteria provided, single submitter	145	9.56	8.06	0.9
+MLH1	p.Asn145Ser	455437	https://www.ncbi.nlm.nih.gov/clinvar/variation/455437/	criteria provided, multiple submitters, no conflicts	145	9.56	8.06	0.9
+MLH1	p.Gly147Ala	405410	https://www.ncbi.nlm.nih.gov/clinvar/variation/405410/	criteria provided, single submitter	147	13.63	8.06	0.931
+MLH1	p.Gly147Val	976473	https://www.ncbi.nlm.nih.gov/clinvar/variation/976473/	criteria provided, multiple submitters, no conflicts	147	13.63	8.06	0.931
+MLH1	p.Thr148Ala	4650196	https://www.ncbi.nlm.nih.gov/clinvar/variation/4650196/	criteria provided, single submitter	148	28.52	8.06	0.987
+MLH1	p.Thr148Pro	1740480	https://www.ncbi.nlm.nih.gov/clinvar/variation/1740480/	criteria provided, single submitter	148	28.52	8.06	0.987
+MLH1	p.Gln149His	90220	https://www.ncbi.nlm.nih.gov/clinvar/variation/90220/	criteria provided, multiple submitters, no conflicts	149	15.64	8.06	0.945
+MLH1	p.Gln149His	1740901	https://www.ncbi.nlm.nih.gov/clinvar/variation/1740901/	criteria provided, multiple submitters, no conflicts	149	15.64	8.06	0.945
+MLH1	p.Ile150Asn	185839	https://www.ncbi.nlm.nih.gov/clinvar/variation/185839/	criteria provided, multiple submitters, no conflicts	150	23.87	8.06	0.976
+MLH1	p.Ile150Leu	485793	https://www.ncbi.nlm.nih.gov/clinvar/variation/485793/	criteria provided, multiple submitters, no conflicts	150	23.87	8.06	0.976
+MLH1	p.Ile150Met	1330085	https://www.ncbi.nlm.nih.gov/clinvar/variation/1330085/	criteria provided, single submitter	150	23.87	8.06	0.976
+MLH1	p.Ile190Val	185258	https://www.ncbi.nlm.nih.gov/clinvar/variation/185258/	criteria provided, multiple submitters, no conflicts	190	9.63	8.06	0.905
+MLH1	p.Arg265Leu	1928288	https://www.ncbi.nlm.nih.gov/clinvar/variation/1928288/	criteria provided, multiple submitters, no conflicts	265	14.94	8.06	0.94
+MLH1	p.Asn306Ile	231940	https://www.ncbi.nlm.nih.gov/clinvar/variation/231940/	criteria provided, multiple submitters, no conflicts	306	10.58	8.06	0.914
+MLH1	p.Pro309Ala	3075503	https://www.ncbi.nlm.nih.gov/clinvar/variation/3075503/	criteria provided, multiple submitters, no conflicts	309	10.14	8.06	0.909
+MLH1	p.Pro309His	1766387	https://www.ncbi.nlm.nih.gov/clinvar/variation/1766387/	criteria provided, single submitter	309	10.14	8.06	0.909
+MLH1	p.Pro309Leu	3873418	https://www.ncbi.nlm.nih.gov/clinvar/variation/3873418/	criteria provided, single submitter	309	10.14	8.06	0.909
+MLH1	p.Thr310Arg	491734	https://www.ncbi.nlm.nih.gov/clinvar/variation/491734/	criteria provided, multiple submitters, no conflicts	310	9.19	8.06	0.894
+MLH1	p.Thr310Lys	1035503	https://www.ncbi.nlm.nih.gov/clinvar/variation/1035503/	criteria provided, multiple submitters, no conflicts	310	9.19	8.06	0.894
+MLH1	p.Lys311Asn	233984	https://www.ncbi.nlm.nih.gov/clinvar/variation/233984/	criteria provided, multiple submitters, no conflicts	311	20.85	8.06	0.96
+MLH1	p.Leu636Arg	1782419	https://www.ncbi.nlm.nih.gov/clinvar/variation/1782419/	criteria provided, single submitter	636	9.61	8.06	0.903
+MLH1	p.Leu636Val	220846	https://www.ncbi.nlm.nih.gov/clinvar/variation/220846/	criteria provided, multiple submitters, no conflicts	636	9.61	8.06	0.903
+MLH1	p.Gly638Arg	1425242	https://www.ncbi.nlm.nih.gov/clinvar/variation/1425242/	criteria provided, multiple submitters, no conflicts	638	9.57	8.06	0.902
+MLH1	p.Gly638Glu	1782535	https://www.ncbi.nlm.nih.gov/clinvar/variation/1782535/	criteria provided, single submitter	638	9.57	8.06	0.902
+MLH1	p.Gly638Leu	3768901	https://www.ncbi.nlm.nih.gov/clinvar/variation/3768901/	criteria provided, single submitter	638	9.57	8.06	0.902
+MLH1	p.Leu639Ile	4108568	https://www.ncbi.nlm.nih.gov/clinvar/variation/4108568/	criteria provided, single submitter	639	9.19	8.06	0.894
+MLH1	p.Leu639Phe	1365221	https://www.ncbi.nlm.nih.gov/clinvar/variation/1365221/	criteria provided, multiple submitters, no conflicts	639	9.19	8.06	0.894
+MLH1	p.Leu639Ser	1716162	https://www.ncbi.nlm.nih.gov/clinvar/variation/1716162/	criteria provided, multiple submitters, no conflicts	639	9.19	8.06	0.894
+MLH1	p.Phe656Ile	3635663	https://www.ncbi.nlm.nih.gov/clinvar/variation/3635663/	criteria provided, multiple submitters, no conflicts	656	14.41	8.06	0.936
+MLH1	p.Phe656Val	1709836	https://www.ncbi.nlm.nih.gov/clinvar/variation/1709836/	criteria provided, multiple submitters, no conflicts	656	14.41	8.06	0.936
+MLH1	p.Leu660Val	2586626	https://www.ncbi.nlm.nih.gov/clinvar/variation/2586626/	criteria provided, single submitter	660	8.94	8.06	0.889
+MLH1	p.Glu679Ala	1311974	https://www.ncbi.nlm.nih.gov/clinvar/variation/1311974/	criteria provided, multiple submitters, no conflicts	679	14.56	8.06	0.938
+MLH1	p.Glu679Asp	4801641	https://www.ncbi.nlm.nih.gov/clinvar/variation/4801641/	criteria provided, single submitter	679	14.56	8.06	0.938
+MLH1	p.Glu679Gly	1784815	https://www.ncbi.nlm.nih.gov/clinvar/variation/1784815/	criteria provided, multiple submitters, no conflicts	679	14.56	8.06	0.938
+MLH1	p.Ala681Pro	233523	https://www.ncbi.nlm.nih.gov/clinvar/variation/233523/	reviewed by expert panel	681	8.44	8.06	0.883
+MLH1	p.Ala681Val	90011	https://www.ncbi.nlm.nih.gov/clinvar/variation/90011/	reviewed by expert panel	681	8.44	8.06	0.883
+MSH2	p.Val148Ala	629014	https://www.ncbi.nlm.nih.gov/clinvar/variation/629014/	criteria provided, multiple submitters, no conflicts	148	11.03	8.29	0.89
+MSH2	p.Val148Leu	945408	https://www.ncbi.nlm.nih.gov/clinvar/variation/945408/	criteria provided, multiple submitters, no conflicts	148	11.03	8.29	0.89
+MSH2	p.Gly149Ala	491827	https://www.ncbi.nlm.nih.gov/clinvar/variation/491827/	criteria provided, multiple submitters, no conflicts	149	11.59	8.29	0.899
+MSH2	p.Gly149Cys	3609995	https://www.ncbi.nlm.nih.gov/clinvar/variation/3609995/	criteria provided, single submitter	149	11.59	8.29	0.899
+MSH2	p.Gly149Val	645148	https://www.ncbi.nlm.nih.gov/clinvar/variation/645148/	criteria provided, single submitter	149	11.59	8.29	0.899
+MSH2	p.Val150Ile	582751	https://www.ncbi.nlm.nih.gov/clinvar/variation/582751/	criteria provided, multiple submitters, no conflicts	150	8.75	8.29	0.859
+MSH2	p.Val150Leu	651558	https://www.ncbi.nlm.nih.gov/clinvar/variation/651558/	criteria provided, single submitter	150	8.75	8.29	0.859
+MSH2	p.Lys151Glu	5024718	https://www.ncbi.nlm.nih.gov/clinvar/variation/5024718/	criteria provided, single submitter	151	9.48	8.29	0.875
+MSH2	p.Lys151Thr	628504	https://www.ncbi.nlm.nih.gov/clinvar/variation/628504/	criteria provided, multiple submitters, no conflicts	151	9.48	8.29	0.875
+MSH2	p.Val161Gly	2823716	https://www.ncbi.nlm.nih.gov/clinvar/variation/2823716/	criteria provided, multiple submitters, no conflicts	161	9.47	8.29	0.872
+MSH2	p.Val161Leu	573477	https://www.ncbi.nlm.nih.gov/clinvar/variation/573477/	criteria provided, single submitter	161	9.47	8.29	0.872
+MSH2	p.Val161Phe	1743355	https://www.ncbi.nlm.nih.gov/clinvar/variation/1743355/	criteria provided, multiple submitters, no conflicts	161	9.47	8.29	0.872
+MSH2	p.Gly162Ala	91106	https://www.ncbi.nlm.nih.gov/clinvar/variation/91106/	criteria provided, multiple submitters, no conflicts	162	11.65	8.29	0.901
+MSH2	p.Gly162Val	1743632	https://www.ncbi.nlm.nih.gov/clinvar/variation/1743632/	criteria provided, single submitter	162	11.65	8.29	0.901
+MSH2	p.Val163Ile	2843461	https://www.ncbi.nlm.nih.gov/clinvar/variation/2843461/	criteria provided, multiple submitters, no conflicts	163	12.06	8.29	0.908
+MSH2	p.Val163Phe	1970541	https://www.ncbi.nlm.nih.gov/clinvar/variation/1970541/	criteria provided, single submitter	163	12.06	8.29	0.908
+MSH2	p.Gly164Ala	2453505	https://www.ncbi.nlm.nih.gov/clinvar/variation/2453505/	criteria provided, single submitter	164	14.42	8.29	0.929
+MSH2	p.Tyr165Asn	4758025	https://www.ncbi.nlm.nih.gov/clinvar/variation/4758025/	criteria provided, single submitter	165	8.93	8.29	0.862
+MSH2	p.Tyr165Cys	480912	https://www.ncbi.nlm.nih.gov/clinvar/variation/480912/	criteria provided, multiple submitters, no conflicts	165	8.93	8.29	0.862
+MSH2	p.Tyr165His	4687369	https://www.ncbi.nlm.nih.gov/clinvar/variation/4687369/	criteria provided, single submitter	165	8.93	8.29	0.862
+MSH2	p.Cys176Gly	2453480	https://www.ncbi.nlm.nih.gov/clinvar/variation/2453480/	criteria provided, single submitter	176	9.62	8.29	0.876
+MSH2	p.Cys176Phe	455596	https://www.ncbi.nlm.nih.gov/clinvar/variation/455596/	criteria provided, multiple submitters, no conflicts	176	9.62	8.29	0.876
+MSH2	p.Cys176Tyr	1481965	https://www.ncbi.nlm.nih.gov/clinvar/variation/1481965/	criteria provided, single submitter	176	9.62	8.29	0.876
+MSH2	p.Val200Ala	1750945	https://www.ncbi.nlm.nih.gov/clinvar/variation/1750945/	criteria provided, multiple submitters, no conflicts	200	8.92	8.29	0.861
+MSH2	p.Val200Phe	2453467	https://www.ncbi.nlm.nih.gov/clinvar/variation/2453467/	criteria provided, single submitter	200	8.92	8.29	0.861
+MSH2	p.Leu201Ile	3338900	https://www.ncbi.nlm.nih.gov/clinvar/variation/3338900/	criteria provided, single submitter	201	9.12	8.29	0.869
+MSH2	p.Phe294Cys	479808	https://www.ncbi.nlm.nih.gov/clinvar/variation/479808/	criteria provided, single submitter	294	12.01	8.29	0.906
+MSH2	p.Phe294Ser	919566	https://www.ncbi.nlm.nih.gov/clinvar/variation/919566/	criteria provided, multiple submitters, no conflicts	294	12.01	8.29	0.906
+MSH2	p.Leu310His	3387048	https://www.ncbi.nlm.nih.gov/clinvar/variation/3387048/	criteria provided, multiple submitters, no conflicts	310	11.05	8.29	0.891
+MSH2	p.Leu310Ile	4880082	https://www.ncbi.nlm.nih.gov/clinvar/variation/4880082/	criteria provided, single submitter	310	11.05	8.29	0.891
+MSH2	p.Leu310Phe	1502458	https://www.ncbi.nlm.nih.gov/clinvar/variation/1502458/	criteria provided, multiple submitters, no conflicts	310	11.05	8.29	0.891
+MSH2	p.Leu310Val	232925	https://www.ncbi.nlm.nih.gov/clinvar/variation/232925/	criteria provided, multiple submitters, no conflicts	310	11.05	8.29	0.891
+MSH2	p.Leu326Met	1768131	https://www.ncbi.nlm.nih.gov/clinvar/variation/1768131/	criteria provided, single submitter	326	16.37	8.29	0.938
+MSH2	p.Leu326Pro	1467549	https://www.ncbi.nlm.nih.gov/clinvar/variation/1467549/	criteria provided, single submitter	326	16.37	8.29	0.938
+MSH2	p.Leu326Val	1450705	https://www.ncbi.nlm.nih.gov/clinvar/variation/1450705/	criteria provided, single submitter	326	16.37	8.29	0.938
+MSH2	p.Asn331Asp	91271	https://www.ncbi.nlm.nih.gov/clinvar/variation/91271/	reviewed by expert panel	331	12.6	8.29	0.914
+MSH2	p.Asn331His	3670630	https://www.ncbi.nlm.nih.gov/clinvar/variation/3670630/	criteria provided, single submitter	331	12.6	8.29	0.914
+MSH2	p.Asn331Tyr	3633391	https://www.ncbi.nlm.nih.gov/clinvar/variation/3633391/	criteria provided, single submitter	331	12.6	8.29	0.914
+MSH2	p.Lys332Asn	3071335	https://www.ncbi.nlm.nih.gov/clinvar/variation/3071335/	criteria provided, single submitter	332	11.4	8.29	0.895
+MSH2	p.Lys332Gln	2131863	https://www.ncbi.nlm.nih.gov/clinvar/variation/2131863/	criteria provided, single submitter	332	11.4	8.29	0.895
+MSH2	p.Lys332Met	1043083	https://www.ncbi.nlm.nih.gov/clinvar/variation/1043083/	criteria provided, multiple submitters, no conflicts	332	11.4	8.29	0.895
+MSH2	p.Cys333Gly	2773608	https://www.ncbi.nlm.nih.gov/clinvar/variation/2773608/	criteria provided, single submitter	333	12.19	8.29	0.911
+MSH2	p.Lys334Asn	950501	https://www.ncbi.nlm.nih.gov/clinvar/variation/950501/	criteria provided, single submitter	334	10.47	8.29	0.885
+MSH2	p.Lys334Gln	2131107	https://www.ncbi.nlm.nih.gov/clinvar/variation/2131107/	criteria provided, single submitter	334	10.47	8.29	0.885
+MSH2	p.Lys334Glu	918510	https://www.ncbi.nlm.nih.gov/clinvar/variation/918510/	criteria provided, single submitter	334	10.47	8.29	0.885
+MSH2	p.Thr335Ala	1774537	https://www.ncbi.nlm.nih.gov/clinvar/variation/1774537/	criteria provided, single submitter	335	8.7	8.29	0.858
+MSH2	p.Pro336His	1787126	https://www.ncbi.nlm.nih.gov/clinvar/variation/1787126/	criteria provided, single submitter	336	8.34	8.29	0.855
+MSH2	p.Pro336Leu	1350214	https://www.ncbi.nlm.nih.gov/clinvar/variation/1350214/	criteria provided, multiple submitters, no conflicts	336	8.34	8.29	0.855
+MSH2	p.Pro336Ser	90500	https://www.ncbi.nlm.nih.gov/clinvar/variation/90500/	criteria provided, multiple submitters, no conflicts	336	8.34	8.29	0.855
+MSH2	p.Pro336Thr	408470	https://www.ncbi.nlm.nih.gov/clinvar/variation/408470/	criteria provided, single submitter	336	8.34	8.29	0.855
+MSH2	p.Gln337Arg	479824	https://www.ncbi.nlm.nih.gov/clinvar/variation/479824/	criteria provided, multiple submitters, no conflicts	337	11.83	8.29	0.903
+MSH2	p.Gln339Arg	2089397	https://www.ncbi.nlm.nih.gov/clinvar/variation/2089397/	criteria provided, multiple submitters, no conflicts	339	11.68	8.29	0.902
+MSH2	p.Gln339Pro	408489	https://www.ncbi.nlm.nih.gov/clinvar/variation/408489/	criteria provided, multiple submitters, no conflicts	339	11.68	8.29	0.902
+MSH2	p.Val342Ala	1769403	https://www.ncbi.nlm.nih.gov/clinvar/variation/1769403/	criteria provided, multiple submitters, no conflicts	342	33.87	8.29	0.99
+MSH2	p.Val342Ile	90508	https://www.ncbi.nlm.nih.gov/clinvar/variation/90508/	criteria provided, multiple submitters, no conflicts	342	33.87	8.29	0.99
+MSH2	p.Val342Leu	2014266	https://www.ncbi.nlm.nih.gov/clinvar/variation/2014266/	criteria provided, single submitter	342	33.87	8.29	0.99
+MSH2	p.Asn343Lys	408468	https://www.ncbi.nlm.nih.gov/clinvar/variation/408468/	criteria provided, single submitter	343	24.78	8.29	0.972
+MSH2	p.Gln344Arg	3072051	https://www.ncbi.nlm.nih.gov/clinvar/variation/3072051/	criteria provided, single submitter	344	21.13	8.29	0.959
+MSH2	p.Gln344Lys	156503	https://www.ncbi.nlm.nih.gov/clinvar/variation/156503/	criteria provided, single submitter	344	21.13	8.29	0.959
+MSH2	p.Trp345Cys	1482580	https://www.ncbi.nlm.nih.gov/clinvar/variation/1482580/	criteria provided, single submitter	345	35.42	8.29	0.993
+MSH2	p.Trp345Gly	619563	https://www.ncbi.nlm.nih.gov/clinvar/variation/619563/	criteria provided, single submitter	345	35.42	8.29	0.993
+MSH2	p.Ile346Thr	1772995	https://www.ncbi.nlm.nih.gov/clinvar/variation/1772995/	criteria provided, single submitter	346	29.25	8.29	0.978
+MSH2	p.Ile346Val	949725	https://www.ncbi.nlm.nih.gov/clinvar/variation/949725/	criteria provided, multiple submitters, no conflicts	346	29.25	8.29	0.978
+MSH2	p.Lys347Asn	858789	https://www.ncbi.nlm.nih.gov/clinvar/variation/858789/	criteria provided, single submitter	347	9.19	8.29	0.87
+MSH2	p.Lys347Gln	3230801	https://www.ncbi.nlm.nih.gov/clinvar/variation/3230801/	criteria provided, single submitter	347	9.19	8.29	0.87
+MSH2	p.Gln348Glu	525706	https://www.ncbi.nlm.nih.gov/clinvar/variation/525706/	criteria provided, multiple submitters, no conflicts	348	13.02	8.29	0.918
+MSH2	p.Gln348His	1775067	https://www.ncbi.nlm.nih.gov/clinvar/variation/1775067/	criteria provided, multiple submitters, no conflicts	348	13.02	8.29	0.918
+MSH2	p.Gln348His	2203065	https://www.ncbi.nlm.nih.gov/clinvar/variation/2203065/	criteria provided, multiple submitters, no conflicts	348	13.02	8.29	0.918
+MSH2	p.Gln348Pro	4799758	https://www.ncbi.nlm.nih.gov/clinvar/variation/4799758/	criteria provided, single submitter	348	13.02	8.29	0.918
+MSH2	p.Leu350His	4279063	https://www.ncbi.nlm.nih.gov/clinvar/variation/4279063/	criteria provided, single submitter	350	14.18	8.29	0.926
+MSH2	p.Leu350Pro	1776464	https://www.ncbi.nlm.nih.gov/clinvar/variation/1776464/	criteria provided, single submitter	350	14.18	8.29	0.926
+MSH2	p.Leu350Val	479855	https://www.ncbi.nlm.nih.gov/clinvar/variation/479855/	criteria provided, multiple submitters, no conflicts	350	14.18	8.29	0.926
+MSH2	p.Met351Arg	455469	https://www.ncbi.nlm.nih.gov/clinvar/variation/455469/	criteria provided, single submitter	351	12.94	8.29	0.917
+MSH2	p.Met351Leu	1171331	https://www.ncbi.nlm.nih.gov/clinvar/variation/1171331/	criteria provided, single submitter	351	12.94	8.29	0.917
+MSH2	p.Asp352Asn	1055169	https://www.ncbi.nlm.nih.gov/clinvar/variation/1055169/	criteria provided, multiple submitters, no conflicts	352	11.88	8.29	0.905
+MSH2	p.Asp352Glu	3072528	https://www.ncbi.nlm.nih.gov/clinvar/variation/3072528/	criteria provided, multiple submitters, no conflicts	352	11.88	8.29	0.905
+MSH2	p.Asp352Gly	1778328	https://www.ncbi.nlm.nih.gov/clinvar/variation/1778328/	criteria provided, single submitter	352	11.88	8.29	0.905
+MSH2	p.Asp352Tyr	4652553	https://www.ncbi.nlm.nih.gov/clinvar/variation/4652553/	criteria provided, single submitter	352	11.88	8.29	0.905
+MSH2	p.Lys353Asn	1779617	https://www.ncbi.nlm.nih.gov/clinvar/variation/1779617/	criteria provided, single submitter	353	23.04	8.29	0.964
+MSH2	p.Asn354His	1718987	https://www.ncbi.nlm.nih.gov/clinvar/variation/1718987/	criteria provided, single submitter	354	10.67	8.29	0.887
+MSH2	p.Arg355Gly	2004124	https://www.ncbi.nlm.nih.gov/clinvar/variation/2004124/	criteria provided, single submitter	355	17.13	8.29	0.942
+MSH2	p.Arg355Ile	182556	https://www.ncbi.nlm.nih.gov/clinvar/variation/182556/	criteria provided, multiple submitters, no conflicts	355	17.13	8.29	0.942
+MSH2	p.Ile356Met	1449512	https://www.ncbi.nlm.nih.gov/clinvar/variation/1449512/	criteria provided, multiple submitters, no conflicts	356	26.92	8.29	0.975
+MSH2	p.Ile356Val	1716678	https://www.ncbi.nlm.nih.gov/clinvar/variation/1716678/	criteria provided, multiple submitters, no conflicts	356	26.92	8.29	0.975
+MSH2	p.Glu357Lys	1465499	https://www.ncbi.nlm.nih.gov/clinvar/variation/1465499/	criteria provided, multiple submitters, no conflicts	357	15.61	8.29	0.937
+MSH2	p.Glu357Val	1461222	https://www.ncbi.nlm.nih.gov/clinvar/variation/1461222/	criteria provided, multiple submitters, no conflicts	357	15.61	8.29	0.937
+MSH2	p.Glu358Ala	141473	https://www.ncbi.nlm.nih.gov/clinvar/variation/141473/	criteria provided, multiple submitters, no conflicts	358	17.13	8.29	0.943
+MSH2	p.Glu358Asp	1784516	https://www.ncbi.nlm.nih.gov/clinvar/variation/1784516/	criteria provided, single submitter	358	17.13	8.29	0.943
+MSH2	p.Glu358Gly	3633392	https://www.ncbi.nlm.nih.gov/clinvar/variation/3633392/	criteria provided, single submitter	358	17.13	8.29	0.943
+MSH2	p.Arg359Lys	483691	https://www.ncbi.nlm.nih.gov/clinvar/variation/483691/	criteria provided, multiple submitters, no conflicts	359	27.26	8.29	0.976
+MSH2	p.Leu360Phe	1786426	https://www.ncbi.nlm.nih.gov/clinvar/variation/1786426/	criteria provided, single submitter	360	19.46	8.29	0.955
+MSH2	p.Leu360Trp	633312	https://www.ncbi.nlm.nih.gov/clinvar/variation/633312/	criteria provided, multiple submitters, no conflicts	360	19.46	8.29	0.955
+MSH2	p.Asn361Thr	822126	https://www.ncbi.nlm.nih.gov/clinvar/variation/822126/	criteria provided, single submitter	361	13.64	8.29	0.925
+MSH2	p.Leu362Ile	2201491	https://www.ncbi.nlm.nih.gov/clinvar/variation/2201491/	criteria provided, single submitter	362	13.27	8.29	0.919
+MSH2	p.Leu362Tyr	1058421	https://www.ncbi.nlm.nih.gov/clinvar/variation/1058421/	criteria provided, single submitter	362	13.27	8.29	0.919
+MSH2	p.Val363Leu	3069732	https://www.ncbi.nlm.nih.gov/clinvar/variation/3069732/	criteria provided, single submitter	363	21.31	8.29	0.961
+MSH2	p.Val363Met	644679	https://www.ncbi.nlm.nih.gov/clinvar/variation/644679/	criteria provided, multiple submitters, no conflicts	363	21.31	8.29	0.961
+MSH2	p.Glu364Asp	658137	https://www.ncbi.nlm.nih.gov/clinvar/variation/658137/	criteria provided, single submitter	364	14.35	8.29	0.928
+MSH2	p.Glu364Lys	628839	https://www.ncbi.nlm.nih.gov/clinvar/variation/628839/	criteria provided, multiple submitters, no conflicts	364	14.35	8.29	0.928
+MSH2	p.Glu364Val	479785	https://www.ncbi.nlm.nih.gov/clinvar/variation/479785/	criteria provided, single submitter	364	14.35	8.29	0.928
+MSH2	p.Phe366Leu	1388375	https://www.ncbi.nlm.nih.gov/clinvar/variation/1388375/	criteria provided, multiple submitters, no conflicts	366	10.15	8.29	0.881
+MSH2	p.Phe366Ser	957505	https://www.ncbi.nlm.nih.gov/clinvar/variation/957505/	criteria provided, single submitter	366	10.15	8.29	0.881
+MSH2	p.Leu381Ile	822239	https://www.ncbi.nlm.nih.gov/clinvar/variation/822239/	criteria provided, multiple submitters, no conflicts	381	9.41	8.29	0.871
+MSH2	p.Leu381Phe	1443547	https://www.ncbi.nlm.nih.gov/clinvar/variation/1443547/	criteria provided, multiple submitters, no conflicts	381	9.41	8.29	0.871
+MSH2	p.Leu381Val	1433384	https://www.ncbi.nlm.nih.gov/clinvar/variation/1433384/	criteria provided, single submitter	381	9.41	8.29	0.871
+MSH2	p.Ala600Pro	646298	https://www.ncbi.nlm.nih.gov/clinvar/variation/646298/	criteria provided, single submitter	600	16.71	8.29	0.94
+MSH2	p.Gln601His	479829	https://www.ncbi.nlm.nih.gov/clinvar/variation/479829/	criteria provided, multiple submitters, no conflicts	601	23.01	8.29	0.963
+MSH2	p.Gln601Pro	1499710	https://www.ncbi.nlm.nih.gov/clinvar/variation/1499710/	criteria provided, single submitter	601	23.01	8.29	0.963
+MSH2	p.Asp603Asn	90790	https://www.ncbi.nlm.nih.gov/clinvar/variation/90790/	reviewed by expert panel	603	12.06	8.29	0.907
+MSH2	p.Asp603Lys	1780493	https://www.ncbi.nlm.nih.gov/clinvar/variation/1780493/	criteria provided, single submitter	603	12.06	8.29	0.907
+MSH2	p.Ala604Gly	1051008	https://www.ncbi.nlm.nih.gov/clinvar/variation/1051008/	criteria provided, multiple submitters, no conflicts	604	24.65	8.29	0.97
+MSH2	p.Ala604Val	3779899	https://www.ncbi.nlm.nih.gov/clinvar/variation/3779899/	criteria provided, single submitter	604	24.65	8.29	0.97
+MSH2	p.Val606Asp	141180	https://www.ncbi.nlm.nih.gov/clinvar/variation/141180/	criteria provided, multiple submitters, no conflicts	606	16.87	8.29	0.941
+MSH2	p.Val606Gly	1780696	https://www.ncbi.nlm.nih.gov/clinvar/variation/1780696/	criteria provided, single submitter	606	16.87	8.29	0.941
+MSH2	p.Val606Phe	2692221	https://www.ncbi.nlm.nih.gov/clinvar/variation/2692221/	criteria provided, single submitter	606	16.87	8.29	0.941
+MSH2	p.Ser607Arg	2863350	https://www.ncbi.nlm.nih.gov/clinvar/variation/2863350/	criteria provided, single submitter	607	24.15	8.29	0.966
+MSH2	p.Ser607Asn	3072555	https://www.ncbi.nlm.nih.gov/clinvar/variation/3072555/	criteria provided, single submitter	607	24.15	8.29	0.966
+MSH2	p.Ser607Cys	1015160	https://www.ncbi.nlm.nih.gov/clinvar/variation/1015160/	criteria provided, single submitter	607	24.15	8.29	0.966
+MSH2	p.Ser607Thr	1409694	https://www.ncbi.nlm.nih.gov/clinvar/variation/1409694/	criteria provided, single submitter	607	24.15	8.29	0.966
+MSH2	p.Phe608Leu	3678225	https://www.ncbi.nlm.nih.gov/clinvar/variation/3678225/	criteria provided, single submitter	608	53.68	8.29	1.0
+MSH2	p.Ala609Gly	630106	https://www.ncbi.nlm.nih.gov/clinvar/variation/630106/	criteria provided, multiple submitters, no conflicts	609	15.38	8.29	0.936
+MSH2	p.Ala609Ile	4954976	https://www.ncbi.nlm.nih.gov/clinvar/variation/4954976/	criteria provided, single submitter	609	15.38	8.29	0.936
+MSH2	p.Ala609Pro	433890	https://www.ncbi.nlm.nih.gov/clinvar/variation/433890/	criteria provided, single submitter	609	15.38	8.29	0.936
+MSH2	p.Ala609Val	1502496	https://www.ncbi.nlm.nih.gov/clinvar/variation/1502496/	criteria provided, multiple submitters, no conflicts	609	15.38	8.29	0.936
+MSH2	p.Ser612Leu	3874875	https://www.ncbi.nlm.nih.gov/clinvar/variation/3874875/	criteria provided, single submitter	612	24.41	8.29	0.967
+MSH2	p.Pro618Ala	820184	https://www.ncbi.nlm.nih.gov/clinvar/variation/820184/	criteria provided, multiple submitters, no conflicts	618	17.31	8.29	0.945
+MSH2	p.Pro618Leu	489926	https://www.ncbi.nlm.nih.gov/clinvar/variation/489926/	criteria provided, multiple submitters, no conflicts	618	17.31	8.29	0.945
+MSH2	p.Pro618Ser	653460	https://www.ncbi.nlm.nih.gov/clinvar/variation/653460/	criteria provided, multiple submitters, no conflicts	618	17.31	8.29	0.945
+MSH2	p.Tyr619Ser	3891718	https://www.ncbi.nlm.nih.gov/clinvar/variation/3891718/	criteria provided, single submitter	619	18.41	8.29	0.952
+MSH2	p.Val620Ala	1781465	https://www.ncbi.nlm.nih.gov/clinvar/variation/1781465/	criteria provided, single submitter	620	24.74	8.29	0.971
+MSH2	p.Val620Ile	1961644	https://www.ncbi.nlm.nih.gov/clinvar/variation/1961644/	criteria provided, single submitter	620	24.74	8.29	0.971
+MSH2	p.Ile624Thr	1781703	https://www.ncbi.nlm.nih.gov/clinvar/variation/1781703/	criteria provided, multiple submitters, no conflicts	624	21.1	8.29	0.958
+MSH2	p.Ile624Val	455531	https://www.ncbi.nlm.nih.gov/clinvar/variation/455531/	criteria provided, multiple submitters, no conflicts	624	21.1	8.29	0.958
+MSH2	p.Ile633Leu	1384173	https://www.ncbi.nlm.nih.gov/clinvar/variation/1384173/	criteria provided, single submitter	633	9.09	8.29	0.865
+MSH2	p.Ile633Met	1478124	https://www.ncbi.nlm.nih.gov/clinvar/variation/1478124/	criteria provided, single submitter	633	9.09	8.29	0.865
+MSH2	p.Lys635Asn	1349456	https://www.ncbi.nlm.nih.gov/clinvar/variation/1349456/	criteria provided, single submitter	635	12.23	8.29	0.912
+MSH2	p.Lys635Glu	3633406	https://www.ncbi.nlm.nih.gov/clinvar/variation/3633406/	criteria provided, single submitter	635	12.23	8.29	0.912
+MSH2	p.Ser637Pro	1503123	https://www.ncbi.nlm.nih.gov/clinvar/variation/1503123/	criteria provided, single submitter	637	10.72	8.29	0.888
+MSH2	p.Ser637Thr	4768863	https://www.ncbi.nlm.nih.gov/clinvar/variation/4768863/	criteria provided, single submitter	637	10.72	8.29	0.888
+MSH2	p.Ser637Tyr	4739555	https://www.ncbi.nlm.nih.gov/clinvar/variation/4739555/	criteria provided, single submitter	637	10.72	8.29	0.888
+MSH2	p.Arg638Gly	4750116	https://www.ncbi.nlm.nih.gov/clinvar/variation/4750116/	criteria provided, multiple submitters, no conflicts	638	12.16	8.29	0.91
+MSH2	p.Arg638Lys	1809566	https://www.ncbi.nlm.nih.gov/clinvar/variation/1809566/	criteria provided, multiple submitters, no conflicts	638	12.16	8.29	0.91
+MSH2	p.His639Arg	90818	https://www.ncbi.nlm.nih.gov/clinvar/variation/90818/	criteria provided, multiple submitters, no conflicts	639	11.59	8.29	0.899
+MSH2	p.His639Asn	2784531	https://www.ncbi.nlm.nih.gov/clinvar/variation/2784531/	criteria provided, multiple submitters, no conflicts	639	11.59	8.29	0.899
+MSH2	p.His639Pro	1490228	https://www.ncbi.nlm.nih.gov/clinvar/variation/1490228/	criteria provided, multiple submitters, no conflicts	639	11.59	8.29	0.899
+MSH2	p.Ala640Gly	960411	https://www.ncbi.nlm.nih.gov/clinvar/variation/960411/	criteria provided, single submitter	640	13.62	8.29	0.924
+MSH2	p.Ala640Thr	649682	https://www.ncbi.nlm.nih.gov/clinvar/variation/649682/	criteria provided, single submitter	640	13.62	8.29	0.924
+MSH2	p.Pro652Ala	525691	https://www.ncbi.nlm.nih.gov/clinvar/variation/525691/	criteria provided, single submitter	652	9.47	8.29	0.873
+MSH2	p.Pro652Leu	1360918	https://www.ncbi.nlm.nih.gov/clinvar/variation/1360918/	criteria provided, multiple submitters, no conflicts	652	9.47	8.29	0.873
+MSH2	p.Pro652Ser	1171494	https://www.ncbi.nlm.nih.gov/clinvar/variation/1171494/	criteria provided, multiple submitters, no conflicts	652	9.47	8.29	0.873
+MSH2	p.Pro652Thr	234174	https://www.ncbi.nlm.nih.gov/clinvar/variation/234174/	criteria provided, multiple submitters, no conflicts	652	9.47	8.29	0.873
+MSH2	p.Asn653His	1783323	https://www.ncbi.nlm.nih.gov/clinvar/variation/1783323/	criteria provided, single submitter	653	11.15	8.29	0.894
+MSH2	p.Asn653Lys	1783376	https://www.ncbi.nlm.nih.gov/clinvar/variation/1783376/	criteria provided, single submitter	653	11.15	8.29	0.894
+MSH2	p.Asn653Tyr	1967303	https://www.ncbi.nlm.nih.gov/clinvar/variation/1967303/	criteria provided, single submitter	653	11.15	8.29	0.894
+MSH2	p.Met672Thr	3398612	https://www.ncbi.nlm.nih.gov/clinvar/variation/3398612/	criteria provided, single submitter	672	9.09	8.29	0.866
+MSH2	p.Gly673Ala	1714159	https://www.ncbi.nlm.nih.gov/clinvar/variation/1714159/	criteria provided, single submitter	673	9.08	8.29	0.864
+MSH2	p.Gly673Arg	619566	https://www.ncbi.nlm.nih.gov/clinvar/variation/619566/	criteria provided, single submitter	673	9.08	8.29	0.864
+MSH2	p.Gly673Val	921287	https://www.ncbi.nlm.nih.gov/clinvar/variation/921287/	criteria provided, multiple submitters, no conflicts	673	9.08	8.29	0.864
+MSH2	p.Thr677Ile	3296221	https://www.ncbi.nlm.nih.gov/clinvar/variation/3296221/	criteria provided, single submitter	677	12.34	8.29	0.913
+MSH2	p.Ile679Met	3633408	https://www.ncbi.nlm.nih.gov/clinvar/variation/3633408/	criteria provided, single submitter	679	11.08	8.29	0.893
+MSH2	p.Ile679Phe	1784807	https://www.ncbi.nlm.nih.gov/clinvar/variation/1784807/	criteria provided, single submitter	679	11.08	8.29	0.893
+MSH2	p.Ile679Val	2899361	https://www.ncbi.nlm.nih.gov/clinvar/variation/2899361/	criteria provided, multiple submitters, no conflicts	679	11.08	8.29	0.893
+MSH2	p.Arg680Gln	579393	https://www.ncbi.nlm.nih.gov/clinvar/variation/579393/	criteria provided, multiple submitters, no conflicts	680	13.45	8.29	0.922
+MSH2	p.Arg680Leu	1021808	https://www.ncbi.nlm.nih.gov/clinvar/variation/1021808/	criteria provided, multiple submitters, no conflicts	680	13.45	8.29	0.922
+MSH2	p.Gln681Arg	3633407	https://www.ncbi.nlm.nih.gov/clinvar/variation/3633407/	criteria provided, single submitter	681	18.01	8.29	0.948
+MSH2	p.Gln681Leu	1784925	https://www.ncbi.nlm.nih.gov/clinvar/variation/1784925/	criteria provided, single submitter	681	18.01	8.29	0.948
+MSH2	p.Thr682Pro	4799766	https://www.ncbi.nlm.nih.gov/clinvar/variation/4799766/	criteria provided, single submitter	682	14.65	8.29	0.932
+MSH2	p.Gly683Ala	3069674	https://www.ncbi.nlm.nih.gov/clinvar/variation/3069674/	criteria provided, multiple submitters, no conflicts	683	17.97	8.29	0.947
+MSH2	p.Val684Ala	1785084	https://www.ncbi.nlm.nih.gov/clinvar/variation/1785084/	criteria provided, single submitter	684	33.62	8.29	0.989
+MSH2	p.Val684Leu	408561	https://www.ncbi.nlm.nih.gov/clinvar/variation/408561/	criteria provided, multiple submitters, no conflicts	684	33.62	8.29	0.989
+MSH2	p.Ile685Leu	1171156	https://www.ncbi.nlm.nih.gov/clinvar/variation/1171156/	criteria provided, multiple submitters, no conflicts	685	46.83	8.29	0.999
+MSH2	p.Ile685Met	525774	https://www.ncbi.nlm.nih.gov/clinvar/variation/525774/	criteria provided, multiple submitters, no conflicts	685	46.83	8.29	0.999
+MSH2	p.Ile685Thr	1009120	https://www.ncbi.nlm.nih.gov/clinvar/variation/1009120/	criteria provided, multiple submitters, no conflicts	685	46.83	8.29	0.999
+MSH2	p.Val686Ala	1785151	https://www.ncbi.nlm.nih.gov/clinvar/variation/1785151/	criteria provided, single submitter	686	33.19	8.29	0.987
+MSH2	p.Val686Ile	1785138	https://www.ncbi.nlm.nih.gov/clinvar/variation/1785138/	criteria provided, single submitter	686	33.19	8.29	0.987
+MSH2	p.Val686Leu	1785141	https://www.ncbi.nlm.nih.gov/clinvar/variation/1785141/	criteria provided, single submitter	686	33.19	8.29	0.987
+MSH2	p.Met688Leu	653674	https://www.ncbi.nlm.nih.gov/clinvar/variation/653674/	criteria provided, single submitter	688	44.41	8.29	0.995
+MSH2	p.Ala689Val	408523	https://www.ncbi.nlm.nih.gov/clinvar/variation/408523/	criteria provided, single submitter	689	46.41	8.29	0.998
+MSH2	p.Gln690Glu	3230829	https://www.ncbi.nlm.nih.gov/clinvar/variation/3230829/	criteria provided, single submitter	690	30.46	8.29	0.982
+MSH2	p.Gln690His	1002257	https://www.ncbi.nlm.nih.gov/clinvar/variation/1002257/	criteria provided, multiple submitters, no conflicts	690	30.46	8.29	0.982
+MSH2	p.Ile691Ser	1171116	https://www.ncbi.nlm.nih.gov/clinvar/variation/1171116/	criteria provided, multiple submitters, no conflicts	691	29.09	8.29	0.977
+MSH2	p.Cys693Arg	566928	https://www.ncbi.nlm.nih.gov/clinvar/variation/566928/	criteria provided, multiple submitters, no conflicts	693	45.77	8.29	0.996
+MSH2	p.Cys693Gly	3891719	https://www.ncbi.nlm.nih.gov/clinvar/variation/3891719/	criteria provided, single submitter	693	45.77	8.29	0.996
+MSH2	p.Cys693Ser	3671968	https://www.ncbi.nlm.nih.gov/clinvar/variation/3671968/	criteria provided, single submitter	693	45.77	8.29	0.996
+MSH2	p.Phe694Val	4759731	https://www.ncbi.nlm.nih.gov/clinvar/variation/4759731/	criteria provided, single submitter	694	30.2	8.29	0.981
+MSH2	p.Val695Ala	1010933	https://www.ncbi.nlm.nih.gov/clinvar/variation/1010933/	criteria provided, multiple submitters, no conflicts	695	30.58	8.29	0.983
+MSH2	p.Val695Leu	1942809	https://www.ncbi.nlm.nih.gov/clinvar/variation/1942809/	criteria provided, multiple submitters, no conflicts	695	30.58	8.29	0.983
+MSH2	p.Pro696Ala	619567	https://www.ncbi.nlm.nih.gov/clinvar/variation/619567/	criteria provided, multiple submitters, no conflicts	696	24.65	8.29	0.97
+MSH2	p.Pro696Ser	483672	https://www.ncbi.nlm.nih.gov/clinvar/variation/483672/	criteria provided, multiple submitters, no conflicts	696	24.65	8.29	0.97
+MSH2	p.Pro696Thr	4860291	https://www.ncbi.nlm.nih.gov/clinvar/variation/4860291/	criteria provided, single submitter	696	24.65	8.29	0.97
+MSH2	p.Glu698Lys	3076119	https://www.ncbi.nlm.nih.gov/clinvar/variation/3076119/	criteria provided, multiple submitters, no conflicts	698	18.37	8.29	0.951
+MSH2	p.Ser699Ala	629140	https://www.ncbi.nlm.nih.gov/clinvar/variation/629140/	criteria provided, single submitter	699	17.61	8.29	0.946
+MSH2	p.Ser699Leu	220151	https://www.ncbi.nlm.nih.gov/clinvar/variation/220151/	criteria provided, single submitter	699	17.61	8.29	0.946
+MSH2	p.Ala700Gly	1785840	https://www.ncbi.nlm.nih.gov/clinvar/variation/1785840/	criteria provided, multiple submitters, no conflicts	700	19.21	8.29	0.954
+MSH2	p.Ala700Lys	580969	https://www.ncbi.nlm.nih.gov/clinvar/variation/580969/	criteria provided, single submitter	700	19.21	8.29	0.954
+MSH2	p.Ala700Thr	1785830	https://www.ncbi.nlm.nih.gov/clinvar/variation/1785830/	criteria provided, single submitter	700	19.21	8.29	0.954
+MSH2	p.Glu701Gly	2044545	https://www.ncbi.nlm.nih.gov/clinvar/variation/2044545/	criteria provided, multiple submitters, no conflicts	701	10.16	8.29	0.882
+MSH2	p.Val702Gly	90887	https://www.ncbi.nlm.nih.gov/clinvar/variation/90887/	criteria provided, multiple submitters, no conflicts	702	34.36	8.29	0.992
+MSH2	p.Asp748Asn	485827	https://www.ncbi.nlm.nih.gov/clinvar/variation/485827/	criteria provided, multiple submitters, no conflicts	748	11.48	8.29	0.896
+MSH2	p.Asp748Gly	1788307	https://www.ncbi.nlm.nih.gov/clinvar/variation/1788307/	criteria provided, single submitter	748	11.48	8.29	0.896
+MSH2	p.Glu749Asp	3398635	https://www.ncbi.nlm.nih.gov/clinvar/variation/3398635/	criteria provided, single submitter	749	13.34	8.29	0.92
+MSH2	p.Ala781Thr	525738	https://www.ncbi.nlm.nih.gov/clinvar/variation/525738/	criteria provided, multiple submitters, no conflicts	781	13.56	8.29	0.923
+MSH2	p.Ala781Val	2682240	https://www.ncbi.nlm.nih.gov/clinvar/variation/2682240/	criteria provided, single submitter	781	13.56	8.29	0.923
+MSH2	p.His783Arg	141236	https://www.ncbi.nlm.nih.gov/clinvar/variation/141236/	criteria provided, multiple submitters, no conflicts	783	10.45	8.29	0.884
+MSH2	p.His783Asn	4799773	https://www.ncbi.nlm.nih.gov/clinvar/variation/4799773/	criteria provided, single submitter	783	10.45	8.29	0.884
+MSH2	p.His783Asp	455556	https://www.ncbi.nlm.nih.gov/clinvar/variation/455556/	criteria provided, multiple submitters, no conflicts	783	10.45	8.29	0.884
+MSH2	p.His783Tyr	525836	https://www.ncbi.nlm.nih.gov/clinvar/variation/525836/	criteria provided, multiple submitters, no conflicts	783	10.45	8.29	0.884
+MSH6	p.Tyr366His	4111198	https://www.ncbi.nlm.nih.gov/clinvar/variation/4111198/	criteria provided, single submitter	366	9.4	8.45	0.956
+MSH6	p.His367Asn	41586	https://www.ncbi.nlm.nih.gov/clinvar/variation/41586/	criteria provided, single submitter	367	10.86	8.45	0.973
+MSH6	p.His367Asp	2839106	https://www.ncbi.nlm.nih.gov/clinvar/variation/2839106/	criteria provided, single submitter	367	10.86	8.45	0.973
+MSH6	p.His367Gln	3633919	https://www.ncbi.nlm.nih.gov/clinvar/variation/3633919/	criteria provided, single submitter	367	10.86	8.45	0.973
+MSH6	p.His367Leu	2773634	https://www.ncbi.nlm.nih.gov/clinvar/variation/2773634/	criteria provided, multiple submitters, no conflicts	367	10.86	8.45	0.973
+MSH6	p.His367Pro	822171	https://www.ncbi.nlm.nih.gov/clinvar/variation/822171/	criteria provided, single submitter	367	10.86	8.45	0.973
+MSH6	p.Leu373Arg	3076132	https://www.ncbi.nlm.nih.gov/clinvar/variation/3076132/	criteria provided, single submitter	373	9.22	8.45	0.952
+MSH6	p.Leu373Ile	4111235	https://www.ncbi.nlm.nih.gov/clinvar/variation/4111235/	criteria provided, single submitter	373	9.22	8.45	0.952
+MSH6	p.Leu373Pro	1717842	https://www.ncbi.nlm.nih.gov/clinvar/variation/1717842/	criteria provided, multiple submitters, no conflicts	373	9.22	8.45	0.952
+MSH6	p.Leu373Val	1026683	https://www.ncbi.nlm.nih.gov/clinvar/variation/1026683/	criteria provided, single submitter	373	9.22	8.45	0.952
+MSH6	p.Phe402Ser	5024884	https://www.ncbi.nlm.nih.gov/clinvar/variation/5024884/	criteria provided, single submitter	402	8.81	8.45	0.944
+MSH6	p.Phe402Tyr	3913700	https://www.ncbi.nlm.nih.gov/clinvar/variation/3913700/	criteria provided, single submitter	402	8.81	8.45	0.944
+MSH6	p.Phe402Val	2587357	https://www.ncbi.nlm.nih.gov/clinvar/variation/2587357/	criteria provided, multiple submitters, no conflicts	402	8.81	8.45	0.944
+MSH6	p.Met410Ile	4825269	https://www.ncbi.nlm.nih.gov/clinvar/variation/4825269/	criteria provided, single submitter	410	12.16	8.45	0.983
+MSH6	p.Met410Leu	4860416	https://www.ncbi.nlm.nih.gov/clinvar/variation/4860416/	criteria provided, single submitter	410	12.16	8.45	0.983
+MSH6	p.Met410Thr	3076133	https://www.ncbi.nlm.nih.gov/clinvar/variation/3076133/	criteria provided, single submitter	410	12.16	8.45	0.983
+MSH6	p.Met410Val	2068281	https://www.ncbi.nlm.nih.gov/clinvar/variation/2068281/	criteria provided, multiple submitters, no conflicts	410	12.16	8.45	0.983
+MSH6	p.Lys417Arg	4111212	https://www.ncbi.nlm.nih.gov/clinvar/variation/4111212/	criteria provided, single submitter	417	9.6	8.45	0.959
+MSH6	p.Lys417Asn	835307	https://www.ncbi.nlm.nih.gov/clinvar/variation/835307/	criteria provided, multiple submitters, no conflicts	417	9.6	8.45	0.959
+MSH6	p.Lys417Asn	2859992	https://www.ncbi.nlm.nih.gov/clinvar/variation/2859992/	criteria provided, single submitter	417	9.6	8.45	0.959
+MSH6	p.Lys417Thr	483840	https://www.ncbi.nlm.nih.gov/clinvar/variation/483840/	criteria provided, multiple submitters, no conflicts	417	9.6	8.45	0.959
+MSH6	p.Phe421Leu	4800196	https://www.ncbi.nlm.nih.gov/clinvar/variation/4800196/	criteria provided, single submitter	421	8.87	8.45	0.946
+MSH6	p.Ile425Thr	1480387	https://www.ncbi.nlm.nih.gov/clinvar/variation/1480387/	criteria provided, single submitter	425	15.09	8.45	0.993
+MSH6	p.Cys426Gly	1766707	https://www.ncbi.nlm.nih.gov/clinvar/variation/1766707/	criteria provided, single submitter	426	11.87	8.45	0.98
+MSH6	p.Cys426Tyr	1050454	https://www.ncbi.nlm.nih.gov/clinvar/variation/1050454/	criteria provided, single submitter	426	11.87	8.45	0.98
+MSH6	p.Tyr427Asn	3633926	https://www.ncbi.nlm.nih.gov/clinvar/variation/3633926/	criteria provided, single submitter	427	10.75	8.45	0.972
+MSH6	p.Tyr427Asp	924399	https://www.ncbi.nlm.nih.gov/clinvar/variation/924399/	criteria provided, multiple submitters, no conflicts	427	10.75	8.45	0.972
+MSH6	p.Tyr427His	1469922	https://www.ncbi.nlm.nih.gov/clinvar/variation/1469922/	criteria provided, multiple submitters, no conflicts	427	10.75	8.45	0.972
+MSH6	p.Val429Ala	1378405	https://www.ncbi.nlm.nih.gov/clinvar/variation/1378405/	criteria provided, multiple submitters, no conflicts	429	10.6	8.45	0.969
+MSH6	p.Val429Gly	1437708	https://www.ncbi.nlm.nih.gov/clinvar/variation/1437708/	criteria provided, single submitter	429	10.6	8.45	0.969
+MSH6	p.Val429Leu	4843690	https://www.ncbi.nlm.nih.gov/clinvar/variation/4843690/	criteria provided, single submitter	429	10.6	8.45	0.969
+MSH6	p.Val429Met	921616	https://www.ncbi.nlm.nih.gov/clinvar/variation/921616/	criteria provided, multiple submitters, no conflicts	429	10.6	8.45	0.969
+MSH6	p.Tyr433Asn	1769250	https://www.ncbi.nlm.nih.gov/clinvar/variation/1769250/	criteria provided, single submitter	433	11.3	8.45	0.976
+MSH6	p.Tyr433Cys	1769262	https://www.ncbi.nlm.nih.gov/clinvar/variation/1769262/	criteria provided, single submitter	433	11.3	8.45	0.976
+MSH6	p.Tyr433His	1769252	https://www.ncbi.nlm.nih.gov/clinvar/variation/1769252/	criteria provided, single submitter	433	11.3	8.45	0.976
+MSH6	p.Tyr433Phe	853321	https://www.ncbi.nlm.nih.gov/clinvar/variation/853321/	criteria provided, single submitter	433	11.3	8.45	0.976
+MSH6	p.Leu435Gln	4954997	https://www.ncbi.nlm.nih.gov/clinvar/variation/4954997/	criteria provided, single submitter	435	16.0	8.45	0.998
+MSH6	p.Tyr436Cys	629105	https://www.ncbi.nlm.nih.gov/clinvar/variation/629105/	criteria provided, multiple submitters, no conflicts	436	13.15	8.45	0.988
+MSH6	p.Tyr436His	1433974	https://www.ncbi.nlm.nih.gov/clinvar/variation/1433974/	criteria provided, single submitter	436	13.15	8.45	0.988
+MSH6	p.His437Arg	1370812	https://www.ncbi.nlm.nih.gov/clinvar/variation/1370812/	criteria provided, single submitter	437	9.55	8.45	0.957
+MSH6	p.His437Gln	2773636	https://www.ncbi.nlm.nih.gov/clinvar/variation/2773636/	criteria provided, single submitter	437	9.55	8.45	0.957
+MSH6	p.His437Tyr	940820	https://www.ncbi.nlm.nih.gov/clinvar/variation/940820/	criteria provided, single submitter	437	9.55	8.45	0.957
+MSH6	p.Met438Arg	1320765	https://www.ncbi.nlm.nih.gov/clinvar/variation/1320765/	criteria provided, multiple submitters, no conflicts	438	11.29	8.45	0.975
+MSH6	p.Met438Ile	1769757	https://www.ncbi.nlm.nih.gov/clinvar/variation/1769757/	criteria provided, single submitter	438	11.29	8.45	0.975
+MSH6	p.Met438Thr	965513	https://www.ncbi.nlm.nih.gov/clinvar/variation/965513/	criteria provided, multiple submitters, no conflicts	438	11.29	8.45	0.975
+MSH6	p.Asp439Asn	1769787	https://www.ncbi.nlm.nih.gov/clinvar/variation/1769787/	criteria provided, single submitter	439	11.75	8.45	0.978
+MSH6	p.Asp439Tyr	2573964	https://www.ncbi.nlm.nih.gov/clinvar/variation/2573964/	criteria provided, multiple submitters, no conflicts	439	11.75	8.45	0.978
+MSH6	p.Ala440Ser	1769836	https://www.ncbi.nlm.nih.gov/clinvar/variation/1769836/	criteria provided, single submitter	440	8.88	8.45	0.947
+MSH6	p.Ala440Thr	2773637	https://www.ncbi.nlm.nih.gov/clinvar/variation/2773637/	criteria provided, single submitter	440	8.88	8.45	0.947
+MSH6	p.Ala440Val	1769847	https://www.ncbi.nlm.nih.gov/clinvar/variation/1769847/	criteria provided, single submitter	440	8.88	8.45	0.947
+MSH6	p.Leu441Phe	489962	https://www.ncbi.nlm.nih.gov/clinvar/variation/489962/	criteria provided, multiple submitters, no conflicts	441	8.71	8.45	0.942
+MSH6	p.Leu441Val	584616	https://www.ncbi.nlm.nih.gov/clinvar/variation/584616/	criteria provided, multiple submitters, no conflicts	441	8.71	8.45	0.942
+MSH6	p.Ile442Asn	818936	https://www.ncbi.nlm.nih.gov/clinvar/variation/818936/	criteria provided, multiple submitters, no conflicts	442	8.97	8.45	0.949
+MSH6	p.Ile442Leu	3572421	https://www.ncbi.nlm.nih.gov/clinvar/variation/3572421/	criteria provided, single submitter	442	8.97	8.45	0.949
+MSH6	p.Ile442Phe	1045830	https://www.ncbi.nlm.nih.gov/clinvar/variation/1045830/	criteria provided, single submitter	442	8.97	8.45	0.949
+MSH6	p.Ile442Ser	4860421	https://www.ncbi.nlm.nih.gov/clinvar/variation/4860421/	criteria provided, single submitter	442	8.97	8.45	0.949
+MSH6	p.Trp456Cys	2676816	https://www.ncbi.nlm.nih.gov/clinvar/variation/2676816/	criteria provided, multiple submitters, no conflicts	456	10.22	8.45	0.967
+MSH6	p.Trp456Ser	3875088	https://www.ncbi.nlm.nih.gov/clinvar/variation/3875088/	criteria provided, single submitter	456	10.22	8.45	0.967
+MSH6	p.Ala457Pro	1463206	https://www.ncbi.nlm.nih.gov/clinvar/variation/1463206/	criteria provided, multiple submitters, no conflicts	457	10.43	8.45	0.968
+MSH6	p.Ala457Ser	3230497	https://www.ncbi.nlm.nih.gov/clinvar/variation/3230497/	criteria provided, single submitter	457	10.43	8.45	0.968
+MSH6	p.Ala457Thr	479915	https://www.ncbi.nlm.nih.gov/clinvar/variation/479915/	criteria provided, single submitter	457	10.43	8.45	0.968
+MSH6	p.Ala457Val	1938685	https://www.ncbi.nlm.nih.gov/clinvar/variation/1938685/	criteria provided, multiple submitters, no conflicts	457	10.43	8.45	0.968
+MSH6	p.His458Arg	3076135	https://www.ncbi.nlm.nih.gov/clinvar/variation/3076135/	criteria provided, single submitter	458	15.55	8.45	0.996
+MSH6	p.His458Asp	2863354	https://www.ncbi.nlm.nih.gov/clinvar/variation/2863354/	criteria provided, single submitter	458	15.55	8.45	0.996
+MSH6	p.His458Pro	1771091	https://www.ncbi.nlm.nih.gov/clinvar/variation/1771091/	criteria provided, multiple submitters, no conflicts	458	15.55	8.45	0.996
+MSH6	p.His458Tyr	1771077	https://www.ncbi.nlm.nih.gov/clinvar/variation/1771077/	criteria provided, single submitter	458	15.55	8.45	0.996
+MSH6	p.Ser459Phe	1771172	https://www.ncbi.nlm.nih.gov/clinvar/variation/1771172/	criteria provided, multiple submitters, no conflicts	459	12.23	8.45	0.984
+MSH6	p.Ser459Thr	1510374	https://www.ncbi.nlm.nih.gov/clinvar/variation/1510374/	criteria provided, single submitter	459	12.23	8.45	0.984
+MSH6	p.Ser459Tyr	2765155	https://www.ncbi.nlm.nih.gov/clinvar/variation/2765155/	criteria provided, single submitter	459	12.23	8.45	0.984
+MSH6	p.Val483Leu	188121	https://www.ncbi.nlm.nih.gov/clinvar/variation/188121/	criteria provided, multiple submitters, no conflicts	483	8.81	8.45	0.943
+MSH6	p.Val483Met	939531	https://www.ncbi.nlm.nih.gov/clinvar/variation/939531/	criteria provided, multiple submitters, no conflicts	483	8.81	8.45	0.943
+MSH6	p.Met733Ile	483838	https://www.ncbi.nlm.nih.gov/clinvar/variation/483838/	criteria provided, multiple submitters, no conflicts	733	15.19	8.45	0.995
+MSH6	p.Met733Ile	1350955	https://www.ncbi.nlm.nih.gov/clinvar/variation/1350955/	criteria provided, single submitter	733	15.19	8.45	0.995
+MSH6	p.Met733Thr	1787525	https://www.ncbi.nlm.nih.gov/clinvar/variation/1787525/	criteria provided, single submitter	733	15.19	8.45	0.995
+MSH6	p.Val734Glu	410409	https://www.ncbi.nlm.nih.gov/clinvar/variation/410409/	criteria provided, multiple submitters, no conflicts	734	9.26	8.45	0.953
+MSH6	p.Val734Gly	3633946	https://www.ncbi.nlm.nih.gov/clinvar/variation/3633946/	criteria provided, single submitter	734	9.26	8.45	0.953
+MSH6	p.Val734Leu	1397198	https://www.ncbi.nlm.nih.gov/clinvar/variation/1397198/	criteria provided, multiple submitters, no conflicts	734	9.26	8.45	0.953
+MSH6	p.Val762Ala	1488147	https://www.ncbi.nlm.nih.gov/clinvar/variation/1488147/	criteria provided, multiple submitters, no conflicts	762	8.5	8.45	0.941
+MSH6	p.Val762Ile	935359	https://www.ncbi.nlm.nih.gov/clinvar/variation/935359/	criteria provided, multiple submitters, no conflicts	762	8.5	8.45	0.941
+MSH6	p.Val762Phe	3296408	https://www.ncbi.nlm.nih.gov/clinvar/variation/3296408/	criteria provided, single submitter	762	8.5	8.45	0.941
+MSH6	p.Asp763Ala	932699	https://www.ncbi.nlm.nih.gov/clinvar/variation/932699/	criteria provided, single submitter	763	11.26	8.45	0.974
+MSH6	p.Asp763Asn	619576	https://www.ncbi.nlm.nih.gov/clinvar/variation/619576/	criteria provided, single submitter	763	11.26	8.45	0.974
+MSH6	p.Asp763Glu	1789060	https://www.ncbi.nlm.nih.gov/clinvar/variation/1789060/	criteria provided, single submitter	763	11.26	8.45	0.974
+MSH6	p.Asp763Gly	410460	https://www.ncbi.nlm.nih.gov/clinvar/variation/410460/	criteria provided, multiple submitters, no conflicts	763	11.26	8.45	0.974
+MSH6	p.Asp763His	1789034	https://www.ncbi.nlm.nih.gov/clinvar/variation/1789034/	criteria provided, multiple submitters, no conflicts	763	11.26	8.45	0.974
+MSH6	p.Cys765Ser	455186	https://www.ncbi.nlm.nih.gov/clinvar/variation/455186/	criteria provided, multiple submitters, no conflicts	765	9.7	8.45	0.962
+MSH6	p.Cys765Tyr	2756264	https://www.ncbi.nlm.nih.gov/clinvar/variation/2756264/	criteria provided, single submitter	765	9.7	8.45	0.962
+MSH6	p.Cys765Tyr	3894500	https://www.ncbi.nlm.nih.gov/clinvar/variation/3894500/	criteria provided, single submitter	765	9.7	8.45	0.962
+MSH6	p.Gly770Ala	3398952	https://www.ncbi.nlm.nih.gov/clinvar/variation/3398952/	criteria provided, single submitter	770	9.55	8.45	0.958
+MSH6	p.Gly770Asp	141080	https://www.ncbi.nlm.nih.gov/clinvar/variation/141080/	criteria provided, multiple submitters, no conflicts	770	9.55	8.45	0.958
+MSH6	p.Gly770Ser	1789389	https://www.ncbi.nlm.nih.gov/clinvar/variation/1789389/	criteria provided, single submitter	770	9.55	8.45	0.958
+MSH6	p.Gly770Val	1789397	https://www.ncbi.nlm.nih.gov/clinvar/variation/1789397/	criteria provided, single submitter	770	9.55	8.45	0.958
+MSH6	p.Leu773His	1021170	https://www.ncbi.nlm.nih.gov/clinvar/variation/1021170/	criteria provided, single submitter	773	10.66	8.45	0.971
+MSH6	p.Leu773Phe	1361030	https://www.ncbi.nlm.nih.gov/clinvar/variation/1361030/	criteria provided, multiple submitters, no conflicts	773	10.66	8.45	0.971
+MSH6	p.Leu773Val	419439	https://www.ncbi.nlm.nih.gov/clinvar/variation/419439/	criteria provided, multiple submitters, no conflicts	773	10.66	8.45	0.971
+MSH6	p.Leu774Ile	4860399	https://www.ncbi.nlm.nih.gov/clinvar/variation/4860399/	criteria provided, single submitter	774	18.7	8.45	1.0
+MSH6	p.Lys775Arg	4841295	https://www.ncbi.nlm.nih.gov/clinvar/variation/4841295/	criteria provided, single submitter	775	12.05	8.45	0.982
+MSH6	p.Lys775Gln	957715	https://www.ncbi.nlm.nih.gov/clinvar/variation/957715/	criteria provided, multiple submitters, no conflicts	775	12.05	8.45	0.982
+MSH6	p.Lys775Glu	3633948	https://www.ncbi.nlm.nih.gov/clinvar/variation/3633948/	criteria provided, single submitter	775	12.05	8.45	0.982
+MSH6	p.Lys775Met	3072092	https://www.ncbi.nlm.nih.gov/clinvar/variation/3072092/	criteria provided, single submitter	775	12.05	8.45	0.982
+MSH6	p.Gln776His	495707	https://www.ncbi.nlm.nih.gov/clinvar/variation/495707/	criteria provided, multiple submitters, no conflicts	776	11.82	8.45	0.979
+MSH6	p.Gln776Leu	923599	https://www.ncbi.nlm.nih.gov/clinvar/variation/923599/	criteria provided, multiple submitters, no conflicts	776	11.82	8.45	0.979
+MSH6	p.Gln776Pro	3913726	https://www.ncbi.nlm.nih.gov/clinvar/variation/3913726/	criteria provided, single submitter	776	11.82	8.45	0.979
+MSH6	p.Trp777Arg	3633949	https://www.ncbi.nlm.nih.gov/clinvar/variation/3633949/	criteria provided, single submitter	777	17.36	8.45	0.999
+MSH6	p.Trp777Cys	489980	https://www.ncbi.nlm.nih.gov/clinvar/variation/489980/	criteria provided, single submitter	777	17.36	8.45	0.999
+MSH6	p.Trp777Leu	1789720	https://www.ncbi.nlm.nih.gov/clinvar/variation/1789720/	criteria provided, single submitter	777	17.36	8.45	0.999
+MSH6	p.Leu778His	1054176	https://www.ncbi.nlm.nih.gov/clinvar/variation/1054176/	criteria provided, single submitter	778	14.72	8.45	0.992
+MSH6	p.Leu778Ile	1789739	https://www.ncbi.nlm.nih.gov/clinvar/variation/1789739/	criteria provided, single submitter	778	14.72	8.45	0.992
+MSH6	p.Leu778Phe	821112	https://www.ncbi.nlm.nih.gov/clinvar/variation/821112/	criteria provided, multiple submitters, no conflicts	778	14.72	8.45	0.992
+MSH6	p.Leu778Val	1055294	https://www.ncbi.nlm.nih.gov/clinvar/variation/1055294/	criteria provided, multiple submitters, no conflicts	778	14.72	8.45	0.992
+MSH6	p.Ala780Asp	1789811	https://www.ncbi.nlm.nih.gov/clinvar/variation/1789811/	criteria provided, single submitter	780	12.94	8.45	0.986
+MSH6	p.Ala780Pro	3875092	https://www.ncbi.nlm.nih.gov/clinvar/variation/3875092/	criteria provided, single submitter	780	12.94	8.45	0.986
+MSH6	p.Leu782His	4825274	https://www.ncbi.nlm.nih.gov/clinvar/variation/4825274/	criteria provided, single submitter	782	8.97	8.45	0.949
+MSH6	p.Leu782Ile	954482	https://www.ncbi.nlm.nih.gov/clinvar/variation/954482/	criteria provided, single submitter	782	8.97	8.45	0.949
+MSH6	p.Leu782Phe	630566	https://www.ncbi.nlm.nih.gov/clinvar/variation/630566/	criteria provided, multiple submitters, no conflicts	782	8.97	8.45	0.949
+MSH6	p.Leu782Val	455190	https://www.ncbi.nlm.nih.gov/clinvar/variation/455190/	criteria provided, multiple submitters, no conflicts	782	8.97	8.45	0.949
+MSH6	p.Cys783Tyr	3076143	https://www.ncbi.nlm.nih.gov/clinvar/variation/3076143/	criteria provided, single submitter	783	9.02	8.45	0.951
+MSH6	p.Ala787Asp	4860387	https://www.ncbi.nlm.nih.gov/clinvar/variation/4860387/	criteria provided, single submitter	787	9.94	8.45	0.965
+MSH6	p.Ala787Gly	410458	https://www.ncbi.nlm.nih.gov/clinvar/variation/410458/	criteria provided, single submitter	787	9.94	8.45	0.965
+MSH6	p.Ala787Ser	922475	https://www.ncbi.nlm.nih.gov/clinvar/variation/922475/	criteria provided, multiple submitters, no conflicts	787	9.94	8.45	0.965
+MSH6	p.Ala787Thr	1790116	https://www.ncbi.nlm.nih.gov/clinvar/variation/1790116/	criteria provided, multiple submitters, no conflicts	787	9.94	8.45	0.965
+MSH6	p.Ala787Val	1790155	https://www.ncbi.nlm.nih.gov/clinvar/variation/1790155/	criteria provided, single submitter	787	9.94	8.45	0.965
+MSH6	p.Arg791Cys	185830	https://www.ncbi.nlm.nih.gov/clinvar/variation/185830/	criteria provided, multiple submitters, no conflicts	791	8.49	8.45	0.94
+MSH6	p.Arg791Gly	4800214	https://www.ncbi.nlm.nih.gov/clinvar/variation/4800214/	criteria provided, single submitter	791	8.49	8.45	0.94
+MSH6	p.Arg791Pro	4825260	https://www.ncbi.nlm.nih.gov/clinvar/variation/4825260/	criteria provided, single submitter	791	8.49	8.45	0.94
+MSH6	p.Arg791Ser	4657568	https://www.ncbi.nlm.nih.gov/clinvar/variation/4657568/	criteria provided, single submitter	791	8.49	8.45	0.94
+MSH6	p.Val1059Ala	4657972	https://www.ncbi.nlm.nih.gov/clinvar/variation/4657972/	criteria provided, single submitter	1059	13.34	8.45	0.989
+MSH6	p.Val1059Ile	455239	https://www.ncbi.nlm.nih.gov/clinvar/variation/455239/	criteria provided, multiple submitters, no conflicts	1059	13.34	8.45	0.989
+MSH6	p.Val1059Leu	2567475	https://www.ncbi.nlm.nih.gov/clinvar/variation/2567475/	criteria provided, multiple submitters, no conflicts	1059	13.34	8.45	0.989
+MSH6	p.Cys1062Arg	3011278	https://www.ncbi.nlm.nih.gov/clinvar/variation/3011278/	criteria provided, single submitter	1062	13.4	8.45	0.99
+MSH6	p.Cys1062Gly	3893942	https://www.ncbi.nlm.nih.gov/clinvar/variation/3893942/	criteria provided, single submitter	1062	13.4	8.45	0.99
+MSH6	p.Cys1062Phe	1728583	https://www.ncbi.nlm.nih.gov/clinvar/variation/1728583/	criteria provided, single submitter	1062	13.4	8.45	0.99
+MSH6	p.Leu1063Met	1728603	https://www.ncbi.nlm.nih.gov/clinvar/variation/1728603/	criteria provided, single submitter	1063	11.37	8.45	0.977
+MSH6	p.Leu1063Pro	4820329	https://www.ncbi.nlm.nih.gov/clinvar/variation/4820329/	criteria provided, single submitter	1063	11.37	8.45	0.977
+MSH6	p.Leu1063Val	479898	https://www.ncbi.nlm.nih.gov/clinvar/variation/479898/	criteria provided, multiple submitters, no conflicts	1063	11.37	8.45	0.977
+MSH6	p.Gly1148Asp	1035478	https://www.ncbi.nlm.nih.gov/clinvar/variation/1035478/	criteria provided, multiple submitters, no conflicts	1148	9.63	8.45	0.96
+MSH6	p.Leu1149Ile	237192	https://www.ncbi.nlm.nih.gov/clinvar/variation/237192/	criteria provided, single submitter	1149	11.95	8.45	0.981
+MSH6	p.Leu1149Ser	3633968	https://www.ncbi.nlm.nih.gov/clinvar/variation/3633968/	criteria provided, multiple submitters, no conflicts	1149	11.95	8.45	0.981
+MSH6	p.Leu1150Phe	234462	https://www.ncbi.nlm.nih.gov/clinvar/variation/234462/	criteria provided, multiple submitters, no conflicts	1150	13.1	8.45	0.987
+MSH6	p.Leu1150Phe	823789	https://www.ncbi.nlm.nih.gov/clinvar/variation/823789/	criteria provided, multiple submitters, no conflicts	1150	13.1	8.45	0.987
+MSH6	p.Leu1150Ser	650169	https://www.ncbi.nlm.nih.gov/clinvar/variation/650169/	criteria provided, multiple submitters, no conflicts	1150	13.1	8.45	0.987
+MSH6	p.Leu1150Val	1023941	https://www.ncbi.nlm.nih.gov/clinvar/variation/1023941/	criteria provided, single submitter	1150	13.1	8.45	0.987
+MSH6	p.Ala1151Pro	1731573	https://www.ncbi.nlm.nih.gov/clinvar/variation/1731573/	criteria provided, multiple submitters, no conflicts	1151	15.18	8.45	0.994
+MSH6	p.Ala1151Val	422282	https://www.ncbi.nlm.nih.gov/clinvar/variation/422282/	criteria provided, multiple submitters, no conflicts	1151	15.18	8.45	0.994
+MSH6	p.Val1152Ile	956278	https://www.ncbi.nlm.nih.gov/clinvar/variation/956278/	criteria provided, multiple submitters, no conflicts	1152	13.86	8.45	0.991
+MSH6	p.Met1153Ile	490004	https://www.ncbi.nlm.nih.gov/clinvar/variation/490004/	criteria provided, multiple submitters, no conflicts	1153	9.76	8.45	0.963
+MSH6	p.Met1153Lys	3633969	https://www.ncbi.nlm.nih.gov/clinvar/variation/3633969/	criteria provided, single submitter	1153	9.76	8.45	0.963
+MSH6	p.Met1153Thr	483783	https://www.ncbi.nlm.nih.gov/clinvar/variation/483783/	criteria provided, multiple submitters, no conflicts	1153	9.76	8.45	0.963
+MSH6	p.Met1153Val	1731599	https://www.ncbi.nlm.nih.gov/clinvar/variation/1731599/	criteria provided, multiple submitters, no conflicts	1153	9.76	8.45	0.963
+MSH6	p.Ala1154Pro	654133	https://www.ncbi.nlm.nih.gov/clinvar/variation/654133/	criteria provided, single submitter	1154	12.77	8.45	0.985
+MSH6	p.Ala1154Val	1731649	https://www.ncbi.nlm.nih.gov/clinvar/variation/1731649/	criteria provided, multiple submitters, no conflicts	1154	12.77	8.45	0.985
+MSH6	p.Gln1155Glu	491942	https://www.ncbi.nlm.nih.gov/clinvar/variation/491942/	criteria provided, single submitter	1155	10.05	8.45	0.966
+MSH6	p.Gln1155Pro	1731661	https://www.ncbi.nlm.nih.gov/clinvar/variation/1731661/	criteria provided, single submitter	1155	10.05	8.45	0.966
+MSH6	p.Met1156Arg	5024933	https://www.ncbi.nlm.nih.gov/clinvar/variation/5024933/	criteria provided, single submitter	1156	9.39	8.45	0.955
+MSH6	p.Met1156Ile	231144	https://www.ncbi.nlm.nih.gov/clinvar/variation/231144/	criteria provided, multiple submitters, no conflicts	1156	9.39	8.45	0.955
+MSH6	p.Met1156Ile	582446	https://www.ncbi.nlm.nih.gov/clinvar/variation/582446/	criteria provided, multiple submitters, no conflicts	1156	9.39	8.45	0.955
+MSH6	p.Met1156Ile	2005484	https://www.ncbi.nlm.nih.gov/clinvar/variation/2005484/	criteria provided, multiple submitters, no conflicts	1156	9.39	8.45	0.955
+MSH6	p.Met1156Val	410502	https://www.ncbi.nlm.nih.gov/clinvar/variation/410502/	criteria provided, multiple submitters, no conflicts	1156	9.39	8.45	0.955
+MSH6	p.Gly1157Val	923440	https://www.ncbi.nlm.nih.gov/clinvar/variation/923440/	criteria provided, multiple submitters, no conflicts	1157	9.32	8.45	0.954
+MSH6	p.Cys1158Gly	1056089	https://www.ncbi.nlm.nih.gov/clinvar/variation/1056089/	criteria provided, multiple submitters, no conflicts	1158	8.81	8.45	0.945
+MSH6	p.Cys1158Phe	1731760	https://www.ncbi.nlm.nih.gov/clinvar/variation/1731760/	criteria provided, single submitter	1158	8.81	8.45	0.945
+MSH6	p.Cys1158Ser	1495404	https://www.ncbi.nlm.nih.gov/clinvar/variation/1495404/	criteria provided, multiple submitters, no conflicts	1158	8.81	8.45	0.945
+MSH6	p.Cys1158Ser	1731759	https://www.ncbi.nlm.nih.gov/clinvar/variation/1731759/	criteria provided, single submitter	1158	8.81	8.45	0.945
+MSH6	p.Cys1158Tyr	2682023	https://www.ncbi.nlm.nih.gov/clinvar/variation/2682023/	criteria provided, single submitter	1158	8.81	8.45	0.945
+MSH6	p.Thr1175Ala	1732286	https://www.ncbi.nlm.nih.gov/clinvar/variation/1732286/	criteria provided, multiple submitters, no conflicts	1175	9.68	8.45	0.961
+MSH6	p.Thr1175Asn	1045108	https://www.ncbi.nlm.nih.gov/clinvar/variation/1045108/	criteria provided, single submitter	1175	9.68	8.45	0.961
+MSH6	p.Thr1175Ser	233711	https://www.ncbi.nlm.nih.gov/clinvar/variation/233711/	criteria provided, multiple submitters, no conflicts	1175	9.68	8.45	0.961
+MTM1	p.Leu202Phe	3666047	https://www.ncbi.nlm.nih.gov/clinvar/variation/3666047/	criteria provided, single submitter	202	9.99	7.98	0.95
+MTM1	p.Arg222Gln	3678349	https://www.ncbi.nlm.nih.gov/clinvar/variation/3678349/	criteria provided, single submitter	222	9.05	7.98	0.933
+MTM1	p.Asn223Asp	4754998	https://www.ncbi.nlm.nih.gov/clinvar/variation/4754998/	criteria provided, single submitter	223	8.66	7.98	0.927
+MTM1	p.Val227Leu	4747499	https://www.ncbi.nlm.nih.gov/clinvar/variation/4747499/	criteria provided, single submitter	227	20.82	7.98	1.0
+MTM1	p.Arg241His	3335990	https://www.ncbi.nlm.nih.gov/clinvar/variation/3335990/	criteria provided, single submitter	241	15.85	7.98	0.994
+MTM1	p.Thr382Ile	3346218	https://www.ncbi.nlm.nih.gov/clinvar/variation/3346218/	no assertion criteria provided	382	13.6	7.98	0.978
+MTM1	p.Lys409Glu	633471	https://www.ncbi.nlm.nih.gov/clinvar/variation/633471/	no assertion criteria provided	409	15.22	7.98	0.993
+MTM1	p.Glu410Gln	1338406	https://www.ncbi.nlm.nih.gov/clinvar/variation/1338406/	criteria provided, single submitter	410	17.94	7.98	0.998
+MTM1	p.Ile437Val	3875446	https://www.ncbi.nlm.nih.gov/clinvar/variation/3875446/	criteria provided, single submitter	437	8.39	7.98	0.922
+PMS2	p.Gly50Ala	1773958	https://www.ncbi.nlm.nih.gov/clinvar/variation/1773958/	criteria provided, single submitter	50	8.43	7.74	0.952
+PMS2	p.Gly50Arg	3659183	https://www.ncbi.nlm.nih.gov/clinvar/variation/3659183/	criteria provided, single submitter	50	8.43	7.74	0.952
+PMS2	p.Gly50Asp	182805	https://www.ncbi.nlm.nih.gov/clinvar/variation/182805/	criteria provided, multiple submitters, no conflicts	50	8.43	7.74	0.952
+PMS2	p.Gly50Cys	3935113	https://www.ncbi.nlm.nih.gov/clinvar/variation/3935113/	criteria provided, single submitter	50	8.43	7.74	0.952
+PMS2	p.Gly50Val	2870704	https://www.ncbi.nlm.nih.gov/clinvar/variation/2870704/	criteria provided, multiple submitters, no conflicts	50	8.43	7.74	0.952
+PMS2	p.Val157Ile	484275	https://www.ncbi.nlm.nih.gov/clinvar/variation/484275/	criteria provided, multiple submitters, no conflicts	157	9.27	7.74	0.966
+PMS2	p.Val157Leu	923691	https://www.ncbi.nlm.nih.gov/clinvar/variation/923691/	criteria provided, single submitter	157	9.27	7.74	0.966
+PMS2	p.Val157Phe	2586340	https://www.ncbi.nlm.nih.gov/clinvar/variation/2586340/	criteria provided, multiple submitters, no conflicts	157	9.27	7.74	0.966
+PMS2	p.Asp699Asn	1371065	https://www.ncbi.nlm.nih.gov/clinvar/variation/1371065/	criteria provided, multiple submitters, no conflicts	699	9.25	7.74	0.965
+PMS2	p.Asp699Glu	418890	https://www.ncbi.nlm.nih.gov/clinvar/variation/418890/	criteria provided, multiple submitters, no conflicts	699	9.25	7.74	0.965
+PMS2	p.Asp699Gly	237900	https://www.ncbi.nlm.nih.gov/clinvar/variation/237900/	criteria provided, multiple submitters, no conflicts	699	9.25	7.74	0.965
+PMS2	p.Asp699Tyr	1937232	https://www.ncbi.nlm.nih.gov/clinvar/variation/1937232/	criteria provided, multiple submitters, no conflicts	699	9.25	7.74	0.965
+PMS2	p.Gln700Arg	1785836	https://www.ncbi.nlm.nih.gov/clinvar/variation/1785836/	criteria provided, single submitter	700	9.11	7.74	0.963
+PMS2	p.Gln700Glu	1785824	https://www.ncbi.nlm.nih.gov/clinvar/variation/1785824/	criteria provided, single submitter	700	9.11	7.74	0.963
+PMS2	p.Gln700His	3421503	https://www.ncbi.nlm.nih.gov/clinvar/variation/3421503/	criteria provided, single submitter	700	9.11	7.74	0.963
+PMS2	p.Gln700Lys	1055433	https://www.ncbi.nlm.nih.gov/clinvar/variation/1055433/	criteria provided, multiple submitters, no conflicts	700	9.11	7.74	0.963
+PMS2	p.Ala702Asp	1785975	https://www.ncbi.nlm.nih.gov/clinvar/variation/1785975/	criteria provided, single submitter	702	12.82	7.74	0.998
+PMS2	p.Ala702Ser	484259	https://www.ncbi.nlm.nih.gov/clinvar/variation/484259/	criteria provided, multiple submitters, no conflicts	702	12.82	7.74	0.998
+PMS2	p.Ala702Thr	584544	https://www.ncbi.nlm.nih.gov/clinvar/variation/584544/	criteria provided, multiple submitters, no conflicts	702	12.82	7.74	0.998
+PMS2	p.Ala702Val	1785978	https://www.ncbi.nlm.nih.gov/clinvar/variation/1785978/	criteria provided, multiple submitters, no conflicts	702	12.82	7.74	0.998
+PMS2	p.Thr703Lys	422283	https://www.ncbi.nlm.nih.gov/clinvar/variation/422283/	criteria provided, multiple submitters, no conflicts	703	10.55	7.74	0.976
+PMS2	p.Asp704Asn	2786328	https://www.ncbi.nlm.nih.gov/clinvar/variation/2786328/	criteria provided, single submitter	704	11.17	7.74	0.985
+PMS2	p.Asp704Glu	984459	https://www.ncbi.nlm.nih.gov/clinvar/variation/984459/	criteria provided, single submitter	704	11.17	7.74	0.985
+PMS2	p.Asp704Gly	2186459	https://www.ncbi.nlm.nih.gov/clinvar/variation/2186459/	criteria provided, multiple submitters, no conflicts	704	11.17	7.74	0.985
+PMS2	p.Asp704Tyr	1786112	https://www.ncbi.nlm.nih.gov/clinvar/variation/1786112/	criteria provided, multiple submitters, no conflicts	704	11.17	7.74	0.985
+PMS2	p.Glu705Val	3893741	https://www.ncbi.nlm.nih.gov/clinvar/variation/3893741/	criteria provided, single submitter	705	11.67	7.74	0.991
+PMS2	p.Lys706Arg	2562211	https://www.ncbi.nlm.nih.gov/clinvar/variation/2562211/	criteria provided, single submitter	706	11.33	7.74	0.989
+PMS2	p.Lys706Asn	933246	https://www.ncbi.nlm.nih.gov/clinvar/variation/933246/	criteria provided, multiple submitters, no conflicts	706	11.33	7.74	0.989
+PMS2	p.Lys706Glu	4140491	https://www.ncbi.nlm.nih.gov/clinvar/variation/4140491/	criteria provided, single submitter	706	11.33	7.74	0.989
+PMS2	p.Tyr707Asn	3232001	https://www.ncbi.nlm.nih.gov/clinvar/variation/3232001/	criteria provided, single submitter	707	9.79	7.74	0.968
+PMS2	p.Tyr707Cys	484260	https://www.ncbi.nlm.nih.gov/clinvar/variation/484260/	criteria provided, multiple submitters, no conflicts	707	9.79	7.74	0.968
+PMS2	p.Tyr707His	820656	https://www.ncbi.nlm.nih.gov/clinvar/variation/820656/	criteria provided, multiple submitters, no conflicts	707	9.79	7.74	0.968
+PMS2	p.Ala808Thr	821246	https://www.ncbi.nlm.nih.gov/clinvar/variation/821246/	criteria provided, multiple submitters, no conflicts	808	8.54	7.74	0.955
+PMS2	p.Ala808Val	1791048	https://www.ncbi.nlm.nih.gov/clinvar/variation/1791048/	criteria provided, multiple submitters, no conflicts	808	8.54	7.74	0.955
+PMS2	p.Ser809Cys	2624750	https://www.ncbi.nlm.nih.gov/clinvar/variation/2624750/	criteria provided, multiple submitters, no conflicts	809	10.29	7.74	0.972
+PMS2	p.Ser809Phe	821250	https://www.ncbi.nlm.nih.gov/clinvar/variation/821250/	criteria provided, multiple submitters, no conflicts	809	10.29	7.74	0.972
+PMS2	p.Ala811Gly	5026925	https://www.ncbi.nlm.nih.gov/clinvar/variation/5026925/	criteria provided, single submitter	811	8.7	7.74	0.957
+PMS2	p.Ala811Pro	4703725	https://www.ncbi.nlm.nih.gov/clinvar/variation/4703725/	criteria provided, single submitter	811	8.7	7.74	0.957
+PMS2	p.Ala811Thr	484289	https://www.ncbi.nlm.nih.gov/clinvar/variation/484289/	criteria provided, multiple submitters, no conflicts	811	8.7	7.74	0.957
+PMS2	p.Ala811Val	863908	https://www.ncbi.nlm.nih.gov/clinvar/variation/863908/	criteria provided, multiple submitters, no conflicts	811	8.7	7.74	0.957
+PMS2	p.Cys812Arg	3661324	https://www.ncbi.nlm.nih.gov/clinvar/variation/3661324/	criteria provided, multiple submitters, no conflicts	812	8.88	7.74	0.959
+PMS2	p.Cys812Phe	234608	https://www.ncbi.nlm.nih.gov/clinvar/variation/234608/	criteria provided, multiple submitters, no conflicts	812	8.88	7.74	0.959
+PMS2	p.Cys812Tyr	486934	https://www.ncbi.nlm.nih.gov/clinvar/variation/486934/	criteria provided, multiple submitters, no conflicts	812	8.88	7.74	0.959
+PMS2	p.Arg813Gln	418793	https://www.ncbi.nlm.nih.gov/clinvar/variation/418793/	criteria provided, multiple submitters, no conflicts	813	8.46	7.74	0.953
+PMS2	p.Arg813Gly	230493	https://www.ncbi.nlm.nih.gov/clinvar/variation/230493/	criteria provided, multiple submitters, no conflicts	813	8.46	7.74	0.953
+PMS2	p.Arg813Pro	2677912	https://www.ncbi.nlm.nih.gov/clinvar/variation/2677912/	criteria provided, single submitter	813	8.46	7.74	0.953
+PMS2	p.Ile818Phe	1396448	https://www.ncbi.nlm.nih.gov/clinvar/variation/1396448/	criteria provided, multiple submitters, no conflicts	818	8.35	7.74	0.948
+PMS2	p.Ile818Ser	3890970	https://www.ncbi.nlm.nih.gov/clinvar/variation/3890970/	criteria provided, single submitter	818	8.35	7.74	0.948
+PMS2	p.Ile818Thr	186346	https://www.ncbi.nlm.nih.gov/clinvar/variation/186346/	criteria provided, multiple submitters, no conflicts	818	8.35	7.74	0.948
+PMS2	p.Ile818Val	1791507	https://www.ncbi.nlm.nih.gov/clinvar/variation/1791507/	criteria provided, multiple submitters, no conflicts	818	8.35	7.74	0.948
+PMS2	p.Met837Ile	480312	https://www.ncbi.nlm.nih.gov/clinvar/variation/480312/	criteria provided, multiple submitters, no conflicts	837	12.32	7.74	0.994
+PMS2	p.Met837Leu	821394	https://www.ncbi.nlm.nih.gov/clinvar/variation/821394/	criteria provided, multiple submitters, no conflicts	837	12.32	7.74	0.994
+PMS2	p.Met837Leu	2451603	https://www.ncbi.nlm.nih.gov/clinvar/variation/2451603/	criteria provided, single submitter	837	12.32	7.74	0.994
+PMS2	p.Met837Thr	3625860	https://www.ncbi.nlm.nih.gov/clinvar/variation/3625860/	criteria provided, single submitter	837	12.32	7.74	0.994
+PMS2	p.Met837Val	2677922	https://www.ncbi.nlm.nih.gov/clinvar/variation/2677922/	criteria provided, multiple submitters, no conflicts	837	12.32	7.74	0.994
+PMS2	p.His839Arg	572606	https://www.ncbi.nlm.nih.gov/clinvar/variation/572606/	criteria provided, multiple submitters, no conflicts	839	11.16	7.74	0.983
+PMS2	p.His839Gln	3232019	https://www.ncbi.nlm.nih.gov/clinvar/variation/3232019/	criteria provided, single submitter	839	11.16	7.74	0.983
+PMS2	p.His839Tyr	1792458	https://www.ncbi.nlm.nih.gov/clinvar/variation/1792458/	criteria provided, multiple submitters, no conflicts	839	11.16	7.74	0.983
+PMS2	p.Pro840Leu	548754	https://www.ncbi.nlm.nih.gov/clinvar/variation/548754/	criteria provided, multiple submitters, no conflicts	840	10.21	7.74	0.97
+PMS2	p.Pro840Ser	573719	https://www.ncbi.nlm.nih.gov/clinvar/variation/573719/	criteria provided, multiple submitters, no conflicts	840	10.21	7.74	0.97
+PMS2	p.Pro840Thr	3935157	https://www.ncbi.nlm.nih.gov/clinvar/variation/3935157/	criteria provided, single submitter	840	10.21	7.74	0.97
+PMS2	p.Asn842Asp	4532979	https://www.ncbi.nlm.nih.gov/clinvar/variation/4532979/	criteria provided, single submitter	842	10.39	7.74	0.974
+PMS2	p.Asn842Ile	4862087	https://www.ncbi.nlm.nih.gov/clinvar/variation/4862087/	criteria provided, single submitter	842	10.39	7.74	0.974
+PMS2	p.Asn842Lys	951514	https://www.ncbi.nlm.nih.gov/clinvar/variation/951514/	criteria provided, multiple submitters, no conflicts	842	10.39	7.74	0.974
+PMS2	p.Asn842Lys	1061226	https://www.ncbi.nlm.nih.gov/clinvar/variation/1061226/	criteria provided, multiple submitters, no conflicts	842	10.39	7.74	0.974
+PMS2	p.Asn842Ser	1792585	https://www.ncbi.nlm.nih.gov/clinvar/variation/1792585/	criteria provided, multiple submitters, no conflicts	842	10.39	7.74	0.974
+PMS2	p.Asn842Tyr	1792576	https://www.ncbi.nlm.nih.gov/clinvar/variation/1792576/	criteria provided, single submitter	842	10.39	7.74	0.974
+PMS2	p.Cys843Arg	525679	https://www.ncbi.nlm.nih.gov/clinvar/variation/525679/	criteria provided, multiple submitters, no conflicts	843	13.71	7.74	1.0
+PMS2	p.Cys843Phe	1792621	https://www.ncbi.nlm.nih.gov/clinvar/variation/1792621/	criteria provided, multiple submitters, no conflicts	843	13.71	7.74	1.0
+PMS2	p.Cys843Trp	1792640	https://www.ncbi.nlm.nih.gov/clinvar/variation/1792640/	criteria provided, single submitter	843	13.71	7.74	1.0
+PMS2	p.Pro844Ala	940906	https://www.ncbi.nlm.nih.gov/clinvar/variation/940906/	criteria provided, single submitter	844	8.38	7.74	0.95
+PMS2	p.Pro844Arg	1025179	https://www.ncbi.nlm.nih.gov/clinvar/variation/1025179/	criteria provided, multiple submitters, no conflicts	844	8.38	7.74	0.95
+PMS2	p.Pro844Leu	1792703	https://www.ncbi.nlm.nih.gov/clinvar/variation/1792703/	criteria provided, single submitter	844	8.38	7.74	0.95
+PMS2	p.Pro844Ser	1471034	https://www.ncbi.nlm.nih.gov/clinvar/variation/1471034/	criteria provided, single submitter	844	8.38	7.74	0.95
+PMS2	p.Pro844Thr	999624	https://www.ncbi.nlm.nih.gov/clinvar/variation/999624/	criteria provided, multiple submitters, no conflicts	844	8.38	7.74	0.95
+PMS2	p.His845Pro	1009411	https://www.ncbi.nlm.nih.gov/clinvar/variation/1009411/	criteria provided, multiple submitters, no conflicts	845	9.06	7.74	0.961
+PMS2	p.Gly846Ala	1050720	https://www.ncbi.nlm.nih.gov/clinvar/variation/1050720/	no assertion criteria provided	846	12.4	7.74	0.996
+PMS2	p.Gly846Glu	4804625	https://www.ncbi.nlm.nih.gov/clinvar/variation/4804625/	criteria provided, multiple submitters, no conflicts	846	12.4	7.74	0.996
+PMS2	p.Arg847Lys	821454	https://www.ncbi.nlm.nih.gov/clinvar/variation/821454/	criteria provided, multiple submitters, no conflicts	847	11.16	7.74	0.983
+PMS2	p.Arg847Ser	1050838	https://www.ncbi.nlm.nih.gov/clinvar/variation/1050838/	criteria provided, multiple submitters, no conflicts	847	11.16	7.74	0.983
+PMS2	p.Arg847Ser	1792837	https://www.ncbi.nlm.nih.gov/clinvar/variation/1792837/	criteria provided, single submitter	847	11.16	7.74	0.983
+PMS2	p.Arg847Thr	639805	https://www.ncbi.nlm.nih.gov/clinvar/variation/639805/	criteria provided, single submitter	847	11.16	7.74	0.983
+PMS2	p.Pro848Ala	3308082	https://www.ncbi.nlm.nih.gov/clinvar/variation/3308082/	criteria provided, multiple submitters, no conflicts	848	11.06	7.74	0.978
+PMS2	p.Pro848Gln	3232020	https://www.ncbi.nlm.nih.gov/clinvar/variation/3232020/	criteria provided, single submitter	848	11.06	7.74	0.978
+PMS2	p.Pro848Leu	184993	https://www.ncbi.nlm.nih.gov/clinvar/variation/184993/	criteria provided, multiple submitters, no conflicts	848	11.06	7.74	0.978
+PMS2	p.Pro848Ser	1792847	https://www.ncbi.nlm.nih.gov/clinvar/variation/1792847/	criteria provided, multiple submitters, no conflicts	848	11.06	7.74	0.978
+PMS2	p.Thr849Ile	233764	https://www.ncbi.nlm.nih.gov/clinvar/variation/233764/	criteria provided, multiple submitters, no conflicts	849	11.25	7.74	0.987
+PMS2	p.Thr849Ser	1022988	https://www.ncbi.nlm.nih.gov/clinvar/variation/1022988/	criteria provided, multiple submitters, no conflicts	849	11.25	7.74	0.987
+PMS2	p.Thr849Ser	2110721	https://www.ncbi.nlm.nih.gov/clinvar/variation/2110721/	criteria provided, single submitter	849	11.25	7.74	0.987
+PTEN	p.Ala3Asp	4676905	https://www.ncbi.nlm.nih.gov/clinvar/variation/4676905/	criteria provided, single submitter	3	8.57	7.77	0.709
+PTEN	p.Ala3Thr	827381	https://www.ncbi.nlm.nih.gov/clinvar/variation/827381/	criteria provided, multiple submitters, no conflicts	3	8.57	7.77	0.709
+PTEN	p.Ala3Val	629265	https://www.ncbi.nlm.nih.gov/clinvar/variation/629265/	criteria provided, multiple submitters, no conflicts	3	8.57	7.77	0.709
+PTEN	p.Ile5Asn	1447678	https://www.ncbi.nlm.nih.gov/clinvar/variation/1447678/	criteria provided, multiple submitters, no conflicts	5	8.57	7.77	0.709
+PTEN	p.Ile5Phe	1518129	https://www.ncbi.nlm.nih.gov/clinvar/variation/1518129/	criteria provided, single submitter	5	8.57	7.77	0.709
+PTEN	p.Ile5Val	404139	https://www.ncbi.nlm.nih.gov/clinvar/variation/404139/	criteria provided, single submitter	5	8.57	7.77	0.709
+PTEN	p.Lys6Arg	1780350	https://www.ncbi.nlm.nih.gov/clinvar/variation/1780350/	criteria provided, multiple submitters, no conflicts	6	16.76	7.77	0.799
+PTEN	p.Lys6Asn	2561217	https://www.ncbi.nlm.nih.gov/clinvar/variation/2561217/	criteria provided, single submitter	6	16.76	7.77	0.799
+PTEN	p.Lys6Thr	3387544	https://www.ncbi.nlm.nih.gov/clinvar/variation/3387544/	criteria provided, multiple submitters, no conflicts	6	16.76	7.77	0.799
+PTEN	p.Glu7Asp	536560	https://www.ncbi.nlm.nih.gov/clinvar/variation/536560/	criteria provided, multiple submitters, no conflicts	7	8.8	7.77	0.719
+PTEN	p.Val9Ile	631333	https://www.ncbi.nlm.nih.gov/clinvar/variation/631333/	criteria provided, single submitter	9	23.09	7.77	0.85
+PTEN	p.Val9Leu	3648820	https://www.ncbi.nlm.nih.gov/clinvar/variation/3648820/	criteria provided, single submitter	9	23.09	7.77	0.85
+PTEN	p.Arg11Gly	1003310	https://www.ncbi.nlm.nih.gov/clinvar/variation/1003310/	criteria provided, single submitter	11	16.25	7.77	0.789
+PTEN	p.Arg11Lys	2088470	https://www.ncbi.nlm.nih.gov/clinvar/variation/2088470/	criteria provided, single submitter	11	16.25	7.77	0.789
+PTEN	p.Arg11Thr	3372634	https://www.ncbi.nlm.nih.gov/clinvar/variation/3372634/	criteria provided, single submitter	11	16.25	7.77	0.789
+PTEN	p.Asn12Asp	484601	https://www.ncbi.nlm.nih.gov/clinvar/variation/484601/	criteria provided, multiple submitters, no conflicts	12	12.15	7.77	0.754
+PTEN	p.Asn12His	1473634	https://www.ncbi.nlm.nih.gov/clinvar/variation/1473634/	criteria provided, multiple submitters, no conflicts	12	12.15	7.77	0.754
+PTEN	p.Asn12Lys	141715	https://www.ncbi.nlm.nih.gov/clinvar/variation/141715/	criteria provided, single submitter	12	12.15	7.77	0.754
+PTEN	p.Asn12Ser	1320976	https://www.ncbi.nlm.nih.gov/clinvar/variation/1320976/	reviewed by expert panel	12	12.15	7.77	0.754
+PTEN	p.Lys13Arg	2774177	https://www.ncbi.nlm.nih.gov/clinvar/variation/2774177/	criteria provided, single submitter	13	41.28	7.77	0.914
+PTEN	p.Lys13Asn	1736845	https://www.ncbi.nlm.nih.gov/clinvar/variation/1736845/	criteria provided, multiple submitters, no conflicts	13	41.28	7.77	0.914
+PTEN	p.Arg14Gly	427589	https://www.ncbi.nlm.nih.gov/clinvar/variation/427589/	reviewed by expert panel	14	18.15	7.77	0.818
+PTEN	p.Arg14Lys	824671	https://www.ncbi.nlm.nih.gov/clinvar/variation/824671/	criteria provided, single submitter	14	18.15	7.77	0.818
+PTEN	p.Arg14Thr	852741	https://www.ncbi.nlm.nih.gov/clinvar/variation/852741/	criteria provided, multiple submitters, no conflicts	14	18.15	7.77	0.818
+PTEN	p.Arg14Trp	2819090	https://www.ncbi.nlm.nih.gov/clinvar/variation/2819090/	criteria provided, single submitter	14	18.15	7.77	0.818
+PTEN	p.Tyr16Asn	857591	https://www.ncbi.nlm.nih.gov/clinvar/variation/857591/	criteria provided, single submitter	16	17.7	7.77	0.812
+PTEN	p.Tyr16Cys	2798148	https://www.ncbi.nlm.nih.gov/clinvar/variation/2798148/	criteria provided, multiple submitters, no conflicts	16	17.7	7.77	0.812
+PTEN	p.Tyr16His	428195	https://www.ncbi.nlm.nih.gov/clinvar/variation/428195/	reviewed by expert panel	16	17.7	7.77	0.812
+PTEN	p.Tyr16Ser	2811915	https://www.ncbi.nlm.nih.gov/clinvar/variation/2811915/	criteria provided, single submitter	16	17.7	7.77	0.812
+PTEN	p.Gln17Arg	948026	https://www.ncbi.nlm.nih.gov/clinvar/variation/948026/	criteria provided, single submitter	17	11.95	7.77	0.751
+PTEN	p.Gln17Pro	4814050	https://www.ncbi.nlm.nih.gov/clinvar/variation/4814050/	criteria provided, single submitter	17	11.95	7.77	0.751
+PTEN	p.Asp22Glu	1333229	https://www.ncbi.nlm.nih.gov/clinvar/variation/1333229/	criteria provided, multiple submitters, no conflicts	22	10.96	7.77	0.744
+PTEN	p.Asp24Ala	2032096	https://www.ncbi.nlm.nih.gov/clinvar/variation/2032096/	criteria provided, single submitter	24	53.45	7.77	0.952
+PTEN	p.Asp24Glu	482071	https://www.ncbi.nlm.nih.gov/clinvar/variation/482071/	criteria provided, multiple submitters, no conflicts	24	53.45	7.77	0.952
+PTEN	p.Asp24Glu	2896983	https://www.ncbi.nlm.nih.gov/clinvar/variation/2896983/	criteria provided, single submitter	24	53.45	7.77	0.952
+PTEN	p.Leu25Phe	490117	https://www.ncbi.nlm.nih.gov/clinvar/variation/490117/	criteria provided, multiple submitters, no conflicts	25	41.41	7.77	0.917
+PTEN	p.Leu25Val	92826	https://www.ncbi.nlm.nih.gov/clinvar/variation/92826/	criteria provided, multiple submitters, no conflicts	25	41.41	7.77	0.917
+PTEN	p.Thr26Ala	4756743	https://www.ncbi.nlm.nih.gov/clinvar/variation/4756743/	criteria provided, single submitter	26	32.03	7.77	0.901
+PTEN	p.Ile28Met	1489216	https://www.ncbi.nlm.nih.gov/clinvar/variation/1489216/	criteria provided, single submitter	28	30.64	7.77	0.895
+PTEN	p.Ile28Val	864251	https://www.ncbi.nlm.nih.gov/clinvar/variation/864251/	criteria provided, multiple submitters, no conflicts	28	30.64	7.77	0.895
+PTEN	p.Ile32Asn	1462894	https://www.ncbi.nlm.nih.gov/clinvar/variation/1462894/	criteria provided, single submitter	32	21.91	7.77	0.84
+PTEN	p.Ile32Met	3071692	https://www.ncbi.nlm.nih.gov/clinvar/variation/3071692/	criteria provided, multiple submitters, no conflicts	32	21.91	7.77	0.84
+PTEN	p.Ile32Thr	373288	https://www.ncbi.nlm.nih.gov/clinvar/variation/373288/	criteria provided, multiple submitters, no conflicts	32	21.91	7.77	0.84
+PTEN	p.Ile32Val	1958206	https://www.ncbi.nlm.nih.gov/clinvar/variation/1958206/	criteria provided, multiple submitters, no conflicts	32	21.91	7.77	0.84
+PTEN	p.Ile33Asn	4539266	https://www.ncbi.nlm.nih.gov/clinvar/variation/4539266/	criteria provided, multiple submitters, no conflicts	33	45.73	7.77	0.933
+PTEN	p.Ile33Met	3940094	https://www.ncbi.nlm.nih.gov/clinvar/variation/3940094/	criteria provided, multiple submitters, no conflicts	33	45.73	7.77	0.933
+PTEN	p.Ile33Thr	536543	https://www.ncbi.nlm.nih.gov/clinvar/variation/536543/	reviewed by expert panel	33	45.73	7.77	0.933
+PTEN	p.Ala34Val	492726	https://www.ncbi.nlm.nih.gov/clinvar/variation/492726/	criteria provided, multiple submitters, no conflicts	34	73.55	7.77	0.981
+PTEN	p.Met35Ile	536558	https://www.ncbi.nlm.nih.gov/clinvar/variation/536558/	reviewed by expert panel	35	70.49	7.77	0.974
+PTEN	p.Met35Leu	4147019	https://www.ncbi.nlm.nih.gov/clinvar/variation/4147019/	criteria provided, single submitter	35	70.49	7.77	0.974
+PTEN	p.Pro38Ser	127688	https://www.ncbi.nlm.nih.gov/clinvar/variation/127688/	reviewed by expert panel	38	25.05	7.77	0.859
+PTEN	p.Ala39Glu	1427165	https://www.ncbi.nlm.nih.gov/clinvar/variation/1427165/	criteria provided, single submitter	39	18.67	7.77	0.827
+PTEN	p.Ala39Ser	4908603	https://www.ncbi.nlm.nih.gov/clinvar/variation/4908603/	criteria provided, single submitter	39	18.67	7.77	0.827
+PTEN	p.Glu43Ala	2855793	https://www.ncbi.nlm.nih.gov/clinvar/variation/2855793/	criteria provided, single submitter	43	27.82	7.77	0.875
+PTEN	p.Glu43Gly	2505479	https://www.ncbi.nlm.nih.gov/clinvar/variation/2505479/	criteria provided, single submitter	43	27.82	7.77	0.875
+PTEN	p.Arg47Thr	4908606	https://www.ncbi.nlm.nih.gov/clinvar/variation/4908606/	criteria provided, single submitter	47	55.62	7.77	0.958
+PTEN	p.Asn49Asp	5002974	https://www.ncbi.nlm.nih.gov/clinvar/variation/5002974/	criteria provided, single submitter	49	13.35	7.77	0.767
+PTEN	p.Asn49Ser	480377	https://www.ncbi.nlm.nih.gov/clinvar/variation/480377/	criteria provided, multiple submitters, no conflicts	49	13.35	7.77	0.767
+PTEN	p.Asp52Asn	566934	https://www.ncbi.nlm.nih.gov/clinvar/variation/566934/	criteria provided, single submitter	52	10.9	7.77	0.741
+PTEN	p.Asp52Glu	2502625	https://www.ncbi.nlm.nih.gov/clinvar/variation/2502625/	criteria provided, multiple submitters, no conflicts	52	10.9	7.77	0.741
+PTEN	p.Asp52Glu	4841114	https://www.ncbi.nlm.nih.gov/clinvar/variation/4841114/	criteria provided, single submitter	52	10.9	7.77	0.741
+PTEN	p.Asp52Gly	3427440	https://www.ncbi.nlm.nih.gov/clinvar/variation/3427440/	criteria provided, single submitter	52	10.9	7.77	0.741
+PTEN	p.Val53Asp	1052224	https://www.ncbi.nlm.nih.gov/clinvar/variation/1052224/	criteria provided, multiple submitters, no conflicts	53	28.17	7.77	0.882
+PTEN	p.Val53Glu	186980	https://www.ncbi.nlm.nih.gov/clinvar/variation/186980/	criteria provided, multiple submitters, no conflicts	53	28.17	7.77	0.882
+PTEN	p.Val53Gly	3720747	https://www.ncbi.nlm.nih.gov/clinvar/variation/3720747/	criteria provided, single submitter	53	28.17	7.77	0.882
+PTEN	p.Phe56Cys	1056826	https://www.ncbi.nlm.nih.gov/clinvar/variation/1056826/	criteria provided, multiple submitters, no conflicts	56	15.15	7.77	0.78
+PTEN	p.Phe56Ile	811083	https://www.ncbi.nlm.nih.gov/clinvar/variation/811083/	criteria provided, multiple submitters, no conflicts	56	15.15	7.77	0.78
+PTEN	p.Phe56Tyr	2815563	https://www.ncbi.nlm.nih.gov/clinvar/variation/2815563/	criteria provided, single submitter	56	15.15	7.77	0.78
+PTEN	p.Phe56Val	924880	https://www.ncbi.nlm.nih.gov/clinvar/variation/924880/	criteria provided, multiple submitters, no conflicts	56	15.15	7.77	0.78
+PTEN	p.Leu57Val	1318778	https://www.ncbi.nlm.nih.gov/clinvar/variation/1318778/	criteria provided, multiple submitters, no conflicts	57	15.32	7.77	0.783
+PTEN	p.Tyr65Asn	560623	https://www.ncbi.nlm.nih.gov/clinvar/variation/560623/	no assertion criteria provided	65	10.54	7.77	0.738
+PTEN	p.Tyr65Cys	962600	https://www.ncbi.nlm.nih.gov/clinvar/variation/962600/	criteria provided, single submitter	65	10.54	7.77	0.738
+PTEN	p.Lys66Arg	4146994	https://www.ncbi.nlm.nih.gov/clinvar/variation/4146994/	criteria provided, single submitter	66	7.78	7.77	0.687
+PTEN	p.Lys66Gln	3069948	https://www.ncbi.nlm.nih.gov/clinvar/variation/3069948/	criteria provided, single submitter	66	7.78	7.77	0.687
+PTEN	p.Lys66Met	560624	https://www.ncbi.nlm.nih.gov/clinvar/variation/560624/	no assertion criteria provided	66	7.78	7.77	0.687
+PTEN	p.Ile67Leu	2891032	https://www.ncbi.nlm.nih.gov/clinvar/variation/2891032/	criteria provided, single submitter	67	16.82	7.77	0.802
+PTEN	p.Ile67Leu	4827359	https://www.ncbi.nlm.nih.gov/clinvar/variation/4827359/	criteria provided, single submitter	67	16.82	7.77	0.802
+PTEN	p.Ile67Lys	839209	https://www.ncbi.nlm.nih.gov/clinvar/variation/839209/	criteria provided, single submitter	67	16.82	7.77	0.802
+PTEN	p.Ile67Met	2754588	https://www.ncbi.nlm.nih.gov/clinvar/variation/2754588/	criteria provided, multiple submitters, no conflicts	67	16.82	7.77	0.802
+PTEN	p.Ile67Thr	1380044	https://www.ncbi.nlm.nih.gov/clinvar/variation/1380044/	criteria provided, single submitter	67	16.82	7.77	0.802
+PTEN	p.Ile67Val	2863055	https://www.ncbi.nlm.nih.gov/clinvar/variation/2863055/	criteria provided, single submitter	67	16.82	7.77	0.802
+PTEN	p.Asn69Ile	2126293	https://www.ncbi.nlm.nih.gov/clinvar/variation/2126293/	reviewed by expert panel	69	30.39	7.77	0.891
+PTEN	p.Asn69Lys	820673	https://www.ncbi.nlm.nih.gov/clinvar/variation/820673/	criteria provided, single submitter	69	30.39	7.77	0.891
+PTEN	p.Leu70Ile	4729499	https://www.ncbi.nlm.nih.gov/clinvar/variation/4729499/	criteria provided, single submitter	70	67.31	7.77	0.971
+PTEN	p.Leu70Phe	196250	https://www.ncbi.nlm.nih.gov/clinvar/variation/196250/	criteria provided, multiple submitters, no conflicts	70	67.31	7.77	0.971
+PTEN	p.Cys71Gly	3427434	https://www.ncbi.nlm.nih.gov/clinvar/variation/3427434/	criteria provided, single submitter	71	44.4	7.77	0.93
+PTEN	p.Cys71Ser	3726474	https://www.ncbi.nlm.nih.gov/clinvar/variation/3726474/	criteria provided, single submitter	71	44.4	7.77	0.93
+PTEN	p.Ala72Gly	1978595	https://www.ncbi.nlm.nih.gov/clinvar/variation/1978595/	criteria provided, single submitter	72	21.62	7.77	0.837
+PTEN	p.Ala72Thr	2043159	https://www.ncbi.nlm.nih.gov/clinvar/variation/2043159/	criteria provided, single submitter	72	21.62	7.77	0.837
+PTEN	p.Glu73Gln	4676884	https://www.ncbi.nlm.nih.gov/clinvar/variation/4676884/	criteria provided, single submitter	73	26.64	7.77	0.869
+PTEN	p.Arg74Gly	2118663	https://www.ncbi.nlm.nih.gov/clinvar/variation/2118663/	criteria provided, multiple submitters, no conflicts	74	29.37	7.77	0.885
+PTEN	p.His75Arg	1788388	https://www.ncbi.nlm.nih.gov/clinvar/variation/1788388/	criteria provided, multiple submitters, no conflicts	75	9.41	7.77	0.725
+PTEN	p.His75Leu	1788390	https://www.ncbi.nlm.nih.gov/clinvar/variation/1788390/	criteria provided, single submitter	75	9.41	7.77	0.725
+PTEN	p.His75Pro	4882529	https://www.ncbi.nlm.nih.gov/clinvar/variation/4882529/	criteria provided, single submitter	75	9.41	7.77	0.725
+PTEN	p.His75Tyr	4676431	https://www.ncbi.nlm.nih.gov/clinvar/variation/4676431/	criteria provided, single submitter	75	9.41	7.77	0.725
+PTEN	p.Tyr76Asp	4741818	https://www.ncbi.nlm.nih.gov/clinvar/variation/4741818/	criteria provided, single submitter	76	12.51	7.77	0.76
+PTEN	p.Tyr76Cys	1210590	https://www.ncbi.nlm.nih.gov/clinvar/variation/1210590/	criteria provided, multiple submitters, no conflicts	76	12.51	7.77	0.76
+PTEN	p.Tyr76His	1355461	https://www.ncbi.nlm.nih.gov/clinvar/variation/1355461/	criteria provided, multiple submitters, no conflicts	76	12.51	7.77	0.76
+PTEN	p.Tyr76Phe	1321127	https://www.ncbi.nlm.nih.gov/clinvar/variation/1321127/	criteria provided, single submitter	76	12.51	7.77	0.76
+PTEN	p.Phe81Tyr	628968	https://www.ncbi.nlm.nih.gov/clinvar/variation/628968/	criteria provided, multiple submitters, no conflicts	81	8.37	7.77	0.696
+PTEN	p.Ala86Thr	584752	https://www.ncbi.nlm.nih.gov/clinvar/variation/584752/	criteria provided, single submitter	86	13.84	7.77	0.773
+PTEN	p.Ala86Val	591438	https://www.ncbi.nlm.nih.gov/clinvar/variation/591438/	criteria provided, single submitter	86	13.84	7.77	0.773
+PTEN	p.Tyr88Phe	2587207	https://www.ncbi.nlm.nih.gov/clinvar/variation/2587207/	criteria provided, single submitter	88	20.94	7.77	0.834
+PTEN	p.Pro89Arg	1330063	https://www.ncbi.nlm.nih.gov/clinvar/variation/1330063/	criteria provided, multiple submitters, no conflicts	89	16.98	7.77	0.805
+PTEN	p.Pro89Leu	482078	https://www.ncbi.nlm.nih.gov/clinvar/variation/482078/	criteria provided, single submitter	89	16.98	7.77	0.805
+PTEN	p.Pro89Ser	156512	https://www.ncbi.nlm.nih.gov/clinvar/variation/156512/	criteria provided, single submitter	89	16.98	7.77	0.805
+PTEN	p.Glu91Asp	821745	https://www.ncbi.nlm.nih.gov/clinvar/variation/821745/	criteria provided, multiple submitters, no conflicts	91	25.61	7.77	0.863
+PTEN	p.Glu91Gly	2836880	https://www.ncbi.nlm.nih.gov/clinvar/variation/2836880/	criteria provided, single submitter	91	25.61	7.77	0.863
+PTEN	p.Glu91Lys	492324	https://www.ncbi.nlm.nih.gov/clinvar/variation/492324/	criteria provided, single submitter	91	25.61	7.77	0.863
+PTEN	p.His93Leu	1442462	https://www.ncbi.nlm.nih.gov/clinvar/variation/1442462/	criteria provided, single submitter	93	38.11	7.77	0.911
+PTEN	p.Asn94Tyr	2824871	https://www.ncbi.nlm.nih.gov/clinvar/variation/2824871/	criteria provided, single submitter	94	27.86	7.77	0.879
+PTEN	p.Pro95Gln	3613675	https://www.ncbi.nlm.nih.gov/clinvar/variation/3613675/	criteria provided, single submitter	95	22.7	7.77	0.843
+PTEN	p.Pro95Thr	428204	https://www.ncbi.nlm.nih.gov/clinvar/variation/428204/	reviewed by expert panel	95	22.7	7.77	0.843
+PTEN	p.Pro96Thr	2132256	https://www.ncbi.nlm.nih.gov/clinvar/variation/2132256/	criteria provided, multiple submitters, no conflicts	96	23.72	7.77	0.853
+PTEN	p.Leu100Ile	2687621	https://www.ncbi.nlm.nih.gov/clinvar/variation/2687621/	criteria provided, multiple submitters, no conflicts	100	8.76	7.77	0.716
+PTEN	p.Leu100Val	822443	https://www.ncbi.nlm.nih.gov/clinvar/variation/822443/	criteria provided, multiple submitters, no conflicts	100	8.76	7.77	0.716
+PTEN	p.Ile101Leu	2813304	https://www.ncbi.nlm.nih.gov/clinvar/variation/2813304/	criteria provided, single submitter	101	16.58	7.77	0.792
+PTEN	p.Ile101Phe	4709745	https://www.ncbi.nlm.nih.gov/clinvar/variation/4709745/	criteria provided, single submitter	101	16.58	7.77	0.792
+PTEN	p.Ile101Val	2774180	https://www.ncbi.nlm.nih.gov/clinvar/variation/2774180/	criteria provided, multiple submitters, no conflicts	101	16.58	7.77	0.792
+PTEN	p.Phe104Leu	4740330	https://www.ncbi.nlm.nih.gov/clinvar/variation/4740330/	criteria provided, single submitter	104	22.79	7.77	0.847
+PTEN	p.Phe104Tyr	588868	https://www.ncbi.nlm.nih.gov/clinvar/variation/588868/	criteria provided, single submitter	104	22.79	7.77	0.847
+PTEN	p.Cys105Trp	2687622	https://www.ncbi.nlm.nih.gov/clinvar/variation/2687622/	criteria provided, single submitter	105	8.37	7.77	0.7
+PTEN	p.Ala120Glu	428222	https://www.ncbi.nlm.nih.gov/clinvar/variation/428222/	reviewed by expert panel	120	14.37	7.77	0.776
+PTEN	p.Ala120Gly	1498241	https://www.ncbi.nlm.nih.gov/clinvar/variation/1498241/	criteria provided, single submitter	120	14.37	7.77	0.776
+PTEN	p.Ala120Val	658145	https://www.ncbi.nlm.nih.gov/clinvar/variation/658145/	criteria provided, multiple submitters, no conflicts	120	14.37	7.77	0.776
+PTEN	p.Ala121Gly	7842	https://www.ncbi.nlm.nih.gov/clinvar/variation/7842/	criteria provided, single submitter	121	30.7	7.77	0.898
+PTEN	p.Ala121Val	1371888	https://www.ncbi.nlm.nih.gov/clinvar/variation/1371888/	criteria provided, single submitter	121	30.7	7.77	0.898
+PTEN	p.Ile122Asn	2687631	https://www.ncbi.nlm.nih.gov/clinvar/variation/2687631/	no assertion criteria provided	122	71.7	7.77	0.978
+PTEN	p.Ile122Leu	2687630	https://www.ncbi.nlm.nih.gov/clinvar/variation/2687630/	no assertion criteria provided	122	71.7	7.77	0.978
+PTEN	p.Ile122Met	3784740	https://www.ncbi.nlm.nih.gov/clinvar/variation/3784740/	criteria provided, single submitter	122	71.7	7.77	0.978
+PTEN	p.Ile122Thr	4742948	https://www.ncbi.nlm.nih.gov/clinvar/variation/4742948/	criteria provided, single submitter	122	71.7	7.77	0.978
+PTEN	p.Ile122Val	186161	https://www.ncbi.nlm.nih.gov/clinvar/variation/186161/	reviewed by expert panel	122	71.7	7.77	0.978
+PTEN	p.Lys125Asn	1360588	https://www.ncbi.nlm.nih.gov/clinvar/variation/1360588/	criteria provided, single submitter	125	73.68	7.77	0.984
+PTEN	p.Ala126Gly	1508589	https://www.ncbi.nlm.nih.gov/clinvar/variation/1508589/	criteria provided, single submitter	126	91.09	7.77	0.99
+PTEN	p.Ala126Ser	484625	https://www.ncbi.nlm.nih.gov/clinvar/variation/484625/	criteria provided, single submitter	126	91.09	7.77	0.99
+PTEN	p.Gly127Val	92821	https://www.ncbi.nlm.nih.gov/clinvar/variation/92821/	criteria provided, single submitter	127	98.88	7.77	1.0
+PTEN	p.Thr131Ala	1954944	https://www.ncbi.nlm.nih.gov/clinvar/variation/1954944/	criteria provided, single submitter	131	92.33	7.77	0.994
+PTEN	p.Thr131Ala	2687547	https://www.ncbi.nlm.nih.gov/clinvar/variation/2687547/	no assertion criteria provided	131	92.33	7.77	0.994
+PTEN	p.Thr131Asn	2443991	https://www.ncbi.nlm.nih.gov/clinvar/variation/2443991/	criteria provided, single submitter	131	92.33	7.77	0.994
+PTEN	p.Thr131Ser	482073	https://www.ncbi.nlm.nih.gov/clinvar/variation/482073/	criteria provided, single submitter	131	92.33	7.77	0.994
+PTEN	p.Gly132Ser	2687548	https://www.ncbi.nlm.nih.gov/clinvar/variation/2687548/	no assertion criteria provided	132	47.84	7.77	0.946
+PTEN	p.Val133Leu	1736693	https://www.ncbi.nlm.nih.gov/clinvar/variation/1736693/	criteria provided, multiple submitters, no conflicts	133	43.19	7.77	0.92
+PTEN	p.Val133Leu	2015349	https://www.ncbi.nlm.nih.gov/clinvar/variation/2015349/	criteria provided, single submitter	133	43.19	7.77	0.92
+PTEN	p.Met134Ile	2028290	https://www.ncbi.nlm.nih.gov/clinvar/variation/2028290/	reviewed by expert panel	134	29.42	7.77	0.888
+PTEN	p.Met134Lys	1036651	https://www.ncbi.nlm.nih.gov/clinvar/variation/1036651/	criteria provided, single submitter	134	29.42	7.77	0.888
+PTEN	p.Ile135Leu	4676998	https://www.ncbi.nlm.nih.gov/clinvar/variation/4676998/	criteria provided, single submitter	135	43.47	7.77	0.923
+PTEN	p.Ile135Thr	1010008	https://www.ncbi.nlm.nih.gov/clinvar/variation/1010008/	reviewed by expert panel	135	43.47	7.77	0.923
+PTEN	p.Cys136Gly	4749952	https://www.ncbi.nlm.nih.gov/clinvar/variation/4749952/	criteria provided, single submitter	136	9.57	7.77	0.728
+PTEN	p.Ala137Gly	2443228	https://www.ncbi.nlm.nih.gov/clinvar/variation/2443228/	criteria provided, single submitter	137	8.6	7.77	0.712
+PTEN	p.Ala137Phe	237645	https://www.ncbi.nlm.nih.gov/clinvar/variation/237645/	criteria provided, single submitter	137	8.6	7.77	0.712
+PTEN	p.Ala137Pro	841362	https://www.ncbi.nlm.nih.gov/clinvar/variation/841362/	criteria provided, single submitter	137	8.6	7.77	0.712
+PTEN	p.Ala137Ser	4745390	https://www.ncbi.nlm.nih.gov/clinvar/variation/4745390/	criteria provided, single submitter	137	8.6	7.77	0.712
+PTEN	p.Leu152Arg	1721463	https://www.ncbi.nlm.nih.gov/clinvar/variation/1721463/	criteria provided, single submitter	152	8.51	7.77	0.703
+PTEN	p.Leu152Pro	536551	https://www.ncbi.nlm.nih.gov/clinvar/variation/536551/	reviewed by expert panel	152	8.51	7.77	0.703
+PTEN	p.Tyr155Phe	3660310	https://www.ncbi.nlm.nih.gov/clinvar/variation/3660310/	criteria provided, single submitter	155	34.56	7.77	0.907
+PTEN	p.Val158Ala	2687613	https://www.ncbi.nlm.nih.gov/clinvar/variation/2687613/	no assertion criteria provided	158	9.31	7.77	0.722
+PTEN	p.Val158Arg	2687545	https://www.ncbi.nlm.nih.gov/clinvar/variation/2687545/	no assertion criteria provided	158	9.31	7.77	0.722
+PTEN	p.Val158Ile	492329	https://www.ncbi.nlm.nih.gov/clinvar/variation/492329/	criteria provided, single submitter	158	9.31	7.77	0.722
+PTEN	p.Arg159Ser	1347476	https://www.ncbi.nlm.nih.gov/clinvar/variation/1347476/	criteria provided, single submitter	159	47.69	7.77	0.942
+PTEN	p.Arg159Thr	2735437	https://www.ncbi.nlm.nih.gov/clinvar/variation/2735437/	criteria provided, single submitter	159	47.69	7.77	0.942
+PTEN	p.Thr160Asp	2687525	https://www.ncbi.nlm.nih.gov/clinvar/variation/2687525/	no assertion criteria provided	160	18.38	7.77	0.824
+PTEN	p.Lys164Arg	2687527	https://www.ncbi.nlm.nih.gov/clinvar/variation/2687527/	no assertion criteria provided	164	8.17	7.77	0.69
+PTEN	p.Lys164Asn	2501532	https://www.ncbi.nlm.nih.gov/clinvar/variation/2501532/	criteria provided, single submitter	164	8.17	7.77	0.69
+PTEN	p.Lys164Glu	2579603	https://www.ncbi.nlm.nih.gov/clinvar/variation/2579603/	criteria provided, multiple submitters, no conflicts	164	8.17	7.77	0.69
+PTEN	p.Lys164Met	3071050	https://www.ncbi.nlm.nih.gov/clinvar/variation/3071050/	criteria provided, single submitter	164	8.17	7.77	0.69
+PTEN	p.Val166Leu	639793	https://www.ncbi.nlm.nih.gov/clinvar/variation/639793/	criteria provided, multiple submitters, no conflicts	166	26.19	7.77	0.866
+PTEN	p.Val166Leu	1046897	https://www.ncbi.nlm.nih.gov/clinvar/variation/1046897/	criteria provided, single submitter	166	26.19	7.77	0.866
+PTEN	p.Thr167Pro	4743014	https://www.ncbi.nlm.nih.gov/clinvar/variation/4743014/	criteria provided, single submitter	167	9.92	7.77	0.732
+PTEN	p.Thr167Ser	3765332	https://www.ncbi.nlm.nih.gov/clinvar/variation/3765332/	criteria provided, single submitter	167	9.92	7.77	0.732
+PTEN	p.Ile168Met	2581178	https://www.ncbi.nlm.nih.gov/clinvar/variation/2581178/	criteria provided, single submitter	168	17.72	7.77	0.815
+PTEN	p.Ile168Phe	1878988	https://www.ncbi.nlm.nih.gov/clinvar/variation/1878988/	criteria provided, multiple submitters, no conflicts	168	17.72	7.77	0.815
+PTEN	p.Ile168Val	953955	https://www.ncbi.nlm.nih.gov/clinvar/variation/953955/	criteria provided, single submitter	168	17.72	7.77	0.815
+PTEN	p.Ser170Cys	1485373	https://www.ncbi.nlm.nih.gov/clinvar/variation/1485373/	criteria provided, single submitter	170	18.18	7.77	0.821
+PTEN	p.Ser170Gly	536559	https://www.ncbi.nlm.nih.gov/clinvar/variation/536559/	criteria provided, single submitter	170	18.18	7.77	0.821
+PTEN	p.Arg172Gly	4862738	https://www.ncbi.nlm.nih.gov/clinvar/variation/4862738/	criteria provided, single submitter	172	12.82	7.77	0.764
+PTEN	p.Arg172Met	1003046	https://www.ncbi.nlm.nih.gov/clinvar/variation/1003046/	criteria provided, single submitter	172	12.82	7.77	0.764
+PTEN	p.Arg172Ser	4814041	https://www.ncbi.nlm.nih.gov/clinvar/variation/4814041/	criteria provided, single submitter	172	12.82	7.77	0.764
+PTEN	p.Arg172Thr	825490	https://www.ncbi.nlm.nih.gov/clinvar/variation/825490/	criteria provided, single submitter	172	12.82	7.77	0.764
+PTEN	p.Val175Leu	960928	https://www.ncbi.nlm.nih.gov/clinvar/variation/960928/	criteria provided, single submitter	175	18.81	7.77	0.831
+PTEN	p.Tyr178Asp	945254	https://www.ncbi.nlm.nih.gov/clinvar/variation/945254/	criteria provided, single submitter	178	8.17	7.77	0.693
+PTEN	p.Tyr178His	2081510	https://www.ncbi.nlm.nih.gov/clinvar/variation/2081510/	criteria provided, single submitter	178	8.17	7.77	0.693
+PTEN	p.Tyr178Phe	1746919	https://www.ncbi.nlm.nih.gov/clinvar/variation/1746919/	criteria provided, single submitter	178	8.17	7.77	0.693
+TPM1	p.Arg91Cys	888353	https://www.ncbi.nlm.nih.gov/clinvar/variation/888353/	criteria provided, multiple submitters, no conflicts	91	7.27	6.79	1.0
+TPM1	p.Arg91His	925303	https://www.ncbi.nlm.nih.gov/clinvar/variation/925303/	criteria provided, multiple submitters, no conflicts	91	7.27	6.79	1.0
+TPM1	p.Ile92Val	3073286	https://www.ncbi.nlm.nih.gov/clinvar/variation/3073286/	criteria provided, single submitter	92	7.27	6.79	1.0

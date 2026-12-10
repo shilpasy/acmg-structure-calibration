@@ -1,0 +1,31 @@
+                                  assay  ref_identity    thr  hot_res_covered  all_n_hot  all_n_out  all_abn_hot  all_abn_out  all_AUC  all_OR         all_p
+        PTEN phosphatase (Mighell 2018)           1.0 -1.837               99       1827       3814        0.492        0.165    0.707    4.89 6.413317e-140
+PTEN abundance VAMP-seq (Matreyek 2021)           1.0  0.439               95       1253       2722        0.263        0.269    0.480    0.97  9.797199e-01
+               MSH2 LOF HAP1 (Jia 2021)           1.0  0.000              121       2193      12645        0.316        0.084    0.612    5.05  1.824529e-63
+               BRCA1 SGE (Findlay 2018)           1.0 -1.328               75        429       1217        0.375        0.186    0.626    2.63  4.841249e-15
+               MLH1 abundance (487-756)           1.0 -0.547               11        209       4023        0.660        0.299    0.713    4.55  1.403669e-25
+        MLH1 PMS2-interaction (487-756)           1.0 -0.725               11        209       4023        0.392        0.065    0.748    9.31  3.816047e-34
+
+                                  assay  novel_n_hot  novel_n_out  novel_abn_hot  novel_abn_out  novel_AUC  novel_OR      novel_p
+        PTEN phosphatase (Mighell 2018)          573         2925          0.211          0.116      0.557      2.04 6.615205e-06
+PTEN abundance VAMP-seq (Matreyek 2021)          431         2101          0.176          0.201      0.446      0.85 9.998127e-01
+               MSH2 LOF HAP1 (Jia 2021)         1382        11986          0.157          0.068      0.516      2.56 2.400417e-02
+               BRCA1 SGE (Findlay 2018)          217          956          0.143          0.082      0.566      1.88 1.164656e-03
+               MLH1 abundance (487-756)          114         3551          0.579          0.263      0.694      3.85 9.243514e-13
+        MLH1 PMS2-interaction (487-756)          114         3551          0.368          0.035      0.796     15.99 2.259762e-27
+
+                                  assay  VUS_n_hot  VUS_n_out  VUS_abn_hot  VUS_abn_out  VUS_AUC  VUS_OR    VUS_p
+        PTEN phosphatase (Mighell 2018)        171        423        0.199        0.087    0.563    2.59 0.008199
+PTEN abundance VAMP-seq (Matreyek 2021)        127        318        0.189        0.201    0.441    0.92 0.973596
+               MSH2 LOF HAP1 (Jia 2021)        196       1184        0.112        0.069    0.486    1.70 0.729845
+               BRCA1 SGE (Findlay 2018)         90        249        0.189        0.137    0.567    1.47 0.029088
+               MLH1 abundance (487-756)         18        464        0.500        0.211    0.661    3.73 0.010389
+        MLH1 PMS2-interaction (487-756)         18        464        0.222        0.028    0.720    9.91 0.000773
+
+                                  assay  AM_AUC_abn  hot_OR_adjAM   hot_p_adjAM
+        PTEN phosphatase (Mighell 2018)       0.869          2.80  1.586310e-51
+PTEN abundance VAMP-seq (Matreyek 2021)       0.765          0.52  1.420590e-15
+               MSH2 LOF HAP1 (Jia 2021)       0.892          4.19 1.028900e-106
+               BRCA1 SGE (Findlay 2018)       0.885          0.85  2.943600e-01
+               MLH1 abundance (487-756)       0.808          3.41  6.355135e-12
+        MLH1 PMS2-interaction (487-756)       0.874          6.45  3.146175e-24

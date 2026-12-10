@@ -1,0 +1,19 @@
+# private: internal strategy and LinkedIn drafts
+PROJECT_BRIEF.md
+linkedin/
+
+# superseded page (replaced by docs/index.html)
+docs/workflow.html
+
+# large or re-downloadable inputs (scripts 01, 02, 05, 06 fetch them)
+data/clinvar/
+data/cspec_cache/
+data/erepo_cache/
+data/gnomad_cache/
+data/structures/
+
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

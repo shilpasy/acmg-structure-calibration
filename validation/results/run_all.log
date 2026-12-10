@@ -1,0 +1,10 @@
+[11:43:45] s00 ClinVar extracts
+[11:44:17] s01 re-run project steps 07/08
+[11:55:00] s02-s04 recount / chance baseline / ClinVar LR (2026-10)
+[11:55:22] s02-s04 recount / chance baseline / ClinVar LR (2026-11)
+[11:55:43] s05 functional assays (MAVE)
+[11:58:10] s06 time-split
+[11:58:45] s07 sensitivity grid
+[11:59:55] s08 power
+[12:00:19] s09 live ClinGen CSpecs
+[12:00:21] done: see results/SUMMARY.md and the logs

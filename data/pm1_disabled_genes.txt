@@ -1,0 +1,27 @@
+# genes where a ClinGen VCEP rule specification marks PM1 Not Applicable
+# source: data/cspec_criteria.tsv (script 02)
+ACTC1	# Cardiomyopathy Expert Panel
+ATM	# Hereditary Breast, Ovarian and Pancreatic Cancer Expert Panel
+BRCA1	# ENIGMA BRCA1 and BRCA2 Expert Panel
+BRCA2	# ENIGMA BRCA1 and BRCA2 Expert Panel
+CAPN3	# Limb Girdle Muscular Dystrophy Expert Panel
+CDH1	# CDH1 Expert Panel
+CEP290	# Leber Congenital Amaurosis/early onset Retinal Dystrophy Expert Panel
+DCLRE1C	# Severe Combined Immunodeficiency Disease  Expert Panel
+DNM2	# Congenital Myopathies Expert Panel
+GAMT	# Cerebral Creatine Deficiency Syndromes Expert Panel
+GATM	# Cerebral Creatine Deficiency Syndromes Expert Panel
+MLH1	# InSiGHT Hereditary Colorectal Cancer/Polyposis Expert Panel
+MSH2	# InSiGHT Hereditary Colorectal Cancer/Polyposis Expert Panel
+MSH6	# InSiGHT Hereditary Colorectal Cancer/Polyposis Expert Panel
+MTM1	# Congenital Myopathies Expert Panel
+MYL2	# Cardiomyopathy Expert Panel
+MYL3	# Cardiomyopathy Expert Panel
+PALB2	# Hereditary Breast, Ovarian and Pancreatic Cancer Expert Panel
+PMS2	# InSiGHT Hereditary Colorectal Cancer/Polyposis Expert Panel
+PPP1CB	# RASopathy Expert Panel
+SCN1B	# Epilepsy Sodium Channel Expert Panel
+SHOC2	# RASopathy Expert Panel
+SLC6A8	# Cerebral Creatine Deficiency Syndromes Expert Panel
+SLC9A6	# Rett and Angelman-like Disorders Expert Panel
+TPM1	# Cardiomyopathy Expert Panel

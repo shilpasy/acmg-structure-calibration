@@ -1,0 +1,25 @@
+== reproduction of project results (Oct-2026 ClinVar) ==
+IDENTICAL  gene_level_clustering.tsv
+IDENTICAL  vus_hotspot_summary.tsv
+IDENTICAL  vus_hotspot_overlay.tsv
+== project guard tests ==
+  ok    null rejection rate near 5%
+
+all guards hold
+== headline pooled lines ==
+-- oct
+pooled over 14 genes with a called hotspot:
+  VUS in hotspot:          956/10582 (9.0%)
+  conflicting in hotspot:  350/2697 (13.0%)
+  benign in hotspot:       43/525 (8.2%)  <- never used in the score
+  pathogenic in hotspot, leave-one-out: 473/1240 (38.1%)
+  crude likelihood ratio (pathogenic LOO / benign): 4.7  -- pooled, unweighted; a first look, not a calibration
+tested 20/26 genes; 11 clustered at BH q<=0.05: BRCA1, CAPN3, DCLRE1C, DNM2, GAMT, MLH1, MSH2, MSH6, MTM1, PMS2, PTEN
+-- nov
+pooled over 14 genes with a called hotspot:
+  VUS in hotspot:          952/10582 (9.0%)
+  conflicting in hotspot:  347/2698 (12.9%)
+  benign in hotspot:       43/527 (8.2%)  <- never used in the score
+  pathogenic in hotspot, leave-one-out: 475/1241 (38.3%)
+  crude likelihood ratio (pathogenic LOO / benign): 4.7  -- pooled, unweighted; a first look, not a calibration
+tested 20/26 genes; 11 clustered at BH q<=0.05: BRCA1, CAPN3, DCLRE1C, DNM2, GAMT, MLH1, MSH2, MSH6, MTM1, PMS2, PTEN

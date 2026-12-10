@@ -1,0 +1,29 @@
+ACTC1    hotspot   0 res | VUS    0/298  in hotspot (0%) | conflicting 0/26 | path 0%  benign 0/1  gnomAD 0%
+BRCA1    hotspot  76 res | VUS  100/445  in hotspot (22%) | conflicting 73/290 | path 48%  benign 18/98  gnomAD 22%
+CAPN3    hotspot  14 res | VUS   10/454  in hotspot (2%) | conflicting 3/68 | path 6%  benign 0/9  gnomAD 2%
+CDH1     hotspot   0 res | VUS    0/1292 in hotspot (0%) | conflicting 0/391 | path 0%  benign 0/165  gnomAD 0%
+CEP290   hotspot   0 res | VUS    0/542  in hotspot (0%) | conflicting 0/23 | path 0%  benign 0/10  gnomAD 0%
+DCLRE1C  hotspot  40 res | VUS   16/165  in hotspot (10%) | conflicting 1/2 | path 71%  benign 0/9  gnomAD 11%
+DNM2     hotspot  49 res | VUS   21/327  in hotspot (6%) | conflicting 3/30 | path 64%  benign 1/10  gnomAD 6%
+GAMT     hotspot  18 res | VUS   10/211  in hotspot (5%) | conflicting 0/2 | path 34%  benign 0/11  gnomAD 8%
+GATM     hotspot   1 res | VUS    1/208  in hotspot (0%) | conflicting 0/3 | path 0%  benign 0/7  gnomAD 0%
+MLH1     hotspot  65 res | VUS  137/1336 in hotspot (10%) | conflicting 40/246 | path 37%  benign 0/27  gnomAD 13%
+MSH2     hotspot 121 res | VUS  207/1526 in hotspot (14%) | conflicting 131/1042 | path 61%  benign 22/264  gnomAD 13%
+MSH6     hotspot  60 res | VUS  167/2947 in hotspot (6%) | conflicting 32/666 | path 32%  benign 1/51  gnomAD 5%
+MTM1     hotspot  43 res | VUS    9/154  in hotspot (6%) | conflicting 0/25 | path 32%  benign 1/17  gnomAD 6%
+MYL2     hotspot   0 res | VUS    0/196  in hotspot (0%) | conflicting 0/20 | path 0%  benign 0/0  gnomAD 0%
+PMS2     hotspot  29 res | VUS   89/1751 in hotspot (5%) | conflicting 13/165 | path 28%  benign 0/17  gnomAD 2%
+PPP1CB   hotspot   1 res | VUS    0/76   in hotspot (0%) | conflicting 0/2 | path 0%  benign 0/0  gnomAD 0%
+PTEN     hotspot  99 res | VUS  182/647  in hotspot (28%) | conflicting 51/114 | path 72%  benign 0/5  gnomAD 25%
+SCN1B    hotspot   0 res | VUS    0/182  in hotspot (0%) | conflicting 0/15 | path 0%  benign 0/4  gnomAD 0%
+SLC6A8   hotspot   0 res | VUS    0/227  in hotspot (0%) | conflicting 0/7 | path 0%  benign 0/40  gnomAD 0%
+TPM1     hotspot   2 res | VUS    3/335  in hotspot (1%) | conflicting 0/43 | path 4%  benign 0/2  gnomAD 1%
+wrote results/vus_hotspot_overlay.tsv (16499 rows)
+wrote results/vus_hotspot_summary.tsv (20 rows)
+
+pooled over 14 genes with a called hotspot:
+  VUS in hotspot:          952/10582 (9.0%)
+  conflicting in hotspot:  347/2698 (12.9%)
+  benign in hotspot:       43/527 (8.2%)  <- never used in the score
+  pathogenic in hotspot, leave-one-out: 475/1241 (38.3%)
+  crude likelihood ratio (pathogenic LOO / benign): 4.7  -- pooled, unweighted; a first look, not a calibration

@@ -1,0 +1,21 @@
+                     setting  n_sig  classA_sig  hot_res  VUS_hot  exp_gnomad  O/E  VUS_hot_A  exp_A  O/E_A                                                                                           sig_genes
+           baseline (seed 1)     11           7      618      946         939 1.01        643    629   1.02                                         BRCA1,CAPN3,DCLRE1C,DNM2,GAMT,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN
+                      seed 2     11           7      616      943         937 1.01        643    629   1.02                                         BRCA1,CAPN3,DCLRE1C,DNM2,GAMT,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN
+                      seed 3     11           7      618      947         938 1.01        644    629   1.02                                         BRCA1,CAPN3,DCLRE1C,DNM2,GAMT,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN
+                      seed 4     11           7      623      954         945 1.01        648    633   1.02                                         BRCA1,CAPN3,DCLRE1C,DNM2,GAMT,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN
+                      seed 5     13           7      618      947         941 1.01        644    629   1.02                               BRCA1,CAPN3,DCLRE1C,DNM2,GAMT,GATM,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN,TPM1
+                   radius 6A     14           7      320      451         467 0.97        297    292   1.02                          BRCA1,CAPN3,CDH1,DCLRE1C,DNM2,GAMT,GATM,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN,TPM1
+                   radius 8A     12           7      481      735         756 0.97        500    517   0.97                                    BRCA1,CAPN3,DCLRE1C,DNM2,GAMT,GATM,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN
+                  radius 12A     12           7      771     1151        1132 1.02        778    743   1.05                                  BRCA1,CAPN3,DCLRE1C,DNM2,GAMT,MLH1,MSH2,MSH6,MTM1,PMS2,PPP1CB,PTEN
+                   pLDDT>=50     13           7      678     1040        1021 1.02        697    679   1.03                             BRCA1,CAPN3,CEP290,DCLRE1C,DNM2,GAMT,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN,TPM1
+                   pLDDT>=90      9           6      365      554         578 0.96        360    367   0.98                                                    BRCA1,DCLRE1C,GAMT,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN
+gnomAD weight = allele count     18           9     2467     3672        3637 1.01       2616   2530   1.03 BRCA1,CAPN3,CDH1,CEP290,DCLRE1C,DNM2,GAMT,GATM,MLH1,MSH2,MSH6,MTM1,MYL2,PMS2,PTEN,SCN1B,SLC6A8,TPM1
+             pseudocount 0.1     12           7      645      985         967 1.02        669    646   1.04                                    BRCA1,CAPN3,DCLRE1C,DNM2,GAMT,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN,TPM1
+               pseudocount 2     11           7      584      886         897 0.99        597    594   1.00                                         BRCA1,CAPN3,DCLRE1C,DNM2,GAMT,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN
+                uniform null     11           7      541      799         829 0.96        522    546   0.96                                         BRCA1,CAPN3,DCLRE1C,DNM2,GAMT,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN
+         10,000 permutations     11           7      619      949         942 1.01        646    633   1.02                                         BRCA1,CAPN3,DCLRE1C,DNM2,GAMT,MLH1,MSH2,MSH6,MTM1,PMS2,PTEN
+
+per-gene: settings (of 15) in which the gene is BH-significant
+gene   MSH2  MSH6  PTEN  PMS2  DCLRE1C  GAMT  MTM1  MLH1  BRCA1  CAPN3  DNM2  TPM1  GATM  CEP290  CDH1  MYL2  PPP1CB  SCN1B  SLC6A8  ACTC1
+sum      15    15    15    15       15    15    15    15     15     14    14     5     4       2     2     1       1      1       1      0
+count    15    15    15    15       15    15    15    15     15     15    14    15    15      14    15    14      15     15      15     15

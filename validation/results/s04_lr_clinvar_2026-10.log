@@ -1,0 +1,17 @@
+   gene   P  P_hot  P_hot_loo   B  B_hot
+  BRCA1 218    100         77  98     18
+  CAPN3 110      6          4   9      0
+DCLRE1C  17     12         12   9      0
+   DNM2  28     18         18  10      1
+   GAMT  38     13         11  11      0
+   MLH1 183     78         61  25      0
+   MSH2 149     91         80 264     22
+   MSH6  69     22          9  51      1
+   MTM1  62     20         13  17      1
+   PMS2  25      7          4  17      0
+   PTEN 266    191        184   5      0
+[2026-10] BH-significant genes  full  crude LR  5.75 | MH LR  5.83 (95% CI 4.29- 7.91; one-sided lower 4.51) | residue bootstrap 95% 4.24- 8.08, 5th pct 4.45 | P 1165 B 516
+[2026-10] BH-significant genes  LOO   crude LR  4.87 | MH LR  4.71 (95% CI 3.46- 6.40; one-sided lower 3.63) | residue bootstrap 95% 3.65- 6.84, 5th pct 3.83 | P 1165 B 516
+[2026-10] Class A genes         full  crude LR  7.31 | MH LR  9.26 (95% CI 6.00-14.30; one-sided lower 6.43) | residue bootstrap 95% 5.05-12.07, 5th pct 5.35 | P 533 B 393
+[2026-10] Class A genes         LOO   crude LR  5.81 | MH LR  7.53 (95% CI 4.88-11.63; one-sided lower 5.24) | residue bootstrap 95% 3.96- 9.37, 5th pct 4.16 | P 533 B 393
+Thresholds (Tavtigian 2018/Pejaver 2022): Supporting 2.08 | Moderate 4.33 | Strong 18.7

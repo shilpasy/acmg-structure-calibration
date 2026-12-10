@@ -1,0 +1,15 @@
+gene	q_bh	sig	classA	hot_res	core_res	vus_core	vus_hot	vus_broad_hot	vus_hot_expert
+BRCA1	0.001	True	False	76	324	445	100	100	4
+CAPN3	0.001	True	False	14	623	454	10	10	0
+DCLRE1C	0.001	True	True	40	381	165	16	16	5
+DNM2	0.001	True	True	49	656	327	21	21	0
+GAMT	0.001	True	False	18	230	211	10	10	0
+GATM	0.05997	False	False	1	361	208	1	1	0
+MLH1	0.001	True	True	65	556	1336	137	137	4
+MSH2	0.001	True	True	121	829	1526	207	207	2
+MSH6	0.001	True	True	60	994	2947	167	167	0
+MTM1	0.001	True	True	43	538	154	9	9	0
+PMS2	0.00273	True	True	29	544	1751	89	89	0
+PPP1CB	0.07281	False	False	1	294	76	0	0	0
+PTEN	0.001	True	False	99	313	647	182	182	13
+TPM1	0.05997	False	False	2	267	335	3	3	0

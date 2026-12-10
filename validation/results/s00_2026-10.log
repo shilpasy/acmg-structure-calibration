@@ -1,0 +1,4 @@
+[2026-10] ./data/clinvar/variant_summary.txt.gz
+  rows 9,345,867; kept 250,678 for 26 genes -> ./validation/data/cv_2026-10.txt.gz
+  PTEN: project parser gives identical 284 P/B missense from full file and extract
+  MSH2: project parser gives identical 460 P/B missense from full file and extract

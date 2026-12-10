@@ -1,0 +1,96 @@
+1539 genes in the ClinGen curation list
+
+[10/1539] ABCD1: 25 variants  TRUNCATED
+[19/1539] ACADVL: 25 variants  TRUNCATED
+[27/1539] ACTC1: 5 variants
+[29/1539] ACVRL1: 25 variants  TRUNCATED
+[59/1539] AKT3: 3 variants
+[90/1539] APC: 25 variants  TRUNCATED
+[123/1539] ATM: 25 variants  TRUNCATED
+[167/1539] BMPR2: 25 variants  TRUNCATED
+[172/1539] BRAF: 25 variants  TRUNCATED
+[174/1539] BRCA1: 25 variants  TRUNCATED
+[175/1539] BRCA2: 25 variants  TRUNCATED
+[202/1539] CAPN3: 25 variants  TRUNCATED
+[234/1539] CDH1: 25 variants  TRUNCATED
+[236/1539] CDH23: 19 variants
+[243/1539] CDKL5: 25 variants  TRUNCATED
+[253/1539] CEP290: 25 variants  TRUNCATED
+[333/1539] CP: 0 own records (25 substring matches for other genes)
+[356/1539] CTC1: 0 own records (5 substring matches for other genes)
+[382/1539] DCLRE1C: 25 variants  TRUNCATED
+[396/1539] DICER1: 25 variants  TRUNCATED
+[405/1539] DLG4: 1 variants
+[427/1539] DNM2: 18 variants
+[473/1539] ENG: 25 variants  TRUNCATED
+[498/1539] F8: 25 variants  TRUNCATED
+[499/1539] F9: 25 variants  TRUNCATED
+[516/1539] FBN1: 25 variants  TRUNCATED
+[545/1539] FOXG1: 25 variants  TRUNCATED
+[567/1539] GALT: 25 variants  TRUNCATED
+[568/1539] GAMT: 25 variants  TRUNCATED
+[580/1539] GCK: 25 variants  TRUNCATED
+[595/1539] GJB2: 25 variants  TRUNCATED
+[615/1539] GP1BB: 25 variants  TRUNCATED
+[652/1539] HBA2: 14 variants
+[664/1539] HNF1A: 25 variants  TRUNCATED
+[666/1539] HNF4A: 25 variants  TRUNCATED
+[677/1539] HRAS: 13 variants
+[715/1539] ITGB3: 25 variants  TRUNCATED
+[737/1539] KCNQ1: 25 variants  TRUNCATED
+[775/1539] LDLR: 25 variants  TRUNCATED
+[810/1539] MAP2K1: 25 variants  TRUNCATED
+[822/1539] MECP2: 25 variants  TRUNCATED
+[842/1539] MLH1: 16 variants
+[854/1539] MSH2: 12 variants
+[855/1539] MSH6: 5 variants
+[862/1539] MTM1: 19 variants
+[864/1539] MTOR: 24 variants
+[870/1539] MYBPC3: 11 variants
+[875/1539] MYH7: 25 variants  TRUNCATED
+[877/1539] MYL2: 5 variants
+[878/1539] MYL3: 5 variants
+[880/1539] MYO15A: 16 variants
+[883/1539] MYO6: 5 variants
+[921/1539] NF1: 0 own records (25 substring matches for other genes)
+[952/1539] NRAS: 15 variants
+[976/1539] OTC: 25 variants  TRUNCATED
+[977/1539] OTOF: 13 variants
+[986/1539] PAH: 25 variants  TRUNCATED
+[989/1539] PALB2: 25 variants  TRUNCATED
+[999/1539] PC: 0 own records (25 substring matches for other genes)
+[1010/1539] PDHA1: 9 variants
+[1040/1539] PIK3CA: 11 variants
+[1041/1539] PIK3R2: 5 variants
+[1058/1539] PMS2: 6 variants
+[1075/1539] PPP1CB: 8 variants
+[1102/1539] PTEN: 25 variants  TRUNCATED
+[1105/1539] PTPN11: 25 variants  TRUNCATED
+[1120/1539] RAF1: 25 variants  TRUNCATED
+[1144/1539] RIT1: 3 variants
+[1145/1539] RMRP: 25 variants  TRUNCATED
+[1168/1539] RS1: 25 variants  TRUNCATED
+[1172/1539] RUNX1: 25 variants  TRUNCATED
+[1174/1539] RYR1: 25 variants  TRUNCATED
+[1184/1539] SCN1A: 25 variants  TRUNCATED
+[1185/1539] SCN1B: 1 variants
+[1186/1539] SCN2A: 25 variants  TRUNCATED
+[1222/1539] SHOC2: 19 variants
+[1264/1539] SLC6A8: 25 variants  TRUNCATED
+[1266/1539] SLC9A6: 25 variants  TRUNCATED
+[1293/1539] SOS1: 25 variants  TRUNCATED
+[1294/1539] SOS2: 7 variants
+[1365/1539] TCF4: 25 variants  TRUNCATED
+[1405/1539] TNNI3: 5 variants
+[1406/1539] TNNT2: 6 variants
+[1410/1539] TP53: 25 variants  TRUNCATED
+[1414/1539] TPM1: 5 variants
+[1461/1539] UBE3A: 25 variants  TRUNCATED
+[1474/1539] USH2A: 25 variants  TRUNCATED
+[1482/1539] VHL: 25 variants  TRUNCATED
+
+Wrote data/erepo_criteria.tsv
+  12635 rows over 84 genes with expert curations
+  80 records dropped as substring matches for other genes
+  53 genes hit the 25-record cap and are incomplete
+  Totals are LOWER BOUNDS until the cap is worked around.
