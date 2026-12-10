@@ -1,4 +1,4 @@
-# 3-D hotspots and ACMG PM1
+# Protein structure as evidence for variants of uncertain significance
 
 **Project page:** https://shilpasy.github.io/acmg-structure-calibration/
 
